@@ -1,0 +1,38 @@
+About the job
+Profound is the fastest-growing AI marketing platform, used by 15% of the Fortune 500 including Comcast, Estée Lauder, and Walmart, and innovators like Ramp, MongoDB, and Figma. It is where marketing teams do the work: research, briefs, content, campaigns, reporting, all in one place, alongside agents that carry the load with them.
+
+Built on 2B+ real user prompts and growing, Profound’s data shows you what people ask AI and what the models say back. Profound's AI Marketer joins that data with deep context about our customers to find the opportunities worth acting on, and then puts agents to work: automating reporting, drafting content, auditing pages for readability, running competitive research. It measures what works and gets better every day.
+
+Profound is building the foundational agentic layer for modern companies. Our Agent Runtime is the execution backbone that turns complex AI work into reliable, composable workflows. You will shape the core primitives, execution, scheduling, state, and streaming, that power intelligent systems at scale.
+
+What you’ll do
+
+Build core workflow engine primitives used to orchestrate agents, tools, and dataflows
+Own the real-time control plane, including streaming events, reliable job orchestration, idempotency, and replay
+Ship high-leverage systems that turn prototypes into production-grade, scalable workflows
+Design and ship Rust-first backend services and clean APIs for creating, executing, and supervising graph or DAG workflows
+Build reliable job orchestration with multiple response modes, including blocking, streaming, and fire-and-forget, with durable state
+Strengthen tenant isolation, security, and access patterns across the platform
+Improve runtime behavior including scheduling, backpressure, timeouts, retries, and idempotency
+Evolve schemas and repositories and own migrations, indexing, and query performance
+Instrument with meaningful telemetry and raise the bar on testing and operational excellence
+Partner closely with product, frontend, and data teams to deliver high-impact features
+
+Who you are
+
+Strong portfolio or GitHub showing backend or systems design depth
+Proficient in Rust and comfortable owning services end-to-end in production
+Solid with SQL and relational data modeling, with hands-on experience using PostgreSQL
+Experience with distributed systems patterns including messaging or streaming, retries, idempotency, and backpressure
+Familiar with caching and state systems such as Redis and real-time delivery using SSE or WebSockets
+Strong grasp of API authentication and authorization, multi-tenancy, and security best practices
+Pragmatic, collaborative, and product-minded, thriving in a fast, in-person environment
+Experience building or operating workflow engines, schedulers, or agent runtimes
+Experience with Postgres RLS and data governance at scale
+Practical exposure to containerization, CI or CD, and cloud environments
+Background integrating external AI or model providers and securing provider configurations
+Experience working with Rust 2024, PostgreSQL, Redis, Kafka or NATS, containers, modern CI or CD, and real-time streaming to clients
+
+Location
+
+This is an on-site role based in our NYC or SF office, designed for builders who thrive on speed, iteration, and meaningful impact. We are happy to support visa sponsorship for qualified international candidates.

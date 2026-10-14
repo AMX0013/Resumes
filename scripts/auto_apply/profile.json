@@ -1,0 +1,56 @@
+{
+  "personal": {
+    "first_name": "Amudheswaran",
+    "last_name": "Sankaranarayanan",
+    "full_name": "Amudheswaran Sankaranarayanan",
+    "email": "amudheswaran.professional@gmail.com",
+    "phone": "+17169364552",
+    "phone_national": "7169364552",
+    "address_line1": "320 Crescent Village Cir, Unit 1261",
+    "city": "San Jose",
+    "state": "CA",
+    "state_full": "California",
+    "zip_code": "95134",
+    "country": "United States",
+    "linkedin": "https://www.linkedin.com/in/amudheswaran/",
+    "github": "https://github.com/AMX0013",
+    "portfolio": "https://github.com/AMX0013"
+  },
+  "credentials": {
+    "default_email": "amudheswaran.professional@gmail.com",
+    "default_password": "SecurePassword2026!"
+  },
+  "work_authorization": {
+    "authorized_in_us": true,
+    "requires_sponsorship": true,
+    "authorized_without_sponsorship": false,
+    "visa_type": "H-1B (Processing / Transfer)"
+  },
+  "eeo_demographics": {
+    "gender": "Male",
+    "hispanic_latino": "No",
+    "race_ethnicity": "Asian (Not Hispanic or Latino)",
+    "veteran_status": "I am not a protected veteran",
+    "disability_status": "No, I do not have a disability"
+  },
+  "preferences": {
+    "expected_salary": "$165,000 - $185,000",
+    "salary_numeric": "170000",
+    "available_start_date_dmy": "15/10/2026",
+    "available_start_date_mdy": "10/15/2026",
+    "notice_period": "2 weeks",
+    "commute_willingness": "Yes, I am fully open and willing to work on-site / hybrid (2+ days/week) or relocate as required.",
+    "relocation_willingness": "Yes, open to relocating.",
+    "hear_about_us": "LinkedIn"
+  },
+  "documents": {
+    "resume_pdf": "Resumes/6/base/AmudheswaranResume26.pdf",
+    "summary": "Senior Backend Engineer with 6 years of experience architecting distributed systems, high-concurrency microservices, and event-driven data pipelines in Java and Spring Boot. Skilled in MySQL/PostgreSQL schema optimization and RESTful API architecture.",
+    "cover_letter": "Dear Hiring Team,\n\nI am writing to express my strong enthusiasm for this backend engineering position. With 6 years of experience architecting resilient distributed systems, high-throughput microservices, and reliable data pipelines using Java, Spring Boot, and SQL/NoSQL databases, I have consistently delivered robust services handling mission-critical workloads.\n\nI look forward to the opportunity to discuss how my technical expertise aligns with your team's goals.\n\nSincerely,\nAmudheswaran Sankaranarayanan"
+  },
+  "skill_ratings": {
+    "default_option_keyword": "Advanced",
+    "default_option_numeric": "3",
+    "default_text": "Senior level with extensive production experience in backend systems architecture."
+  }
+}

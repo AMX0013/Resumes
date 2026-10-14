@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "laya-browser": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--with",
+        "mcp[cli]",
+        "--with",
+        "playwright",
+        "python",
+        "C:\\Users\\Amudh\\OneDrive\\Documents\\Github\\Resumes\\scripts\\laya_browser_mcp\\mcp_server.py"
+      ],
+      "env": {
+        "LAYA_ENDPOINT": "http://127.0.0.1:8791/predict"
+      }
+    }
+  }
+}

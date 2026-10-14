@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amudheswaran Sankaranarayanan - Base Resume</title>
+  <style>
+    /* ==========================================================================
+       ATS-Optimized & Print-Ready Stylesheet
+       - Deterministic single-column layout for ATS parser accuracy
+       - Standard web-safe typography (Arial / Helvetica)
+       - Semantic HTML5 structure (Header, Section, Article)
+       - Native list bullets (no CSS pseudo-elements or Unicode glyph hacks)
+       - Clean direct hyperlinks without redirect tracking parameters
+       ========================================================================== */
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+      font-size: 9pt;
+      line-height: 1.32;
+      color: #111827;
+      background-color: #ffffff;
+      padding: 22px 30px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header Section */
+    header {
+      border-bottom: 1.5px solid #111827;
+      padding-bottom: 5px;
+      margin-bottom: 8px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 18.5pt;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #111827;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+
+    .title-subheading {
+      font-size: 9.4pt;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 4px;
+    }
+
+    .contact-info {
+      font-size: 8.6pt;
+      color: #4b5563;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .contact-info span {
+      display: inline-block;
+    }
+
+    .separator {
+      color: #9ca3af;
+      user-select: none;
+    }
+
+    /* Section Structure */
+    section {
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: 10.2pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #111827;
+      border-bottom: 1.2px solid #9ca3af;
+      padding-bottom: 2px;
+      margin-bottom: 4px;
+    }
+
+    .summary-text {
+      font-size: 8.8pt;
+      color: #1f2937;
+      line-height: 1.33;
+      text-align: justify;
+    }
+
+    /* Skills Block */
+    .skills-block {
+      display: flex;
+      flex-direction: column;
+      gap: 2.5px;
+    }
+
+    .skills-item {
+      font-size: 8.6pt;
+      color: #1f2937;
+      line-height: 1.28;
+    }
+
+    .skills-item strong {
+      color: #111827;
+    }
+
+    /* Experience Items */
+    .experience-item {
+      margin-bottom: 7px;
+      page-break-inside: auto;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+    }
+
+    .job-title-company {
+      font-size: 9.3pt;
+      color: #111827;
+    }
+
+    .role-title {
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .company-name {
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .job-dates {
+      font-size: 8.8pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .role-summary {
+      font-size: 8.5pt;
+      font-style: italic;
+      color: #4b5563;
+      margin: 1px 0 2px 0;
+      line-height: 1.28;
+    }
+
+    /* Bullet Lists */
+    ul.bullet-list {
+      list-style-type: disc;
+      padding-left: 16px;
+      margin-top: 2px;
+    }
+
+    ul.bullet-list li {
+      margin-bottom: 2.8px;
+      line-height: 1.31;
+      color: #1f2937;
+      text-align: left;
+      page-break-inside: avoid;
+    }
+
+    /* Education */
+    .education-item {
+      margin-bottom: 3px;
+      page-break-inside: avoid;
+    }
+
+    .education-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .degree {
+      font-size: 9.2pt;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .school {
+      font-size: 9.2pt;
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .edu-dates {
+      font-size: 8.8pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .coursework {
+      margin-top: 1px;
+      font-size: 8.5pt;
+      color: #374151;
+    }
+
+    .coursework strong {
+      color: #111827;
+    }
+
+    /* Print Optimization */
+    @media print {
+      body {
+        padding: 0;
+        max-width: 100%;
+        font-size: 8.7pt;
+        line-height: 1.26;
+      }
+
+      header {
+        margin-bottom: 5px;
+        padding-bottom: 3px;
+      }
+
+      h1 {
+        font-size: 16.5pt;
+      }
+
+      h2 {
+        font-size: 9.8pt;
+        margin-bottom: 2px;
+      }
+
+      section {
+        margin-bottom: 6px;
+      }
+
+      .experience-item {
+        margin-bottom: 5px;
+      }
+
+      @page {
+        margin: 0.32in 0.38in;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HEADER / CONTACT INFO ==================== -->
+  <header>
+    <h1>Amudheswaran Sankaranarayanan</h1>
+    <div class="title-subheading">
+      Senior Backend Engineer &bull; Distributed Systems, Event-Driven Financial Platforms &amp; Cloud Architecture &bull; UB Alum
+    </div>
+    <div class="contact-info">
+      <span>+1 (716) 936-4552</span>
+      <span class="separator">|</span>
+      <span><a href="mailto:amudheswaran.professional@gmail.com">amudheswaran.professional@gmail.com</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://www.linkedin.com/in/amudheswaran/" target="_blank" rel="noopener noreferrer">linkedin.com/in/amudheswaran</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://github.com/AMX0013" target="_blank" rel="noopener noreferrer">github.com/AMX0013</a></span>
+    </div>
+  </header>
+
+  <!-- ==================== PROFESSIONAL SUMMARY ==================== -->
+  <section id="summary">
+    <h2>Professional Summary</h2>
+    <p class="summary-text">
+      Senior Backend Engineer with 4 years of professional experience architecting high-throughput distributed systems, event-driven financial microservices, and cloud-native platforms. Proven track record processing real-time credit transactions, building idempotent state ledgers, eliminating dual-writes with shared Transactional Outbox libraries (Kafka, NestJS, TypeScript), and enforcing PCI-aligned zero-trust data security standards. Experienced collaborator across product, risk, compliance, and platform teams who drives technical decisions balancing scalability and urgency. Passionate builder and mentor dedicated to raising engineering rigor, test automation, and operational reliability across production microservices.
+    </p>
+  </section>
+
+  <!-- ==================== TECHNICAL SKILLS ==================== -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-block">
+      <div class="skills-item">
+        <strong>Distributed Systems &amp; Event Streaming:</strong> Apache Kafka, Event-Driven Microservices, Transactional Outbox, Idempotent Consumers, Debezium (Kafka Connect CDC), Apache Flink, Redis (Distributed Locks &amp; Caching), CQRS
+      </div>
+      <div class="skills-item">
+        <strong>Backend Languages &amp; Frameworks:</strong> TypeScript, NestJS, Node.js, Go, Java (Spring Boot), Python (FastAPI), Rust, Stripe API, REST APIs, GraphQL, gRPC, SQL
+      </div>
+      <div class="skills-item">
+        <strong>Financial Data Security &amp; Compliance:</strong> PCI DSS Compliance, Auth0 MFA (TOTP), Sensitive Financial Data Protection, Idempotent Transaction Recording, Data Encryption, Dual-Identity RBAC, Zero-Trust Boundaries, PII Masking, SOC2 Audit Logging
+      </div>
+      <div class="skills-item">
+        <strong>Cloud Infrastructure &amp; DevOps:</strong> Kubernetes (AWS EKS), AWS (CloudWatch Logs &amp; Metrics, SQS, Lambda, IAM), Docker, OpenTelemetry (Collector DaemonSets), CI/CD Automated Canaries, Prometheus, Grafana
+      </div>
+      <div class="skills-item">
+        <strong>Databases &amp; Persistence:</strong> PostgreSQL (ACID Transactions), MongoDB (NoSQL Persistence &amp; Change Streams), ClickHouse (Columnar OLAP), SQLite, In-Memory Ring Buffers
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+  <section id="experience">
+    <h2>Professional Experience</h2>
+
+    <!-- Stealth / Siayn -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Founder &amp; Principal Systems Engineer (Solo)</span> &mdash;
+          <span class="company-name">Stealth (<a href="https://github.com/AMX0013/Siayn" target="_blank" rel="noopener noreferrer">Siayn</a>)</span>
+        </div>
+        <div class="job-dates">Sep 2026 &ndash; Present</div>
+      </div>
+      <p class="role-summary">
+        Sole creator and systems engineer building the full-stack platform end-to-end&mdash;spanning native Rust DAG scheduling, local ROCm GPU inference, activity-monitored workflow synthesis, and React visual studio.
+      </p>
+      <ul class="bullet-list">
+        <li>Built an autonomous agent harness and DAG execution engine in Rust (Tokio, Axum) across distributed worker pipelines, implementing topological sorting and DFS cycle rejection to execute multi-step workflows with sub-millisecond dispatch.</li>
+        <li>Preserved sensitive enterprise credentials across distributed browser environments by engineering an isolated multi-profile sandbox in Rust, enforcing zero credential leakage and encrypted state isolation.</li>
+        <li>Eliminated expensive inference bottlenecks across execution pipelines by building a fast dual-model scoring engine in Python running warm in GPU VRAM, stabilizing intent routing latency under 150ms.</li>
+        <li>Automated complex workflow synthesis across client services by engineering an agentic compiler in Python, compiling monitored user actions into deterministic execution blocks to eliminate runtime execution drift.</li>
+      </ul>
+    </article>
+
+    <!-- Terralogic Inc (Blazeup.ai) -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Senior Backend Engineer</span> &mdash;
+          <span class="company-name">Terralogic Inc (<a href="https://blazeup.ai" target="_blank" rel="noopener noreferrer">Blazeup.ai</a>)</span>
+        </div>
+        <div class="job-dates">Sep 2024 &ndash; Present</div>
+      </div>
+      <p class="role-summary">
+        Leading backend platform architecture, event-driven transaction pipelines, zero-trust security boundaries, and engineering quality across core product services from inception to scale.
+      </p>
+      <ul class="bullet-list">
+        <li>Engineered a high-throughput CDC pipeline using Kafka and Flink to batch writes into ClickHouse, eliminating table part fragmentation while absorbing high-volume transaction surges.</li>
+        <li>Eliminated 8s+ OLTP connection pool starvation during peak transaction activity by decoupling heavy reporting queries to ClickHouse, restoring real-time backend API responsiveness to 45ms p99 latency.</li>
+        <li>Hardened backend service boundaries across 40+ NestJS microservices by architecting dual-identity RBAC, enforcing zero-trust access controls that delegate user JWTs for synchronous actions while isolating automated background tasks to sandboxed principals.</li>
+        <li>Built modular partner integration services with declarative schema-mapping adapters to ingest enterprise employer and HCM data, cutting partner onboarding from 3 weeks to 2 days across 450k+ financial records with dry-run reconciliation gates.</li>
+        <li>Prevented cascading failures during real-time financial lifecycle events by replacing synchronous HTTP calls with decoupled Kafka event streams, engineering an idempotent state ledger that guarantees zero orphaned financial transaction records.</li>
+        <li>Audited customer dispute escalations across payment gateways alongside risk and compliance teams by analyzing Kafka transaction timeout failures, engineering verified telemetry heartbeats to eliminate false status confirmations.</li>
+        <li>Led and mentored 5 backend engineers on distributed systems hygiene and test automation, mandating explainable Low-Level Designs (LLDs) and live-fire staging runs that raised code quality and eliminated production regressions across services.</li>
+        <li>Cut model inference latency by 65% across agentic developer tooling by deploying prefix caching on AWS EKS Kubernetes GPU node pools, eliminating redundant tool schema parsing to accelerate internal developer workflows.</li>
+        <li>Hardened login security across 40+ NestJS microservices by architecting Auth0 MFA challenge-verify handshakes, validating rate-limited TOTP tokens to issue signed JWTs that protect sensitive financial accounts.</li>
+        <li>Deployed an OpenTelemetry Collector daemonset across AWS EKS Kubernetes clusters to aggregate distributed traces, structured logs, and metrics into AWS CloudWatch, slashing MTTD for async worker thread contention and connection pool exhaustion.</li>
+        <li>Eradicated cross-datastore dual-write inconsistencies between MongoDB and Kafka by authoring a shared NestJS transactional outbox library, enforcing at-least-once delivery semantics and deterministic deduplication across financial state mutations.</li>
+        <li>Architected the core payments and billing platform across NestJS microservices by integrating the Stripe payment gateway with webhook listeners, enforcing idempotency keys and transaction recording to prevent duplicate charges.</li>
+        <li>Stopped concurrent balance mutation race conditions by implementing distributed Redis locks and optimistic versioning on financial records, guaranteeing ACID consistency across high-volume asynchronous transaction requests.</li>
+        <li>Guaranteed PCI-aligned and SOC2-ready audit compliance across all financial account mutations by engineering a MongoDB change-stream worker with durable Kafka publishing, establishing tamper-resistant event logging and alerting.</li>
+      </ul>
+    </article>
+
+    <!-- JerseySTEM -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">JerseySTEM</span>
+        </div>
+        <div class="job-dates">Feb 2024 &ndash; Sep 2024</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Built a lightweight volunteer HR management suite using TypeScript and Node.js to automate onboarding and shift records, eliminating manual spreadsheet coordination across 150+ organizational volunteers.</li>
+        <li>Streamlined applicant evaluation pipelines across the HR suite by engineering an automated profile scoring service in TypeScript, cutting volunteer onboarding review time by 70% through automated qualification matching.</li>
+      </ul>
+    </article>
+
+    <!-- Deloitte -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">Deloitte</span>
+        </div>
+        <div class="job-dates">Sep 2020 &ndash; Oct 2021</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Accelerated incentive compensation calculations for AT&T sales data by engineering a Java microservice consuming Kafka event streams across ingestion pipelines, authoring stored procedures in an OLTP database to eliminate batch reconciliation lag.</li>
+        <li>Integrated AWS SQS message buffers with Dead Letter Queues to absorb transaction spikes across AT&T sales pipelines, creating resilient event ingestion services that process 50,000+ sales events per minute without message loss.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ==================== TECHNICAL PROJECTS ==================== -->
+  <section id="projects">
+    <h2>Technical Projects</h2>
+
+    <div class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Low Latency Lock Free Ring Buffer</span> &mdash;
+          <span class="company-name">C, Windows DLL (<a href="https://github.com/AMX0013/Low-Latency-Lock-Free-Ring-Buffer" target="_blank" rel="noopener noreferrer">Link</a>)</span>
+        </div>
+        <div class="job-dates">Summer 2024</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Eliminated kernel context-switching latency in inter-process communication by engineering a lock-free ring buffer in C, delivering deterministic sub-microsecond message queuing for high-throughput concurrency.</li>
+      </ul>
+    </div>
+
+    <div class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Raft Distributed &amp; Fault-Tolerant Key-Value Store</span> &mdash;
+          <span class="company-name">Go, TCP/IP, Protobuf, gRPC (<a href="https://www.usenix.org/system/files/conference/atc14/atc14-paper-ongaro.pdf" target="_blank" rel="noopener noreferrer">Link</a>)</span>
+        </div>
+        <div class="job-dates">Spring 2023</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Architected a fault-tolerant distributed key-value store in Go implementing the Raft consensus protocol, guaranteeing data consistency and preventing split-brain states via automated leader election and log compaction.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ==================== EDUCATION ==================== -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education-item">
+      <div class="education-header">
+        <div>
+          <span class="degree">Master of Science in Computer Science</span> &mdash;
+          <span class="school">University at Buffalo, SUNY</span>
+        </div>
+        <div class="edu-dates">Graduated Feb 2024</div>
+      </div>
+      <div class="coursework">
+        <strong>Relevant Coursework:</strong> Distributed Systems, Advanced Algorithms, Operating Systems, Database Systems.
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
+

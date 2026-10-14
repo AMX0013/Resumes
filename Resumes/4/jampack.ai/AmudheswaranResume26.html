@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amudheswaran Sankaranarayanan - Resume</title>
+  <style>
+    /* ==========================================================================
+       ATS-Optimized & Print-Ready Stylesheet
+       - Deterministic single-column layout for ATS parser accuracy
+       - Standard web-safe typography (Arial / Helvetica)
+       - Semantic HTML5 structure (Header, Section, Article)
+       - Native list bullets (no CSS pseudo-elements or Unicode glyph hacks)
+       - Clean direct hyperlinks without redirect tracking parameters
+       ========================================================================== */
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+      font-size: 9.3pt;
+      line-height: 1.34;
+      color: #111827;
+      background-color: #ffffff;
+      padding: 26px 34px;
+      max-width: 840px;
+      margin: 0 auto;
+    }
+
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header Section */
+    header {
+      border-bottom: 1.5px solid #111827;
+      padding-bottom: 7px;
+      margin-bottom: 11px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 20pt;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #111827;
+      text-transform: uppercase;
+      margin-bottom: 3px;
+    }
+
+    .title-subheading {
+      font-size: 9.8pt;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 5px;
+    }
+
+    .contact-info {
+      font-size: 9pt;
+      color: #4b5563;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .contact-info span {
+      display: inline-block;
+    }
+
+    .separator {
+      color: #9ca3af;
+      user-select: none;
+    }
+
+    /* Section Structure */
+    section {
+      margin-bottom: 11px;
+    }
+
+    h2 {
+      font-size: 10.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #111827;
+      border-bottom: 1.2px solid #9ca3af;
+      padding-bottom: 2px;
+      margin-bottom: 5px;
+    }
+
+    /* Summary */
+    p.summary-text {
+      text-align: justify;
+      color: #1f2937;
+      font-size: 9.3pt;
+      line-height: 1.36;
+    }
+
+    /* Technical Skills */
+    .skills-block {
+      display: flex;
+      flex-direction: column;
+      gap: 2.5px;
+    }
+
+    .skills-item {
+      font-size: 9.3pt;
+      line-height: 1.34;
+      color: #1f2937;
+    }
+
+    .skills-item strong {
+      color: #111827;
+      font-weight: 700;
+    }
+
+    /* Experience Items */
+    .experience-item {
+      margin-bottom: 10px;
+      page-break-inside: avoid;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+    }
+
+    .job-title-company {
+      font-size: 9.8pt;
+    }
+
+    .role-title {
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .company-name {
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .job-dates {
+      font-size: 9.3pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .role-summary {
+      font-size: 8.8pt;
+      font-style: italic;
+      color: #4b5563;
+      margin: 1px 0 3px 0;
+      line-height: 1.3;
+    }
+
+    /* Bullet Lists */
+    ul.bullet-list {
+      list-style-type: disc;
+      padding-left: 18px;
+      margin-top: 2px;
+    }
+
+    ul.bullet-list li {
+      margin-bottom: 3px;
+      line-height: 1.32;
+      color: #1f2937;
+      text-align: left;
+    }
+
+    /* Education */
+    .education-item {
+      margin-bottom: 6px;
+      page-break-inside: avoid;
+    }
+
+    .education-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .degree {
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .school {
+      font-size: 9.8pt;
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .edu-dates {
+      font-size: 9.3pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .coursework {
+      margin-top: 2px;
+      font-size: 8.8pt;
+      color: #374151;
+    }
+
+    .coursework strong {
+      color: #111827;
+    }
+
+    /* Print Optimization */
+    @media print {
+      body {
+        padding: 0;
+        max-width: 100%;
+        font-size: 9pt;
+        line-height: 1.28;
+      }
+
+      header {
+        margin-bottom: 7px;
+        padding-bottom: 4px;
+      }
+
+      h1 {
+        font-size: 17.5pt;
+      }
+
+      h2 {
+        font-size: 10.2pt;
+        margin-bottom: 3px;
+      }
+
+      section {
+        margin-bottom: 8px;
+      }
+
+      .experience-item {
+        margin-bottom: 7px;
+        page-break-inside: avoid;
+      }
+
+      .role-summary {
+        font-size: 8.4pt;
+        margin-bottom: 2px;
+      }
+
+      ul.bullet-list li {
+        margin-bottom: 2px;
+      }
+
+      @page {
+        size: letter;
+        margin: 0.4in 0.45in;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HEADER / CONTACT INFO ==================== -->
+  <header>
+    <h1>Amudheswaran Sankaranarayanan</h1>
+    <div class="title-subheading">
+      Senior Software Engineer &bull; Platform Architecture, AI Integration &amp; Full-Stack Systems &bull; UB Alum
+    </div>
+    <div class="contact-info">
+      <span>+1 (716) 936-4552</span>
+      <span class="separator">|</span>
+      <span><a href="mailto:amudheswaran.professional@gmail.com">amudheswaran.professional@gmail.com</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://www.linkedin.com/in/amudheswaran/" target="_blank" rel="noopener noreferrer">linkedin.com/in/amudheswaran</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://github.com/AMX0013" target="_blank" rel="noopener noreferrer">github.com/AMX0013</a></span>
+    </div>
+  </header>
+
+  <!-- ==================== PROFESSIONAL SUMMARY ==================== -->
+  <section id="summary">
+    <h2>Professional Summary</h2>
+    <p class="summary-text">
+      Senior Software Engineer and Technical Lead with 4 years of experience architecting configurable B2B SaaS platforms, full-stack microservices (TypeScript, React, Node.js), and event-driven data pipelines (Kafka, PostgreSQL). Proven track record serving as technical FDE PoC during customer onboarding, connecting enterprise application suites into unified agentic orchestrations, and engineering mission-critical ERP and wholesale fulfillment systems with strict reliability and SOC2 compliance.
+    </p>
+  </section>
+
+  <!-- ==================== TECHNICAL SKILLS ==================== -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-block">
+      <div class="skills-item">
+        <strong>Languages &amp; Full-Stack:</strong> TypeScript, Python, NestJS, Node.js, Next.js, React, FastAPI, Java, SQL, PostgreSQL
+      </div>
+      <div class="skills-item">
+        <strong>Platform, APIs &amp; Security:</strong> RESTful APIs, GraphQL Schema Design &amp; Federation, gRPC, API Gateway Patterns, Rate Limiting, OAuth2/OIDC Auth, Role-Based Access Control (RBAC), Audit Logging &amp; Compliance-by-Design
+      </div>
+      <div class="skills-item">
+        <strong>AI, ML &amp; LLM Orchestration:</strong> LangChain, LangGraph, Pydantic, Model Context Protocol (MCP), Agent Harness Architecture, MongoDB Atlas Vector Search, PyTorch, Scikit-learn, Streaming LLM APIs, Semantic Guardrails
+      </div>
+      <div class="skills-item">
+        <strong>Cloud, Distributed Systems &amp; Integrations:</strong> PostgreSQL, MongoDB (NoSQL Persistence &amp; Change Streams), Apache Kafka, Apache Flink, Debezium (CDC), CQRS, ClickHouse, Redis, Kubernetes (AWS EKS), AWS (Lambda, API Gateway, SQS, S3, IAM), Docker, OpenTelemetry, CI/CD, Enterprise App Integrations (NetSuite, QuickBooks, ERPs, Webhooks)
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+  <section id="experience">
+    <h2>Professional Experience</h2>
+
+    <!-- Terralogic Role 1 -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">Terralogic Inc (<a href="https://blazeup.ai" target="_blank" rel="noopener noreferrer">Blazeup.ai</a>)</span>
+        </div>
+        <div class="job-dates">Sep 2025 &ndash; Present</div>
+      </div>
+      <p class="role-summary">
+        Directing platform architecture, customer-facing product engineering (TypeScript, Next.js), and serving as technical FDE PoC during customer onboarding to translate operational friction into generic, streamlineable SaaS workflows.
+      </p>
+      <ul class="bullet-list">
+        <li>Accelerated customer onboarding as FDE by curating custom workshops and workflow templates (Next.js, TypeScript), rapidly deploying modular NestJS connectors (NetSuite ERP, QuickBooks, CRMs) for mail orders, push alerts, and approval flows into Blazeup, creating operational visibility and gaining a new contract.</li>
+        <li>Deployed Qwen 2.5 on SGLang with RadixAttention prefix caching on AWS EKS GPU node pools to eliminate redundant tool-schema ingestion, creating an 80%+ KV-cache hit rate and cutting Time-to-First-Token (TTFT) by 65%.</li>
+        <li>Eliminated context degradation in multi-turn support loops by building a sliding-window context compressor with Pydantic summarization, creating a 25% reduction in per-query LLM token costs while preserving ticket constraints.</li>
+        <li>Architected an enterprise Agent Harness using LangChain and Pydantic to anchor autonomous troubleshooting, creating persistent long-term tenant context and sub-second SOP retrieval via MongoDB Vector Search.</li>
+        <li>Dynamic multi-step workflow synthesis by developing a visual DAG builder (Next.js, TypeScript) and distributed NestJS/Python runner that reacts to Kafka events and MongoDB change streams with human-in-the-loop review gates.</li>
+        <li>Standardized reusable AI integration patterns using versioned Model Context Protocol (MCP) schemas to streamline product APIs, creating consistent Server-Sent Events (SSE) streaming tool execution across 3 microservice teams.</li>
+        <li>Blocked prompt-injection vulnerabilities across agent loops by engineering semantic input/output guardrails and RBAC entitlement verifiers, creating zero unauthorized tool executions across multi-tenant environments.</li>
+        <li>Built a custom data porting node in the workflow engine using Debezium CDC, Kafka, and Apache Flink to replicate operational database records into ClickHouse, creating continuous sub-second synchronization with zero event loss under peak bursts.</li>
+        <li>Eliminated transactional write amplification on multi-tenant records by implementing a CQRS architecture with sanitized read projections that decoupled high-frequency ticket queries from MongoDB NoSQL operational models.</li>
+        <li>Standardized distributed tracing using OpenTelemetry across asynchronous workers and GraphQL APIs to resolve cross-service bottlenecks, creating end-to-end causation lineage exported to AWS CloudWatch and Kibana.</li>
+        <li>Real-time tenant health visibility by designing a superadmin telemetry service that aggregates multi-tenant cluster metrics, billing usage, and autonomous agent execution state into unified operational dashboards.</li>
+      </ul>
+    </article>
+
+    <!-- Terralogic Role 2 -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Founding Software Developer</span> &mdash;
+          <span class="company-name">Terralogic Inc (<a href="https://blazeup.ai" target="_blank" rel="noopener noreferrer">Blazeup.ai</a>)</span>
+        </div>
+        <div class="job-dates">Sep 2024 &ndash; Sep 2025</div>
+      </div>
+      <p class="role-summary">
+        Engineered foundational SaaS platform APIs (TypeScript, NestJS, Python), real-time audit event pipelines, and core product services from inception to production.
+      </p>
+      <ul class="bullet-list">
+        <li>Built an automated text-to-dashboard engine using LangChain, Python, and Pydantic to translate natural language into ClickHouse analytical queries, creating self-service dynamic visualizations without developer intervention.</li>
+        <li>Guaranteed SOC2-ready audit compliance by engineering a MongoDB change-stream worker with durable Kafka publishing, creating tamper-resistant event tracking and automated fallback alerting across all tenant account mutations.</li>
+        <li>Engineered a shared NestJS Kafka producer library to eliminate MongoDB-to-Kafka dual-write gaps, creating guaranteed at-least-once event delivery via the transactional outbox pattern and consumer idempotency keys.</li>
+        <li>Zero overlapping shift timesheets by implementing an in-memory interval-scheduling algorithm that evaluates concurrent clock-in boundaries and optimistic version keys before committing to MongoDB NoSQL collections.</li>
+        <li>Operationalized a receipt text-extraction service using PyTorch, Scikit-learn, and AWS Lambda to parse itemized purchase bounding boxes, creating a scalable serverless batch API that populates expense report ledgers without human review.</li>
+      </ul>
+    </article>
+
+    <!-- JerseySTEM -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">JerseySTEM</span>
+        </div>
+        <div class="job-dates">Feb 2024 &ndash; Sep 2024</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Automated volunteer ticket triage by developing a stateful LangGraph and FastAPI orchestration pipeline with streaming responses, creating zero-touch classification and automated routing for incoming organizational inquiries.</li>
+        <li>Built a lightweight candidate matching engine using Scikit-learn and PyTorch to score applicant resumes against role requirements, creating automated technical fit and experience rankings that cut volunteer screening time by 70%.</li>
+        <li>Reduced leadership administrative toil by 50% by engineering asynchronous email ingestion workers that parse incoming tickets and extract structured inquiry metadata into database collections.</li>
+      </ul>
+    </article>
+
+    <!-- Deloitte -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">Deloitte</span>
+        </div>
+        <div class="job-dates">Sep 2020 &ndash; Oct 2021</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Optimized enterprise ERP and wholesale fulfillment pipelines for a global CPG logistics client by decomposing legacy database stored procedures into Java Spring Boot microservices, creating decoupled domain APIs for carrier dispatch and purchase order processing.</li>
+        <li>Scaled event-driven ERP order and freight tracking pipelines using AWS SQS buffers and Dead Letter Queues to ingest multi-carrier status updates, creating a resilient messaging backbone that processed 50,000+ supply chain transactions per minute without data loss.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ==================== EDUCATION ==================== -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education-item">
+      <div class="education-header">
+        <div>
+          <span class="degree">Master of Science in Computer Science</span> &mdash;
+          <span class="school">University at Buffalo, SUNY</span>
+        </div>
+        <div class="edu-dates">Graduated Feb 2024</div>
+      </div>
+      <div class="coursework">
+        <strong>Relevant Coursework:</strong> Distributed Systems, Advanced Algorithms, Operating Systems, Database Systems.
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

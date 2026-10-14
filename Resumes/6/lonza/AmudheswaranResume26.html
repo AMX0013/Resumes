@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amudheswaran Sankaranarayanan - Resume</title>
+  <style>
+    /* ==========================================================================
+       ATS-Optimized & Print-Ready Stylesheet
+       - Deterministic single-column layout for ATS parser accuracy
+       - Standard web-safe typography (Arial / Helvetica)
+       - Semantic HTML5 structure (Header, Section, Article)
+       - Native list bullets (no CSS pseudo-elements or Unicode glyph hacks)
+       - Clean direct hyperlinks without redirect tracking parameters
+       ========================================================================== */
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+      font-size: 9.3pt;
+      line-height: 1.34;
+      color: #111827;
+      background-color: #ffffff;
+      padding: 26px 34px;
+      max-width: 840px;
+      margin: 0 auto;
+    }
+
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header Section */
+    header {
+      border-bottom: 1.5px solid #111827;
+      padding-bottom: 7px;
+      margin-bottom: 11px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 20pt;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #111827;
+      text-transform: uppercase;
+      margin-bottom: 3px;
+    }
+
+    .title-subheading {
+      font-size: 9.8pt;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 5px;
+    }
+
+    .contact-info {
+      font-size: 9pt;
+      color: #4b5563;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .contact-info span {
+      display: inline-block;
+    }
+
+    .separator {
+      color: #9ca3af;
+      user-select: none;
+    }
+
+    /* Section Structure */
+    section {
+      margin-bottom: 11px;
+    }
+
+    h2 {
+      font-size: 10.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #111827;
+      border-bottom: 1.2px solid #9ca3af;
+      padding-bottom: 2px;
+      margin-bottom: 5px;
+    }
+
+    /* Summary */
+    p.summary-text {
+      text-align: justify;
+      color: #1f2937;
+      font-size: 9.3pt;
+      line-height: 1.36;
+    }
+
+    /* Technical Skills */
+    .skills-block {
+      display: flex;
+      flex-direction: column;
+      gap: 2.5px;
+    }
+
+    .skills-item {
+      font-size: 9.3pt;
+      line-height: 1.34;
+      color: #1f2937;
+    }
+
+    .skills-item strong {
+      color: #111827;
+      font-weight: 700;
+    }
+
+    /* Experience Items */
+    .experience-item {
+      margin-bottom: 10px;
+      page-break-inside: avoid;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+    }
+
+    .job-title-company {
+      font-size: 9.8pt;
+    }
+
+    .role-title {
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .company-name {
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .job-dates {
+      font-size: 9.3pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .role-summary {
+      font-size: 8.8pt;
+      font-style: italic;
+      color: #4b5563;
+      margin: 1px 0 3px 0;
+      line-height: 1.3;
+    }
+
+    /* Bullet Lists */
+    ul.bullet-list {
+      list-style-type: disc;
+      padding-left: 18px;
+      margin-top: 2px;
+    }
+
+    ul.bullet-list li {
+      margin-bottom: 3px;
+      line-height: 1.32;
+      color: #1f2937;
+      text-align: left;
+    }
+
+    /* Education */
+    .education-item {
+      margin-bottom: 6px;
+      page-break-inside: avoid;
+    }
+
+    .education-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .degree {
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .school {
+      font-size: 9.8pt;
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .edu-dates {
+      font-size: 9.3pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .coursework {
+      margin-top: 2px;
+      font-size: 8.8pt;
+      color: #374151;
+    }
+
+    .coursework strong {
+      color: #111827;
+    }
+
+    /* Print Optimization (Strict 2-Page Fit) */
+    @media print {
+      body {
+        padding: 0;
+        max-width: 100%;
+        font-size: 8.8pt;
+        line-height: 1.25;
+      }
+
+      header {
+        margin-bottom: 6px;
+        padding-bottom: 3px;
+      }
+
+      h1 {
+        font-size: 17pt;
+      }
+
+      h2 {
+        font-size: 9.8pt;
+        margin-bottom: 2px;
+      }
+
+      section {
+        margin-bottom: 6px;
+      }
+
+      .skills-item {
+        font-size: 8.6pt;
+        line-height: 1.25;
+      }
+
+      .summary-text {
+        font-size: 8.6pt;
+        line-height: 1.25;
+      }
+
+      .experience-item {
+        margin-bottom: 6px;
+        page-break-inside: avoid;
+      }
+
+      .role-summary {
+        font-size: 8.2pt;
+        margin-bottom: 2px;
+      }
+
+      ul.bullet-list li {
+        margin-bottom: 1.8px;
+        line-height: 1.25;
+      }
+
+      @page {
+        size: letter;
+        margin: 0.35in 0.42in;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HEADER / CONTACT INFO ==================== -->
+  <header>
+    <h1>Amudheswaran Sankaranarayanan</h1>
+    <div class="title-subheading">
+      Senior Software Engineer &bull; Production Systems, Real-Time Data Pipelines &amp; High-Reliability Architecture &bull; UB Alum
+    </div>
+    <div class="contact-info">
+      <span>+1 (716) 936-4552</span>
+      <span class="separator">|</span>
+      <span><a href="mailto:amudheswaran.professional@gmail.com">amudheswaran.professional@gmail.com</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://www.linkedin.com/in/amudheswaran/" target="_blank" rel="noopener noreferrer">linkedin.com/in/amudheswaran</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://github.com/AMX0013" target="_blank" rel="noopener noreferrer">github.com/AMX0013</a></span>
+    </div>
+  </header>
+
+  <!-- ==================== PROFESSIONAL SUMMARY ==================== -->
+  <section id="summary">
+    <h2>Professional Summary</h2>
+    <p class="summary-text">
+      Senior Software Engineer and Technical Lead with 6 years of experience architecting high-reliability production systems, real-time data pipelines, and mission-critical backend services in enterprise and regulated settings. Proven track record optimizing high-concurrency database architectures (SQL Server, stored procedures, indexing, Azure Data Factory ETL), streaming telemetry (Kafka, Debezium CDC, ClickHouse), and transactional integrity (transactional outbox, CQRS, 21 CFR Part 11 compliant audit logging). Experienced leading 24/7 on-call incident response, conducting root-cause triage under production heat, and enforcing strict GxP validation standards.
+    </p>
+  </section>
+
+  <!-- ==================== TECHNICAL SKILLS ==================== -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-block">
+      <div class="skills-item">
+        <strong>Languages &amp; Core Frameworks:</strong> C# / .NET, TypeScript, Python, NestJS, Java (Spring Boot), ASP.NET Core, Node.js, SQL (T-SQL, Stored Procedures)
+      </div>
+      <div class="skills-item">
+        <strong>Database Systems &amp; ETL Engineering:</strong> Microsoft SQL Server, Azure Data Factory (ADF), Index Tuning &amp; Query Optimization, Materialized Views, ClickHouse, MongoDB, PostgreSQL, Redis
+      </div>
+      <div class="skills-item">
+        <strong>Distributed Systems, Messaging &amp; Integration:</strong> Apache Kafka, Debezium (Kafka Connect CDC), Apache Flink, Transactional Outbox, CQRS, Enterprise ERP Connectors, AWS SQS / Dead Letter Queues, RESTful APIs, gRPC
+      </div>
+      <div class="skills-item">
+        <strong>Production Reliability, GxP &amp; Observability:</strong> 21 CFR Part 11 Audit Integrity, GxP Validation Lifecycle, 24/7 Production On-Call &amp; Incident Triage, OpenTelemetry (Distributed Tracing), AWS (EKS, CloudWatch), Docker, CI/CD Automation
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+  <section id="experience">
+    <h2>Professional Experience</h2>
+
+    <!-- Terralogic Role 1 -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">Terralogic Inc (<a href="https://blazeup.ai" target="_blank" rel="noopener noreferrer">Blazeup.ai</a>)</span>
+        </div>
+        <div class="job-dates">Sep 2025 &ndash; Present</div>
+      </div>
+      <p class="role-summary">
+        Directing high-availability production architecture, event-driven streaming pipelines, database optimization, and transactional audit ledgers across enterprise SaaS services.
+      </p>
+      <ul class="bullet-list">
+        <li>Built a high-throughput CDC streaming pipeline using Debezium, Kafka, and Apache Flink to sync operational records into analytical stores, creating real-time telemetry with 400-800ms synchronization latency and zero event loss.</li>
+        <li>Eliminated database lock contention and query degradation by implementing a CQRS architecture with decoupled read projections, isolating high-frequency operational reporting from core transactional write paths.</li>
+        <li>Engineered tamper-evident audit logging to record state mutations via a transactional outbox ledger with database causation IDs and idempotency keys, guaranteeing 21 CFR Part 11 electronic record integrity across services.</li>
+        <li>Isolated cross-service latency bottlenecks by standardizing OpenTelemetry distributed tracing across asynchronous workers and REST/gRPC endpoints, creating end-to-end transaction lineage exported to CloudWatch.</li>
+        <li>Deployed resilient connection pooling strategies to eliminate database starvation and socket timeouts during peak shifts, maintaining 99.99% system availability as an active on-call lead across critical pipelines.</li>
+        <li>Secured enterprise ERP and SaaS data interchange by building modular backend microservices with centralized OAuth2 token lifecycles and token-bucket rate limiting, preventing 429 API throttling during bulk synchronization.</li>
+        <li>Architected a visual DAG workflow engine with a distributed event-driven runner to coordinate multi-step operational tasks, creating automated state tracking and human-in-the-loop validation checkpoints.</li>
+        <li>Stopped overlapping shift timesheets across 10,000+ daily operational records by evaluating interval boundaries in memory and enforcing optimistic version checks before committing database transactions.</li>
+        <li>Developed an automated analytical query service to transform natural language requests into validated SQL and ClickHouse queries, creating parameterized, sanitized execution paths that prevent unauthorized data access.</li>
+        <li>Prevented cross-service regression escapes by conducting rigorous Low-Level Design (LLD) reviews and establishing automated contract validation suites, standardizing testing protocols adopted by 14 platform engineers.</li>
+        <li>Engineered a centralized telemetry dashboard to monitor worker health, message queue lag, and database transaction rates across services, delivering real-time operational visibility into unified production monitors.</li>
+        <li>Eliminated unauthorized cross-tenant mutations by building a decoupled RBAC policy engine and granular entitlement filters, creating strict data isolation across distributed production services.</li>
+      </ul>
+    </article>
+
+    <!-- Terralogic Role 2 -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Founding Software Developer</span> &mdash;
+          <span class="company-name">Terralogic Inc (<a href="https://blazeup.ai" target="_blank" rel="noopener noreferrer">Blazeup.ai</a>)</span>
+        </div>
+        <div class="job-dates">Sep 2024 &ndash; Sep 2025</div>
+      </div>
+      <p class="role-summary">
+        Engineered foundational backend microservices, real-time audit change streams, and high-concurrency database mechanisms from inception to production.
+      </p>
+      <ul class="bullet-list">
+        <li>Built a shared transactional outbox library to eliminate dual-write inconsistencies between transactional databases and message streams, creating guaranteed at-least-once event delivery and eliminating phantom state commits.</li>
+        <li>Guaranteed strict audit compliance by engineering an automated change-stream worker with durable Kafka message publishing, creating tamper-resistant event histories and automated anomaly alerts for all ledger mutations.</li>
+        <li>Zero data collision incidents across concurrent operations by implementing an in-memory interval validation algorithm and optimistic locking controls, ensuring absolute data accuracy before database persistence.</li>
+        <li>Deployed a serverless batch document-processing service on AWS Lambda to parse structured batch records, creating an automated data extraction pipeline that populates financial ledgers without human intervention.</li>
+        <li>Accelerated reporting query throughput by 3x by tuning database index coverage, rewriting unoptimized subqueries, and implementing materialized aggregations for high-frequency operational dashboards.</li>
+      </ul>
+    </article>
+
+    <!-- JerseySTEM -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">JerseySTEM</span>
+        </div>
+        <div class="job-dates">Feb 2024 &ndash; Sep 2024</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Built an asynchronous inquiry triage pipeline using FastAPI and Python to process incoming support tickets, creating zero-touch categorization and routing that cut response delays by 60%.</li>
+        <li>Automated volunteer onboarding workflows by developing a candidate evaluation engine that scores applicant qualifications against technical specifications, reducing manual review cycles by 70%.</li>
+        <li>Cut administrative processing toil by 50% by engineering asynchronous ingestion workers that parse unstructured communications and extract validated metadata into database collections.</li>
+      </ul>
+    </article>
+
+    <!-- Brani -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Developer</span> &mdash;
+          <span class="company-name">Brani</span>
+        </div>
+        <div class="job-dates">Oct 2021 &ndash; Aug 2022</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Accelerated order processing pipelines by modernizing legacy desktop applications into modular Java Spring Boot microservices, creating decoupled domain boundaries, REST/GraphQL APIs, and clean service contracts.</li>
+        <li>Integrated AWS SQS message buffers and Dead Letter Queues to absorb sudden transaction bursts, creating resilient ingestion workers that process 50,000+ events per minute without service degradation.</li>
+      </ul>
+    </article>
+
+    <!-- Deloitte -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">Deloitte</span>
+        </div>
+        <div class="job-dates">Sep 2020 &ndash; Oct 2021</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Engineered end-to-end ETL pipelines in Azure Data Factory to ingest Materialized Views into SQL Server, executing modular stored procedures that cleaned, validated, and transformed 10M+ records for automated calculation engines.</li>
+        <li>Accelerated quarterly calculation runtimes by 2.5x by optimizing T-SQL stored procedures, rebuilding clustered indexes, and tuning partition boundaries to eliminate batch execution bottlenecks.</li>
+      </ul>
+    </article>
+
+    <!-- Brani Financial -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Developer</span> &mdash;
+          <span class="company-name">Brani</span>
+        </div>
+        <div class="job-dates">Aug 2019 &ndash; Sep 2020</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Architected 15+ secure RESTful microservices in Java Spring Boot to modernize legacy desktop financial systems, creating automated double-entry ledger reconciliation and compliant audit trails with zero discrepancy.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ==================== EDUCATION ==================== -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education-item">
+      <div class="education-header">
+        <div>
+          <span class="degree">Master of Science in Computer Science</span> &mdash;
+          <span class="school">University at Buffalo, SUNY</span>
+        </div>
+        <div class="edu-dates">Graduated Feb 2024</div>
+      </div>
+      <div class="coursework">
+        <strong>Relevant Coursework:</strong> Distributed Systems, Advanced Algorithms, Operating Systems, Database Systems.
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

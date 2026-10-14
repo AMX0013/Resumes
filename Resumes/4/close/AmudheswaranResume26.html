@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amudheswaran Sankaranarayanan - Resume</title>
+  <style>
+    /* ATS-Optimized & Print-Ready Stylesheet */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.28;
+      color: #111827;
+      background-color: #ffffff;
+      padding: 18px 26px;
+      max-width: 850px;
+      margin: 0 auto;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: #111827;
+      text-decoration: none;
+    }
+
+    header {
+      margin-bottom: 5px;
+      border-bottom: 1.5px solid #111827;
+      padding-bottom: 3px;
+    }
+
+    h1 {
+      font-size: 16pt;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      color: #111827;
+      margin-bottom: 2px;
+      line-height: 1.1;
+    }
+
+    .title-subheading {
+      font-size: 9.1pt;
+      font-weight: 700;
+      color: #1f2937;
+      margin-bottom: 3px;
+      line-height: 1.2;
+    }
+
+    .contact-info {
+      font-size: 8.5pt;
+      color: #374151;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+      line-height: 1.2;
+    }
+
+    .contact-info .separator {
+      color: #9ca3af;
+    }
+
+    h2 {
+      font-size: 9.6pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #111827;
+      border-bottom: 1px solid #d1d5db;
+      padding-bottom: 1.5px;
+      margin-top: 4px;
+      margin-bottom: 2px;
+    }
+
+    .summary-text {
+      font-size: 8.4pt;
+      color: #1f2937;
+      line-height: 1.25;
+      text-align: justify;
+    }
+
+    .skills-block {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5px;
+    }
+
+    .skills-item {
+      font-size: 8.2pt;
+      color: #1f2937;
+      line-height: 1.23;
+    }
+
+    .skills-item strong {
+      color: #111827;
+    }
+
+    .experience-item {
+      margin-bottom: 4px;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+      page-break-after: avoid;
+    }
+
+    .job-title-company {
+      font-size: 9.1pt;
+      color: #111827;
+    }
+
+    .role-title {
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .company-name {
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .job-dates {
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .role-summary {
+      font-size: 8.1pt;
+      font-style: italic;
+      color: #4b5563;
+      margin: 1px 0 2px 0;
+      line-height: 1.21;
+    }
+
+    ul.bullet-list {
+      list-style-type: disc;
+      padding-left: 15px;
+      margin-top: 1px;
+    }
+
+    ul.bullet-list li {
+      margin-bottom: 1.6px;
+      line-height: 1.23;
+      color: #1f2937;
+      text-align: left;
+      page-break-inside: avoid;
+    }
+
+    .education-item {
+      margin-bottom: 2px;
+      page-break-inside: avoid;
+    }
+
+    .education-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .degree {
+      font-size: 9pt;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .school {
+      font-size: 9pt;
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .edu-dates {
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .coursework {
+      margin-top: 1px;
+      font-size: 8.1pt;
+      color: #374151;
+      line-height: 1.22;
+    }
+
+    .coursework strong {
+      color: #111827;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        max-width: 100%;
+        font-size: 8.8pt;
+        line-height: 1.25;
+      }
+
+      header {
+        margin-bottom: 3px;
+        padding-bottom: 2px;
+      }
+
+      h1 {
+        font-size: 15.5pt;
+      }
+
+      h2 {
+        font-size: 9.4pt;
+        margin-top: 3px;
+        margin-bottom: 2px;
+      }
+
+      section {
+        margin-bottom: 3.5px;
+      }
+
+      .experience-item {
+        margin-bottom: 3.5px;
+      }
+
+      .job-header {
+        page-break-after: avoid;
+      }
+
+      .role-summary {
+        font-size: 8pt;
+        margin-bottom: 1.5px;
+      }
+
+      ul.bullet-list li {
+        margin-bottom: 1.4px;
+        line-height: 1.21;
+        page-break-inside: avoid;
+      }
+
+      @page {
+        size: letter;
+        margin: 0.30in 0.36in;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HEADER / CONTACT INFO ==================== -->
+  <header>
+    <h1>Amudheswaran Sankaranarayanan</h1>
+    <div class="title-subheading">
+      Senior Backend Platform &amp; Applied AI Engineer &bull; Python &bull; TypeScript &bull; Distributed Systems &bull; UB Alum
+    </div>
+    <div class="contact-info">
+      <span>+1 (716) 936-4552</span>
+      <span class="separator">|</span>
+      <span><a href="mailto:amudheswaran.professional@gmail.com">amudheswaran.professional@gmail.com</a></span>
+    </div>
+  </header>
+
+  <!-- ==================== PROFESSIONAL SUMMARY ==================== -->
+  <section id="summary">
+    <h2>Professional Summary</h2>
+    <p class="summary-text">
+      Backend platform and applied AI engineer with 5+ years of experience architecting multi-tenant SaaS platforms, distributed data streaming, and autonomous agent infrastructure across Python (FastAPI, Pydantic, LangGraph), TypeScript (NestJS), and C#/.NET. Core contributor at Blazeup, engineering an in-house CRM, modular connector ecosystems inspired by n8n, and Blazey—a production agent harness with vector memory and dynamic reflection. Combines deep distributed systems craftsmanship (Kafka CDC, MongoDB, Redis, WebSockets) with production observability and API design rigor across AWS.
+    </p>
+  </section>
+
+  <!-- ==================== TECHNICAL SKILLS ==================== -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-block">
+      <div class="skills-item">
+        <strong>Languages &amp; Core Frameworks:</strong> Python, FastAPI, Pydantic, TypeScript, NestJS, Node.js, C#, .NET, ASP.NET Core, Angular, SQL
+      </div>
+      <div class="skills-item">
+        <strong>AI, Agentic Systems &amp; Retrieval:</strong> Agent Harnesses, LangGraph, Model Context Protocol (MCP), Vector Search, Token Budgeting, Reflection Loops, Tool Routing
+      </div>
+      <div class="skills-item">
+        <strong>Real-Time &amp; Communications:</strong> WebSockets, WebRTC Signaling, Inbound Webhooks, Redis Pub/Sub, Twilio Voice/SMS Integrations, Event-Driven Architecture
+      </div>
+      <div class="skills-item">
+        <strong>Distributed Systems &amp; Streaming:</strong> Apache Kafka, Debezium (CDC), Apache Flink, Transactional Outbox, Idempotent Consumers, Redis (Locks, Token Buckets)
+      </div>
+      <div class="skills-item">
+        <strong>Databases &amp; Persistence:</strong> MongoDB (Document Store &amp; Vector Indexing), PostgreSQL, ClickHouse (Columnar OLAP), Redis, Elasticsearch
+      </div>
+      <div class="skills-item">
+        <strong>Cloud, DevOps &amp; Observability:</strong> AWS, Docker, Kubernetes, OpenTelemetry, Distributed Tracing, CI/CD Automation, pytest, xUnit, Git
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+  <section id="experience">
+    <h2>Professional Experience</h2>
+
+    <!-- Terralogic / Blazeup — Unified Role -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">Terralogic Inc (<a href="https://blazeup.ai" target="_blank" rel="noopener noreferrer">Blazeup.ai</a>)</span>
+        </div>
+        <div class="job-dates">Feb 2024 &ndash; Present</div>
+      </div>
+      <p class="role-summary">
+        Directing backend platform architecture, CRM data layers, modular workflow integrations, and the Blazey agentic runtime.
+      </p>
+      <ul class="bullet-list">
+        <li>Built Blazey by pivoting from Microsoft Semantic Kernel to LangGraph to eliminate rigid linear pipelines, orchestrating cyclical agent workflows with Python FastAPI, C# APIs, and multi-tenant MongoDB vector memory.</li>
+        <li>Cut runtime inference costs by 25% and eliminated context drift by engineering token budgeting, hybrid reranking, and dynamic reflection loops across multi-turn agent execution trajectories to preserve reasoning fidelity.</li>
+        <li>Engineered a natural language analytics agent using Python, SQLAlchemy, and Pydantic to translate user queries into optimized ClickHouse SQL, automatically provisioning Materialized Views and dynamic reporting schemas.</li>
+        <li>Hardened agent execution boundaries across microservices by implementing dual-identity RBAC—delegating user JWTs for interactive actions while confining autonomous background loops to sandboxed service principals.</li>
+        <li>Scaled platform interoperability by authoring modular connector SDKs across Stripe, QuickBooks, Slack, Jira, and Google Workspace, exposing bi-directional webhooks and APIs as Agent MCP tools for autonomous workflows.</li>
+        <li>Architected an n8n-inspired workflow execution engine in NestJS and Python to chain multi-step business actions across disparate SaaS APIs, supporting dynamic parameter resolution and automated failure rollbacks.</li>
+        <li>Delivered Blazeup's in-house CRM module with Angular 15+ and NestJS—implementing custom sales pipeline stages, lead tracking, and automated outreach cadences—securing the company's first paying enterprise customer.</li>
+        <li>Built an in-house ticketing and service desk system featuring multi-channel intake, SLA escalation matrices, and automated ticket routing, resolving mission-critical customer escalations without third-party SaaS tools.</li>
+        <li>Eliminated 8s+ OLTP connection bottlenecks caused by heavy MongoDB aggregations by decoupling analytics to ClickHouse via a graph query builder, restoring real-time dashboard fidelity at 45ms p99 latency.</li>
+        <li>Achieved sub-second replication from MongoDB to ClickHouse by deploying a Debezium, Kafka, and Apache Flink CDC pipeline, propagating CausationIds through distributed traces to keep real-time dashboards fully observable.</li>
+        <li>Built a modular ingestion pipeline with declarative schema-mapping adapters to replace bespoke one-off migration scripts, shrinking enterprise onboarding from 3 weeks to 2 days across 450k+ records.</li>
+        <li>Eliminated message loss and accelerated Kafka failure triaging by 10x by authoring an idempotent producer/consumer wrapper with a transactional outbox pattern, OpenTelemetry logging, and GCP Cloud Monitoring alerts.</li>
+        <li>Architected full-stack US payroll workflows using Angular 15+, NestJS, and C#/.NET services, engineering company tax setup, employee W-4 withholdings, direct deposit routing, and automated batch payouts via CheckHQ APIs.</li>
+        <li>Built a centralized superadmin command center with Angular and TypeScript, delivering real-time cross-tenant payroll run tracking, gross-to-net tax calculation auditing, and automated ACH disbursement failure alerts.</li>
+        <li>Standardized high-performance REST and gRPC service contracts between C#/.NET Core and Python microservices, enforcing invariant validation boundaries with xUnit test suites across release gates.</li>
+        <li>Stopped overlapping shift timesheets by implementing an in-memory interval-scheduling engine that evaluates concurrent clock-in boundaries and overtime rules, streaming verified hours directly into payroll pay runs.</li>
+      </ul>
+    </article>
+
+    <!-- Deloitte — C# / .NET Developer -->
+    <article class="experience-item" style="page-break-before: always;">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Developer</span> &mdash;
+          <span class="company-name">Deloitte, India</span>
+        </div>
+        <div class="job-dates">Aug 2019 &ndash; Aug 2022</div>
+      </div>
+      <p class="role-summary">
+        Built high-throughput C#/.NET microservices, Kafka event pipelines, Angular SPAs, and cloud-native AWS deployments across enterprise client engagements.
+      </p>
+      <ul class="bullet-list">
+        <li>Built responsive enterprise incentive compensation portals with Angular and TypeScript, designing interactive commission statement viewers, dispute workflow forms, and dynamic tier-tracking performance dashboards.</li>
+        <li>Scaled enterprise calculation platform APIs by developing C#, ASP.NET Core, and Entity Framework Core microservices across SQL Server and DB2, securing RESTful Web APIs with OAuth2/JWT alongside legacy WCF SOAP integrations.</li>
+        <li>Engineered the migration of legacy WCF SOAP service contracts to ASP.NET Core RESTful APIs and gRPC endpoints, establishing OpenAPI specifications and backward-compatible schemas for enterprise consumers.</li>
+        <li>Buffered flash-sale spikes of 50,000+ events per minute by engineering a Kafka event-driven layer with Confluent.Kafka, tuning consumer groups, partition assignments, and Dead Letter Queue retry policies.</li>
+        <li>Eliminated Kafka consumer lag and rebalancing thrash by auditing consumer group offsets and tuning partition assignment, replication factor, and message retention to restore throughput during sustained surge conditions.</li>
+        <li>Architected double-entry financial ledger microservices in C#/.NET to modernize legacy desktop systems, creating automated balance reconciliation engines and compliant financial audit trails with zero transaction discrepancy.</li>
+        <li>Engineered complex SQL Server stored procedures and user-defined functions with ACID-compliant transaction isolation levels, guaranteeing data consistency across high-concurrency payroll reconciliation runs.</li>
+        <li>Accelerated financial ledger calculations across 10M+ enterprise transaction records by 2.5x through optimizing Azure Data Factory ETL pipelines and SQL Server stored procedures, eliminating quarterly batch bottlenecks.</li>
+        <li>Decomposed monolithic legacy checkout workflows into decoupled C#/.NET microservices and REST APIs, establishing independent deployment lifecycles and clean service contracts to isolate high-traffic payment failures.</li>
+        <li>Eliminated thread-pool starvation under peak transaction surges by refactoring legacy synchronous database I/O to non-blocking async/await Task patterns in ASP.NET Core, restoring steady-state CPU utilization.</li>
+        <li>Developed XML/JSON messaging interfaces and WCF service endpoints to schedule recurring background batch jobs via Control-M, with Python reconciliation utilities to validate transactional data against source records.</li>
+        <li>Enforced enterprise frontend testing standards by authoring Jasmine and Karma unit test suites for Angular component libraries, achieving 85%+ code coverage across critical financial transaction workflows.</li>
+        <li>Cut intermittent service timeout rates by profiling Entity Framework queries and indexing execution plans across SQL Server and DB2, while systematically clearing SonarQube and Fortify vulnerabilities across sprint cycles.</li>
+        <li>Engineered cloud-native deployments on AWS with PostgreSQL using Docker, Red Hat OpenShift, and Kestrel, following Twelve-Factor App methodology for stateless, environment-agnostic service configuration.</li>
+        <li>Hardened release quality by automating CI/CD pipelines across Jenkins, Git/Bitbucket, NuGet, and UrbanCode Deploy, executing xUnit, NUnit, Moq, and SpecFlow test suites to enforce strict TDD/BDD validation gates.</li>
+        <li>Led design reviews, system design documents, and technical white papers; ran Agile/Scrum delivery in Jira and mentored junior developers on C#/.NET architecture patterns and microservice decomposition principles.</li>
+      </ul>
+    </article>
+
+  </section>
+
+  <!-- ==================== EDUCATION ==================== -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education-item">
+      <div class="education-header">
+        <div>
+          <span class="degree">Master of Science in Computer Science</span> &mdash;
+          <span class="school">University at Buffalo, SUNY</span>
+        </div>
+        <div class="edu-dates">Graduated Feb 2024</div>
+      </div>
+      <div class="coursework">
+        <strong>Relevant Coursework:</strong> Distributed Systems, Advanced Algorithms, Operating Systems, Database Systems.
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

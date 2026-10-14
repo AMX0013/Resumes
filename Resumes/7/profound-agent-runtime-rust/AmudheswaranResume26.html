@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amudheswaran Sankaranarayanan - Resume</title>
+  <style>
+    /* ==========================================================================
+       ATS-Optimized & Print-Ready Stylesheet
+       - Deterministic single-column layout for ATS parser accuracy
+       - Standard web-safe typography (Arial / Helvetica)
+       - Semantic HTML5 structure (Header, Section, Article)
+       - Native list bullets (no CSS pseudo-elements or Unicode glyph hacks)
+       - Clean direct hyperlinks without redirect tracking parameters
+       ========================================================================== */
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.30;
+      color: #111827;
+      background-color: #ffffff;
+      padding: 18px 26px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header Section */
+    header {
+      border-bottom: 1.5px solid #111827;
+      padding-bottom: 4px;
+      margin-bottom: 6px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 18pt;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #111827;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+
+    .title-subheading {
+      font-size: 9.2pt;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 3px;
+    }
+
+    .contact-info {
+      font-size: 8.4pt;
+      color: #4b5563;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .contact-info span {
+      display: inline-block;
+    }
+
+    .separator {
+      color: #9ca3af;
+      user-select: none;
+    }
+
+    /* Section Structure */
+    section {
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-size: 10pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #111827;
+      border-bottom: 1.2px solid #9ca3af;
+      padding-bottom: 2px;
+      margin-bottom: 3.5px;
+    }
+
+    .summary-text {
+      font-size: 8.6pt;
+      color: #1f2937;
+      line-height: 1.31;
+      text-align: justify;
+    }
+
+    /* Skills Block */
+    .skills-block {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .skills-item {
+      font-size: 8.4pt;
+      color: #1f2937;
+      line-height: 1.26;
+    }
+
+    .skills-item strong {
+      color: #111827;
+    }
+
+    /* Experience Items */
+    .experience-item {
+      margin-bottom: 5.5px;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+      page-break-after: avoid;
+    }
+
+    .job-title-company {
+      font-size: 9.1pt;
+      color: #111827;
+    }
+
+    .role-title {
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .company-name {
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .job-dates {
+      font-size: 8.6pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .role-summary {
+      font-size: 8.2pt;
+      font-style: italic;
+      color: #4b5563;
+      margin: 1px 0 2px 0;
+      line-height: 1.23;
+    }
+
+    /* Bullet Lists */
+    ul.bullet-list {
+      list-style-type: disc;
+      padding-left: 17px;
+      margin-top: 1px;
+    }
+
+    ul.bullet-list li {
+      margin-bottom: 2.1px;
+      line-height: 1.28;
+      color: #1f2937;
+      text-align: left;
+      page-break-inside: avoid;
+    }
+
+    /* Education */
+    .education-item {
+      margin-bottom: 2px;
+      page-break-inside: avoid;
+    }
+
+    .education-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .degree {
+      font-size: 9.1pt;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .school {
+      font-size: 9.1pt;
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .edu-dates {
+      font-size: 8.6pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .coursework {
+      margin-top: 1px;
+      font-size: 8.2pt;
+      color: #374151;
+      line-height: 1.25;
+    }
+
+    .coursework strong {
+      color: #111827;
+    }
+
+    /* Print Optimization */
+    @media print {
+      body {
+        padding: 0;
+        max-width: 100%;
+        font-size: 8.7pt;
+        line-height: 1.28;
+      }
+
+      header {
+        margin-bottom: 4.5px;
+        padding-bottom: 2px;
+      }
+
+      h1 {
+        font-size: 16.5pt;
+      }
+
+      h2 {
+        font-size: 9.6pt;
+        margin-bottom: 2px;
+      }
+
+      section {
+        margin-bottom: 5px;
+      }
+
+      .experience-item {
+        margin-bottom: 4.5px;
+      }
+
+      .role-summary {
+        font-size: 8pt;
+        margin-bottom: 1.5px;
+      }
+
+      ul.bullet-list li {
+        margin-bottom: 1.7px;
+        line-height: 1.26;
+      }
+
+      @page {
+        size: letter;
+        margin: 0.30in 0.36in;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HEADER / CONTACT INFO ==================== -->
+  <header>
+    <h1>Amudheswaran Sankaranarayanan</h1>
+    <div class="title-subheading">
+      Senior Backend &amp; Agent Runtime Systems Engineer &bull; Rust, Distributed Systems &amp; Workflow Orchestration &bull; UB Alum
+    </div>
+    <div class="contact-info">
+      <span>+1 (716) 936-4552</span>
+      <span class="separator">|</span>
+      <span><a href="mailto:amudheswaran.professional@gmail.com">amudheswaran.professional@gmail.com</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://www.linkedin.com/in/amudheswaran/" target="_blank" rel="noopener noreferrer">linkedin.com/in/amudheswaran</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://github.com/AMX0013" target="_blank" rel="noopener noreferrer">github.com/AMX0013</a></span>
+    </div>
+  </header>
+
+  <!-- ==================== PROFESSIONAL SUMMARY ==================== -->
+  <section id="summary">
+    <h2>Professional Summary</h2>
+    <p class="summary-text">
+      Senior Backend &amp; Agent Runtime Systems Engineer with 6 years of experience (2019&ndash;Present) architecting distributed workflow execution engines, real-time control planes, and high-performance backend platforms. Creator of Siayn, a native Rust DAG orchestration runtime featuring topological scheduling, DFS cycle rejection, multi-mode job execution (blocking, streaming, fire-and-forget), and zero-raw-file SQL persistence. Proven track record designing Rust-first services (Rust 2024, Tokio, Axum), PostgreSQL repositories with Row-Level Security (RLS) tenant isolation, and real-time event streaming planes (NDJSON SSE, WebSockets). Deep mastery of distributed systems patterns&mdash;transactional outboxes, idempotent deduplication, Redis locking, Kafka/NATS backpressure buffering, and OpenTelemetry observability. Experienced systems builder committed to operational excellence, secure model provider integrations, and mentoring engineering teams to ship production-grade agent runtimes.
+    </p>
+  </section>
+
+  <!-- ==================== TECHNICAL SKILLS ==================== -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-block">
+      <div class="skills-item">
+        <strong>Languages &amp; Core Frameworks:</strong> Rust (Rust 2024, Tokio, Axum, Serde, Rusqlite), Python (asyncio, FastAPI, Pydantic, SQLAlchemy), Java (Spring Boot), TypeScript (NestJS, React), SQL, Go, C/C++, REST APIs, gRPC, Microservices
+      </div>
+      <div class="skills-item">
+        <strong>Runtime &amp; Workflow Engines:</strong> DAG Orchestration (Topological Schedulers, DFS Cycle Detection), Real-Time Control Plane, Multi-Mode Job Execution (Blocking, Streaming, Fire-and-Forget), Replay Ledgers, Playwright Runtime, Model Context Protocol (MCP)
+      </div>
+      <div class="skills-item">
+        <strong>Distributed Systems &amp; Streaming:</strong> Apache Kafka, NATS, Apache Flink, Redis Caching &amp; State, Real-Time Delivery (SSE, WebSockets), Transactional Outbox, Idempotency Keys, Backpressure &amp; Retry Policies, SQS, Dead Letter Queues
+      </div>
+      <div class="skills-item">
+        <strong>Databases, Multi-Tenancy &amp; Security:</strong> PostgreSQL (ANSI SQL, RLS Tenant Isolation, Indexing, Query Tuning, Migrations), SQLite (WAL Concurrency), ClickHouse (Columnar OLAP), MongoDB Atlas, API Auth (OAuth2, RBAC, JWT, Model Provider Secrets)
+      </div>
+      <div class="skills-item">
+        <strong>Cloud, Testing &amp; Observability:</strong> Docker Containers, Kubernetes (AWS EKS), Modern CI/CD (GitHub Actions), OpenTelemetry, Prometheus, Grafana, MLflow Benchmarks, Automated Contract Testing (Pytest, JUnit, Mockito, Cucumber BDD), LLDs
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+  <section id="experience">
+    <h2>Professional Experience</h2>
+
+    <!-- Stealth / Siayn -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Founder &amp; Principal Systems Engineer (Solo)</span> &mdash;
+          <span class="company-name">Stealth (<a href="https://github.com/AMX0013/Siayn" target="_blank" rel="noopener noreferrer">Siayn</a>)</span>
+        </div>
+        <div class="job-dates">Sep 2026 &ndash; Present</div>
+      </div>
+      <p class="role-summary">
+        Sole creator and systems engineer building the full-stack platform end-to-end&mdash;spanning native Rust DAG scheduling, local ROCm GPU inference, SQLite WAL persistence, and React visual studio.
+      </p>
+      <ul class="bullet-list">
+        <li>Built the entire platform from scratch as solo engineer, architecting a multithreaded DAG orchestrator in Rust (Tokio, Axum) with topological sorting, DFS cycle rejection, and error routing to run user-monitored browser workflows.</li>
+        <li>Preserved authenticated enterprise sessions across headless runs by engineering an autonomous multi-profile Playwright runtime in Rust, enforcing zero cookie leakage while capturing 60 FPS session GIF replays.</li>
+        <li>Eliminated expensive autoregressive LLM calls during browser tasks by building a fast System 1 scoring engine running dual models warm in GPU VRAM, stabilizing intent triage latency under 200ms.</li>
+        <li>Guaranteed crash-safe execution telemetry by architecting a zero-raw-file storage engine with SQLite Write-Ahead Logging (WAL) and automated ANSI PostgreSQL exports, isolating concurrent read transactions from high-throughput sequential writes.</li>
+      </ul>
+    </article>
+
+    <!-- Terralogic / Blazeup.ai -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">Terralogic Inc (<a href="https://blazeup.ai" target="_blank" rel="noopener noreferrer">Blazeup.ai</a>)</span>
+        </div>
+        <div class="job-dates">Sep 2024 &ndash; Sep 2026</div>
+      </div>
+      <p class="role-summary">
+        Directing full-stack SaaS architecture, autonomous data agents, production eval harnesses, and real-time distributed streaming infrastructure.
+      </p>
+      <ul class="bullet-list">
+        <li>Architected enterprise Model Context Protocol (MCP) connectors in Python (asyncio, Pydantic) across 40+ microservices with dual-identity RBAC, delegating user JWTs for synchronous actions while sandboxing autonomous worker loops for zero-trust compliance.</li>
+        <li>Built productized agent evaluation frameworks using MLflow benchmarks, golden scenario datasets, and contract tests for tool schemas, catching multi-step tool-misuse regressions to reduce production hallucination rates to under 0.3%.</li>
+        <li>Absorbed peak write bursts across distributed streaming pipelines by expanding Flink unaligned checkpoints and tuning Kafka Debezium CDC dual-batch sink windows, eliminating ClickHouse part fragmentation to stabilize consumer lag at 400ms.</li>
+        <li>Eradicated cross-datastore dual-write gaps between MongoDB and Kafka by authoring a shared NestJS transactional outbox library, enforcing at-least-once delivery semantics and deterministic consumer deduplication across all distributed state mutations.</li>
+        <li>Stopped concurrent task collision across distributed pipelines by engineering a distributed Redis locking and interval-scheduling engine that validates execution leases and optimistic version keys before committing workflow state to the primary datastore.</li>
+        <li>Cut Time-to-First-Token (TTFT) by 65% and achieved an 80%+ KV-cache hit rate by deploying Qwen 2.5 on SGLang with RadixAttention prefix caching on AWS EKS GPU node pools, eliminating redundant tool-schema re-ingestion across multi-turn agent hops.</li>
+        <li>Accelerated multi-hop agent tool execution by deploying a task-to-model routing classifier between frontier LLMs and lightweight SLMs, mitigating over-escalation to expensive models and slashing per-task inference costs by 32% under strict latency budgets.</li>
+        <li>Deployed OpenTelemetry Collector daemonsets across Docker containers and Kubernetes node pools to pipe traces and tool-call metrics into Prometheus and Grafana, slashing mean-time-to-detection (MTTD) for async worker thread contention and tool timeout anomalies.</li>
+        <li>Led and mentored 5 cross-functional engineers on distributed systems hygiene and architecture governance standards, mandating explainable Low-Level Designs (LLDs) and live-fire staging runs on deep PRs that eliminated production regressions across workstreams.</li>
+        <li>Eliminated premature timeout drop-offs across workflow tasks and agent loops by investigating false 94% auto-solve metrics masking silent 24-hour failures, establishing worker heartbeats and persistent receipt logging to enforce strict business acceptance criteria.</li>
+      </ul>
+    </article>
+
+    <!-- JerseySTEM -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">JerseySTEM</span>
+        </div>
+        <div class="job-dates">Feb 2024 &ndash; Sep 2024</div>
+      </div>
+      <p class="role-summary">
+        Developed agentic orchestration workflows, automated retrieval pipelines, and machine learning scoring engines.
+      </p>
+      <ul class="bullet-list">
+        <li>Automated ticket triage by deploying a stateful LangGraph and FastAPI Python orchestration pipeline, eliminating manual review through deterministic routing of multi-intent inquiries.</li>
+        <li>Built an applicant matching engine using Scikit-learn and PyTorch to score unstructured resumes, establishing automated role-fit rankings that eliminated manual screening backlogs.</li>
+        <li>Eliminated policy hallucinations across organizational inquiries by implementing an Agentic RAG pipeline on MongoDB Atlas Vector Search, grounding LLM tool responses in verified procedural knowledge.</li>
+        <li>Engineered reusable agent tool wrappers in Python with Pydantic contract validation and Pytest regression suites, preventing runtime tool-call schema mismatch across third-party API integrations.</li>
+        <li>Led and mentored 5 engineers on prompt engineering hygiene and schema contract testing, mandating automated CI regression gates that eliminated breaking tool updates prior to production deployment.</li>
+      </ul>
+    </article>
+
+    <!-- Deloitte -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">Deloitte</span>
+        </div>
+        <div class="job-dates">Sep 2020 &ndash; Oct 2021</div>
+      </div>
+      <p class="role-summary">
+        Engineered enterprise data layer pipelines, SQL optimizations, and automated Java test harnesses across financial reporting platforms.
+      </p>
+      <ul class="bullet-list">
+        <li>Eliminated quarterly accounting bottlenecks across 10M+ enterprise ledger records by optimizing Azure Data Factory ETL pipelines and SQL stored procedures for parallel execution.</li>
+        <li>Built automated regression test suites in Java using Cucumber BDD and JUnit, translating complex financial calculation rules into executable Gherkin scenarios to eliminate calculation defect escapes.</li>
+        <li>Hardened enterprise ingestion pipelines against cutover failures by profiling and refactoring failing Python ETL scripts, ensuring zero data loss across mission-critical financial reporting tables.</li>
+      </ul>
+    </article>
+
+    <!-- Brani Financial -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Developer</span> &mdash;
+          <span class="company-name">Brani</span>
+        </div>
+        <div class="job-dates">Aug 2019 &ndash; Sep 2020</div>
+      </div>
+      <p class="role-summary">
+        Architected Java Spring Boot REST microservices and automated reconciliation gates across multi-tenant accounting databases.
+      </p>
+      <ul class="bullet-list">
+        <li>Architected secure Java Spring Boot REST microservices to modernize legacy desktop workflows, establishing automated double-entry ledger reconciliation and immutable audit trails.</li>
+        <li>Guaranteed financial data integrity across multi-tenant tax ledgers by implementing strict transactional validation gates and automated JUnit suites, preventing rounding and balance discrepancies.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ==================== EDUCATION ==================== -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education-item">
+      <div class="education-header">
+        <div>
+          <span class="degree">Master of Science in Computer Science</span> &mdash;
+          <span class="school">University at Buffalo, SUNY</span>
+        </div>
+        <div class="edu-dates">Graduated Feb 2024</div>
+      </div>
+      <div class="coursework">
+        <strong>Relevant Coursework:</strong> Distributed Systems, Advanced Algorithms, Operating Systems, Database Systems.
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

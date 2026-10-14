@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amudheswaran Sankaranarayanan - Senior Full Stack Java / Angular Developer with Kafka</title>
+  <style>
+    /* Reset & Base Fonts */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 8.55pt;
+      line-height: 1.24;
+      color: #1f2937;
+      background-color: #ffffff;
+      padding: 24px 32px;
+      max-width: 8.5in;
+      margin: 0 auto;
+    }
+
+    /* Links */
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 5px;
+      border-bottom: 1.5px solid #111827;
+      padding-bottom: 4px;
+    }
+
+    h1 {
+      font-size: 16.5pt;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #111827;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+
+    .title-subheading {
+      font-size: 8.7pt;
+      font-weight: 700;
+      color: #1f2937;
+      margin-bottom: 2px;
+      letter-spacing: 0.01em;
+    }
+
+    .contact-info {
+      font-size: 8.1pt;
+      color: #4b5563;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 5px;
+      align-items: center;
+    }
+
+    .contact-info span {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .separator {
+      color: #9ca3af;
+      font-weight: 400;
+    }
+
+    /* Section Structure */
+    section {
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      font-size: 9.3pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #111827;
+      border-bottom: 1px solid #d1d5db;
+      padding-bottom: 1px;
+      margin-bottom: 3px;
+    }
+
+    /* Professional Summary */
+    .summary-text {
+      font-size: 8.2pt;
+      line-height: 1.25;
+      color: #374151;
+      text-align: justify;
+    }
+
+    /* Technical Skills */
+    .skills-block {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5px;
+    }
+
+    .skills-item {
+      font-size: 8.1pt;
+      line-height: 1.22;
+      color: #374151;
+    }
+
+    .skills-item strong {
+      color: #111827;
+      font-weight: 700;
+    }
+
+    /* Experience */
+    .experience-item {
+      margin-bottom: 4.5px;
+      page-break-inside: avoid;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+    }
+
+    .job-title-company {
+      font-size: 8.9pt;
+      color: #111827;
+    }
+
+    .role-title {
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .company-name {
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .job-dates {
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .role-summary {
+      font-size: 8.1pt;
+      font-style: italic;
+      color: #4b5563;
+      margin: 1px 0 2px 0;
+      line-height: 1.20;
+    }
+
+    /* Bullet Lists */
+    ul.bullet-list {
+      list-style-type: disc;
+      padding-left: 16px;
+      margin-top: 1px;
+    }
+
+    ul.bullet-list li {
+      margin-bottom: 1.8px;
+      line-height: 1.24;
+      color: #1f2937;
+      text-align: left;
+    }
+
+    /* Education */
+    .education-item {
+      margin-bottom: 2px;
+      page-break-inside: avoid;
+    }
+
+    .education-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .degree {
+      font-size: 8.9pt;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .school {
+      font-size: 8.9pt;
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .edu-dates {
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .coursework {
+      margin-top: 1px;
+      font-size: 8.1pt;
+      color: #374151;
+      line-height: 1.22;
+    }
+
+    .coursework strong {
+      color: #111827;
+    }
+
+    /* Print Optimization (Strict 2-Page Fit) */
+    @media print {
+      body {
+        padding: 0;
+        max-width: 100%;
+        font-size: 8.55pt;
+        line-height: 1.24;
+      }
+
+      header {
+        margin-bottom: 4px;
+        padding-bottom: 2px;
+      }
+
+      h1 {
+        font-size: 16pt;
+      }
+
+      h2 {
+        font-size: 9.1pt;
+        margin-bottom: 2px;
+      }
+
+      section {
+        margin-bottom: 4px;
+      }
+
+      .experience-item {
+        margin-bottom: 4px;
+        page-break-inside: avoid;
+      }
+
+      .role-summary {
+        font-size: 7.9pt;
+        margin-bottom: 1px;
+      }
+
+      ul.bullet-list li {
+        margin-bottom: 1.6px;
+        line-height: 1.23;
+      }
+
+      @page {
+        size: letter;
+        margin: 0.38in 0.45in 0.38in 0.45in;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HEADER / CONTACT INFO ==================== -->
+  <header>
+    <h1>Amudheswaran Sankaranarayanan</h1>
+    <div class="title-subheading">
+      Senior Full Stack Java / Angular Architect &bull; Cloud-Native Systems &bull; Apache Kafka &bull; Enterprise Platforms
+    </div>
+    <div class="contact-info">
+      <span>+1 (716) 936-4552</span>
+      <span class="separator">|</span>
+      <span><a href="mailto:amudheswaran.professional@gmail.com">amudheswaran.professional@gmail.com</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://www.linkedin.com/in/amudheswaran/" target="_blank" rel="noopener noreferrer">linkedin.com/in/amudheswaran</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://github.com/AMX0013" target="_blank" rel="noopener noreferrer">github.com/AMX0013</a></span>
+    </div>
+  </header>
+
+  <!-- ==================== PROFESSIONAL SUMMARY ==================== -->
+  <section id="summary">
+    <h2>Professional Summary</h2>
+    <p class="summary-text">
+      Senior Full Stack Java and Cloud Architect with 7+ years of experience engineering high-throughput, low-latency enterprise applications, responsive Section 508-compliant Single-Page Applications in Angular 14+ and React, and event-driven microservices using Apache Kafka. Proven track record combining autonomous solo full-stack execution with team leadership to architect Twelve-Factor Spring Boot microservices on AWS with PostgreSQL, modernizing legacy enterprise systems (SOAP, XML, JAX-WS, Apache CXF, WebSphere to REST, JSON, embedded Tomcat). Deep expertise spanning Kafka Streams, Kafka Connect, OAuth2/JWT security, HP Fortify SAST, SonarQube quality gates, Cucumber BDD testing, and automated release governance (Jenkins, Maven, Nexus, UrbanCode Deploy).
+    </p>
+  </section>
+
+  <!-- ==================== TECHNICAL SKILLS ==================== -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-block">
+      <div class="skills-item">
+        <strong>Java, Spring &amp; Microservices:</strong> Java (Core/JEE), Spring Boot, Spring Framework, Spring Security, Spring Data JPA, Hibernate ORM, Embedded Tomcat, IBM WebSphere, Microservices Architecture, Twelve-Factor App, RESTful APIs, JSON
+      </div>
+      <div class="skills-item">
+        <strong>Frontend, Angular &amp; Accessibility:</strong> Angular 14+, React, TypeScript, JavaScript, Single-Page Applications (SPAs), RxJS Observables, Section 508 Accessibility Compliance, WAI-ARIA, Keyboard Navigation, Axe-core, HTML5, CSS3/SCSS
+      </div>
+      <div class="skills-item">
+        <strong>Apache Kafka &amp; Event-Driven Streaming:</strong> Apache Kafka, Kafka Producers &amp; Consumers, Topic Partitioning &amp; Replication, Consumer Groups, Kafka Streams (State Stores), Kafka Connect (Debezium CDC), Event-Driven Architecture, Performance Tuning
+      </div>
+      <div class="skills-item">
+        <strong>Legacy Middleware &amp; Enterprise Security:</strong> REST &amp; SOAP Web Services, XML, JAX-WS, Apache CXF, Apache Axis, Jersey, OAuth2, JWT Authentication, Role-Based Access Control (RBAC), HP Fortify (SAST), SonarQube Quality Gates
+      </div>
+      <div class="skills-item">
+        <strong>Cloud, CI/CD &amp; Testing:</strong> AWS (ECS Fargate, EKS, RDS PostgreSQL, CloudWatch), Docker, Kubernetes, Jenkins, Maven Multi-Module, Nexus, Git/Bitbucket, IBM UrbanCode Deploy (UCD), JUnit 5, Mockito, Cucumber BDD, TDD, Agile Methodologies
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+  <section id="experience">
+    <h2>Professional Experience</h2>
+
+    <!-- Terralogic Role 1 -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">Terralogic Inc (<a href="https://blazeup.ai" target="_blank" rel="noopener noreferrer">Blazeup.ai</a>)</span>
+        </div>
+        <div class="job-dates">Sep 2025 &ndash; Present</div>
+      </div>
+      <p class="role-summary">
+        Directing full-stack architecture, Angular/React interfaces, event-driven Spring Boot microservices, and Apache Kafka streaming backbones deployed on AWS.
+      </p>
+      <ul class="bullet-list">
+        <li>Engineered responsive Single-Page Applications in Angular 14 and React to modernize enterprise IT portals, implementing WAI-ARIA roles, high-contrast themes, and keyboard navigation to achieve 100% Section 508 accessibility compliance.</li>
+        <li>Eliminated polling latency across enterprise event streams by architecting an event-driven streaming pipeline using Kafka producers and consumer groups, utilizing Kafka Streams for stateful windowed aggregations and Kafka Connect for real-time sinks.</li>
+        <li>Architected stateless cloud-native microservices using Java Spring Boot on AWS with PostgreSQL, following Twelve-Factor App principles and configuring Amazon ECS Fargate auto-scaling to absorb sudden traffic surges under 50ms p99 latency.</li>
+        <li>Hardened web application endpoints against unauthorized tenant access by implementing OAuth2 with JWT token authentication in Spring Security, enforcing method-level role-based access control (RBAC) and automated token revocation.</li>
+        <li>Built an automated release pipeline integrating Jenkins, Maven multi-module builds, and Nexus artifact repositories, configuring SonarQube quality gates to block code merges containing security hotspots, high cyclomatic complexity, or critical bugs.</li>
+        <li>Cut API integration cycle times from 3 weeks to 2 days by authoring an MCP spec reflector in Java and TypeScript, dynamically exposing 40+ Spring Boot REST endpoints to enterprise AI agents with schema validation and automated rate limiting.</li>
+        <li>Standardized platform engineering standards by authoring technical white papers and Low-Level Design (LLD) documents, mentoring developers on Test-Driven Development (TDD) and conducting structured PR reviews to reduce technical debt.</li>
+        <li>Integrated enterprise IT ticket management workflows with ServiceNow and Salesforce by engineering resilient RESTful webhook consumers with circuit breakers and token-bucket rate limiters, eliminating 429 API throttling during bulk syncs.</li>
+      </ul>
+    </article>
+
+    <!-- Terralogic Role 2 -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Founding Software Engineer</span> &mdash;
+          <span class="company-name">Terralogic Inc (<a href="https://blazeup.ai" target="_blank" rel="noopener noreferrer">Blazeup.ai</a>)</span>
+        </div>
+        <div class="job-dates">Sep 2024 &ndash; Sep 2025</div>
+      </div>
+      <p class="role-summary">
+        Built foundational Spring Boot microservices, Kafka streaming infrastructure, and Angular component libraries.
+      </p>
+      <ul class="bullet-list">
+        <li>Eliminated cross-datastore dual-write inconsistencies between PostgreSQL and Kafka by authoring a transactional outbox library in Java Spring Boot, providing at-least-once delivery guarantees and deterministic consumer message deduplication.</li>
+        <li>Optimized high-throughput Kafka cluster performance by tuning partition assignment strategies, producer batch windows (`linger.ms=20`, `batch.size=64KB`), and consumer group rebalance protocols, preventing partition skew during traffic spikes.</li>
+        <li>Deployed containerized Java Spring Boot services across Amazon EKS Kubernetes clusters using Docker and Helm charts, establishing automated health check probes, horizontal pod autoscalers, and zero-downtime rolling update strategies.</li>
+        <li>Automated end-to-end user acceptance testing by authoring executable Gherkin feature files in Cucumber with JUnit and Mockito, verifying Section 508 screen reader accessibility rules and complex business logic with 92% code coverage.</li>
+        <li>Cut conversational inference latency by 65% by deploying open-source model serving on AWS GPU clusters, authoring Java and Python client abstractions with streaming responses to integrate automated AI inquiry classification into web portals.</li>
+        <li>Engineered dynamic Angular dashboard components using RxJS observable state streams, modular component lazy-loading, and responsive grid layouts, rendering complex operational telemetry and real-time Kafka event streams without UI stutter.</li>
+      </ul>
+    </article>
+
+    <!-- JerseySTEM -->
+    <article class="experience-item" style="page-break-before: always; break-before: page;">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">JerseySTEM</span>
+        </div>
+        <div class="job-dates">Feb 2024 &ndash; Sep 2024</div>
+      </div>
+      <p class="role-summary">
+        Developed full-stack web applications, automated workflow services, and responsive UI components.
+      </p>
+      <ul class="bullet-list">
+        <li>Automated volunteer onboarding workflows by developing responsive web forms in Angular and Spring Boot REST APIs, integrating client-side validation and Section 508-compliant keyboard navigation to streamline user registration.</li>
+        <li>Cut support ticket triage turnaround by 70% by integrating an asynchronous Python and Java triage pipeline with streaming responses, classifying incoming communications and populating PostgreSQL database records with zero manual review.</li>
+        <li>Built automated regression test suites using JUnit, Mockito, and Cucumber BDD specifications in Maven CI/CD builds, verifying cross-browser compatibility and API contract stability before weekly production deployments.</li>
+      </ul>
+    </article>
+
+    <!-- Brani -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Developer</span> &mdash;
+          <span class="company-name">Brani</span>
+        </div>
+        <div class="job-dates">Oct 2021 &ndash; Aug 2022</div>
+      </div>
+      <p class="role-summary">
+        Engineered distributed e-commerce checkout services, high-concurrency Kafka messaging pipelines, and database optimization.
+      </p>
+      <ul class="bullet-list">
+        <li>Hardened high-volume order processing pipelines against flash-sale traffic bursts by deploying Kafka topic partitions integrated with AWS SQS queues, absorbing 50,000+ transaction events per minute without consumer thread exhaustion.</li>
+        <li>Decomposed monolithic legacy checkout workflows into containerized Spring Boot microservices and Angular Single-Page Applications, establishing clean domain boundaries and independent Docker deployment lifecycles via Jenkins.</li>
+        <li>Eliminated inventory overselling and database lock contention during high-concurrency order surges by implementing distributed inventory reservation with optimistic JPA/Hibernate concurrency locks and tuning HikariCP connection pools.</li>
+      </ul>
+    </article>
+
+    <!-- Deloitte -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">Deloitte</span>
+        </div>
+        <div class="job-dates">Sep 2020 &ndash; Oct 2021</div>
+      </div>
+      <p class="role-summary">
+        Modernized legacy enterprise middleware (WebSphere, SOAP, DB2) to cloud-native Spring Boot REST microservices, automated CI/CD with UrbanCode Deploy, and enforced security scanning.
+      </p>
+      <ul class="bullet-list">
+        <li>Accelerated enterprise data processing by migrating legacy Java EE EAR deployments from IBM WebSphere to containerized Spring Boot microservices on embedded Tomcat, integrating JPA/Hibernate ORM to query IBM DB2 and PostgreSQL.</li>
+        <li>Decommissioned legacy SOAP RPC endpoints by engineering bridging microservices with Apache CXF, JAX-WS, and Jersey, transforming complex XML payloads with XSD validation into lightweight, secure JSON RESTful microservices.</li>
+        <li>Eliminated federal security gate rejections by embedding HP Fortify SAST scans and SonarQube in Jenkins, remediating SQL injection and cryptographic hotspots while automating deployments using IBM UrbanCode Deploy (UCD).</li>
+        <li>Standardized BDD testing practices by authoring Gherkin feature files in Cucumber backed by JUnit and Mockito test suites, achieving 90%+ branch test coverage and validating complex compensation eligibility calculations.</li>
+      </ul>
+    </article>
+
+    <!-- Brani Financial -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Developer</span> &mdash;
+          <span class="company-name">Brani</span>
+        </div>
+        <div class="job-dates">Aug 2019 &ndash; Sep 2020</div>
+      </div>
+      <p class="role-summary">
+        Modernized core financial accounting systems, RESTful microservices, and general ledger reconciliation routines.
+      </p>
+      <ul class="bullet-list">
+        <li>Architected 15+ secure RESTful microservices in Java Spring Boot and C# on Linux to modernize legacy financial accounting desktop systems, establishing automated double-entry ledger reconciliation and compliant audit trails.</li>
+        <li>Automated end-of-day general ledger balancing by developing scheduled batch reconciliation routines in Java and SQL, validating raw transaction logs against account balance postings to guarantee 100% financial audit integrity.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ==================== EDUCATION ==================== -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education-item">
+      <div class="education-header">
+        <div>
+          <span class="degree">Master of Science in Computer Science</span> &mdash;
+          <span class="school">University at Buffalo, SUNY</span>
+        </div>
+        <div class="edu-dates">Graduated Feb 2024</div>
+      </div>
+      <div class="coursework">
+        <strong>Relevant Coursework:</strong> Distributed Systems, Software Engineering, Database Systems, Operating Systems, Advanced Computer Networks, Cloud Infrastructure.
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

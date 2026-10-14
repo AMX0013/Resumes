@@ -205,6 +205,21 @@ Artisan's JD emphasizes:
   - *Your Notes / Specific Memories to Fill in*:
     - `[Write your personal reflection here: Who was the engineer and what specific feature did they successfully deliver?]`
 
+### Q5.3: Tell me about a time you operated with extreme autonomy to take a high-level, ambiguous executive intent and translate it into a production architecture across teams.
+- **Core Principle**: Ownership / Bias for Action / Invent and Simplify
+- **Context & Resume Anchor**: Blazeup.ai — Agent Harness, Ticket Management API standardization & Dynamic NestJS Reflector for procedural memory.
+- **Suggested Story Angles & Discourse Hooks**:
+  - *The High-Level Directive*: In a single brief interaction, the CEO/PM expressed the need to expose backend services to our Agent Harness as well-explained Model Context Protocol (MCP) tools, but without bogging down backend engineers or slowing feature delivery.
+  - *High Autonomy in Action*: Rather than asking for a multi-page spec or waiting for directions, you took complete ownership: explored all pathway permutations, mapped service dependencies, and proactively communicated the contract requirements needed across teams.
+  - *The Solution (Dynamic NestJS Spec Reflector)*:
+    - Anchored on the closest module at the time: **Ticket Management**. Audited and documented its API surface.
+    - Built a reusable **NestJS Reflector** utilizing TypeScript metadata reflection (`Reflect.getMetadata`) that automatically inspects developer-maintained controller annotations, DTO validations, and docstrings, compiling them into versioned JSON-Schema/OpenAPI specs and registering them in the DB.
+    - Rewrote the Agent Harness's MCP tool loader to read dynamically from this DB source.
+    - Set up reactive webhooks so that when backend developers evolve endpoints, the tool definitions in the Agent Harness react and evolve automatically.
+  - *Result*: Decoupled backend feature development from agent harness maintenance. The Agent Harness's **procedural memory** stayed in lockstep with live backend services without manual developer intervention.
+  - *Your Notes / Specific Memories to Fill in*:
+    - `[Write your personal reflection here: What was the exact interaction with the CEO/PM and how did you communicate the plan?]`
+
 ---
 
 ## 💡 Quick Tips for Delivering Answers to Artisan Interviewers
