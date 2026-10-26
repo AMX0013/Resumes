@@ -113,13 +113,12 @@ async def ensure_authenticated_session(context: BrowserContext, page: Page) -> b
     
     await page.goto("https://www.linkedin.com/login", wait_until="domcontentloaded")
     
-    # Pre-fill email if empty
+    # Pre-fill email if empty. The stored password is not submitted: LinkedIn rejected it, and retrying a rejected
+    # password risks locking the account, so sign-in stays manual until the stored login is corrected.
     try:
-        email_inp = page.locator("input[type='email'], input#username").first
-        if await email_inp.is_visible():
-            val = await email_inp.input_value()
-            if not val:
-                await email_inp.fill("amudhes@gmail.com")
+        email_inp = page.locator("input[type='email']:visible, input#username:visible").first
+        if await email_inp.count() and not await email_inp.input_value():
+            await email_inp.fill("amudhes@gmail.com")
     except Exception:
         pass
             
@@ -311,6 +310,10 @@ async def main():
             print(f"{'#'*75}")
             try:
                 await run_harvest_and_apply_cycle()
+            except TimeoutError as e:
+                # A login that needs a person will not be fixed by retrying, and repeated attempts risk a lockout.
+                print(f"[!] {e} Stopping the loop; start it again once LinkedIn is signed in.")
+                break
             except Exception as e:
                 print(f"[!] Cycle {cycle} encountered an error: {e}")
 
