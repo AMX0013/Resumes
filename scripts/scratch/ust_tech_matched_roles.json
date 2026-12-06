@@ -1,0 +1,646 @@
+[
+  {
+    "tier": "Tier 3: Data Engineering, Streaming & Analytics",
+    "title": "ETL Developer / Data Integration Engineer",
+    "job_id": "67169",
+    "city": [
+      "Meridian"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000009832",
+    "matched_keywords": [
+      "etl",
+      "integration"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 1: AI Agents, GenAI & MCP",
+    "title": "Data/Business Analytics & AI-Enabled Support Operations Specialist",
+    "job_id": "67176",
+    "city": [
+      "Bentonville"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000009831",
+    "matched_keywords": [
+      "ai"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 3: Data Engineering, Streaming & Analytics",
+    "title": "Data Engineer",
+    "job_id": "67180",
+    "city": [
+      "Sunnyvale"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000010024",
+    "matched_keywords": [
+      "data engineer"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 2: Backend, Software & Distributed Systems",
+    "title": "Application Engineer (Microsoft & Java Technologies)",
+    "job_id": "66964",
+    "city": [
+      "Atlanta"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000009544",
+    "matched_keywords": [
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 2: Backend, Software & Distributed Systems",
+    "title": "Senior Java Engineer",
+    "job_id": "66882",
+    "city": [
+      "Virginia"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000009520",
+    "matched_keywords": [
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 2: Backend, Software & Distributed Systems",
+    "title": "Senior Java Engineer",
+    "job_id": "66883",
+    "city": [
+      "Bentonville"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000009519",
+    "matched_keywords": [
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 2: Backend, Software & Distributed Systems",
+    "title": "Senior Java Developer",
+    "job_id": "66859",
+    "city": [
+      "Chicago",
+      "Alpharetta"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000009376",
+    "matched_keywords": [
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 2: Backend, Software & Distributed Systems",
+    "title": "Java Backend Engineer",
+    "job_id": "61907",
+    "city": [
+      "Sunnyvale"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000000323",
+    "matched_keywords": [
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 1: AI Agents, GenAI & MCP",
+    "title": "AI Developer",
+    "job_id": "65911",
+    "city": [
+      "Chicago"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000007597",
+    "matched_keywords": [
+      "ai"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 1: AI Agents, GenAI & MCP",
+    "title": "Technical Scrum Master \u2014 Healthcare Data & AI",
+    "job_id": "64950",
+    "city": [
+      "Chicago",
+      "Atlanta"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000005955",
+    "matched_keywords": [
+      "ai"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 2: Backend, Software & Distributed Systems",
+    "title": "Senior Java Developer",
+    "job_id": "66469",
+    "city": [
+      "Bentonville"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000008699",
+    "matched_keywords": [
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 4: Cloud, Platform & DevOps Architecture",
+    "title": "Lead AWS Platform Engineer",
+    "job_id": "66332",
+    "city": [
+      "Chicago",
+      "Alpharetta"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000008249",
+    "matched_keywords": [
+      "aws"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 1: AI Agents, GenAI & MCP",
+    "title": "Generative AI Engineer",
+    "job_id": "66015",
+    "city": [
+      "Bentonville"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000007890",
+    "matched_keywords": [
+      "ai",
+      "generative"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 3: Data Engineering, Streaming & Analytics",
+    "title": "Data Engineer",
+    "job_id": "62364",
+    "city": [
+      "Bentonville"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000001232",
+    "matched_keywords": [
+      "data engineer"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 6: Adjacent Technical & Consulting Roles",
+    "title": "Machine Learning Engineer",
+    "job_id": "65912",
+    "city": [
+      "Chicago",
+      "Alpharetta"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000007603",
+    "matched_keywords": [
+      "machine learning"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 4: Cloud, Platform & DevOps Architecture",
+    "title": "Senior AWS Cloud Engineer \u2013 Lift & Shift Migration",
+    "job_id": "65844",
+    "city": [
+      "Norfolk",
+      "Chicago",
+      "Calabasas"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000007491",
+    "matched_keywords": [
+      "aws"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 5: Enterprise Integration & Solution Architecture",
+    "title": "SAP ABAP Technical Consultant",
+    "job_id": "65855",
+    "city": [
+      "Bentonville"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000007582",
+    "matched_keywords": [
+      "sap"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 3: Data Engineering, Streaming & Analytics",
+    "title": "Senior DataOps AWS Support Engineer",
+    "job_id": "65857",
+    "city": [
+      "San Antonio"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000007477",
+    "matched_keywords": [
+      "aws"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 2: Backend, Software & Distributed Systems",
+    "title": "Java Backend Engineer",
+    "job_id": "61906",
+    "city": [
+      "Sunnyvale"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000000322",
+    "matched_keywords": [
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 1: AI Agents, GenAI & MCP",
+    "title": "AI Agent & MCP Integration Engineer",
+    "job_id": "65032",
+    "city": [
+      "Plano",
+      "Frisco"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000005805",
+    "matched_keywords": [
+      "ai",
+      "mcp",
+      "integration",
+      "agent"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 6: Adjacent Technical & Consulting Roles",
+    "title": "GCP Architect",
+    "job_id": "65293",
+    "city": [
+      "Chicago",
+      "Atlanta"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000006480",
+    "matched_keywords": [
+      "gcp"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 2: Backend, Software & Distributed Systems",
+    "title": "Core Java Developer",
+    "job_id": "65501",
+    "city": [
+      "Bentonville"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000006750",
+    "matched_keywords": [
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 1: AI Agents, GenAI & MCP",
+    "title": "Senior AI & Cybersecurity Program Manager",
+    "job_id": "65515",
+    "city": [
+      "Austin"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000006939",
+    "matched_keywords": [
+      "ai"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 2: Backend, Software & Distributed Systems",
+    "title": "Java Developer",
+    "job_id": "65597",
+    "city": [
+      "Addison",
+      "Schaumburg"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000007057",
+    "matched_keywords": [
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 1: AI Agents, GenAI & MCP",
+    "title": "Agentic AI / Multi-Agent Systems Engineer",
+    "job_id": "64366",
+    "city": [
+      "Oregon"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000005046",
+    "matched_keywords": [
+      "ai",
+      "agent"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 5: Enterprise Integration & Solution Architecture",
+    "title": "SAP FICO Architect",
+    "job_id": "64831",
+    "city": [
+      "Aliso Viejo"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000005703",
+    "matched_keywords": [
+      "sap"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 3: Data Engineering, Streaming & Analytics",
+    "title": "Lead Data Engineer",
+    "job_id": "64752",
+    "city": [
+      "Chicago"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000005258",
+    "matched_keywords": [
+      "data engineer"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 1: AI Agents, GenAI & MCP",
+    "title": "AI Engineer",
+    "job_id": "63392",
+    "city": [
+      "Chicago",
+      "Hyderabad",
+      "Bangalore",
+      "Pune"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000003143",
+    "matched_keywords": [
+      "ai"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 2: Backend, Software & Distributed Systems",
+    "title": "Senior Production Support Engineer (Java/Golang)",
+    "job_id": "64538",
+    "city": [
+      "Richmond"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000004877",
+    "matched_keywords": [
+      "java",
+      "golang"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 4: Cloud, Platform & DevOps Architecture",
+    "title": "AWS Infrastructure Lead",
+    "job_id": "63395",
+    "city": [
+      "Chicago"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000003089",
+    "matched_keywords": [
+      "aws"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 3: Data Engineering, Streaming & Analytics",
+    "title": "Junior Data Engineer",
+    "job_id": "63720",
+    "city": [
+      "Alpharetta"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000003417",
+    "matched_keywords": [
+      "data engineer"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 1: AI Agents, GenAI & MCP",
+    "title": "AI/ML Engineer",
+    "job_id": "63599",
+    "city": [
+      "Aliso Viejo",
+      "Aliso"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000003355",
+    "matched_keywords": [
+      "ai"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 1: AI Agents, GenAI & MCP",
+    "title": "Principal AI Solutions Architect \u2013 Intelligent Automation",
+    "job_id": "58018",
+    "city": [
+      "California"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/6750248968",
+    "matched_keywords": [
+      "ai"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 2: Backend, Software & Distributed Systems",
+    "title": "Java Backend Engineer",
+    "job_id": "60619",
+    "city": [
+      "Sunnyvale"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/5036000514",
+    "matched_keywords": [
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 2: Backend, Software & Distributed Systems",
+    "title": "Java Backend Engineer",
+    "job_id": "60618",
+    "city": [
+      "Sunnyvale"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/5938178010",
+    "matched_keywords": [
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 2: Backend, Software & Distributed Systems",
+    "title": "Senior Java Engineer",
+    "job_id": "63101",
+    "city": [
+      "Bentonville"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000002630",
+    "matched_keywords": [
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 2: Backend, Software & Distributed Systems",
+    "title": "Senior Camunda Java Engineer",
+    "job_id": "63192",
+    "city": [
+      "Bentonville"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000002736",
+    "matched_keywords": [
+      "java"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 1: AI Agents, GenAI & MCP",
+    "title": "Lead AI Developer",
+    "job_id": "63393",
+    "city": [
+      "Chicago"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000003140",
+    "matched_keywords": [
+      "ai"
+    ],
+    "excerpt": ""
+  },
+  {
+    "tier": "Tier 6: Adjacent Technical & Consulting Roles",
+    "title": "Machine Learning Engineer",
+    "job_id": "63405",
+    "city": [
+      "Oregon"
+    ],
+    "state": "",
+    "is_remote": false,
+    "exprange": "",
+    "uri": "https://www.ust.com/jobs/10000003317",
+    "matched_keywords": [
+      "machine learning"
+    ],
+    "excerpt": ""
+  }
+]

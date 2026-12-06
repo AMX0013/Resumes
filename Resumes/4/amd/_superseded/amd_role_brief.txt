@@ -1,0 +1,54 @@
+AMD ML SYSTEMS AND INFERENCE: ROLE BRIEF AND TRACEABILITY RECORD
+=================================================================
+
+STATUS: NOT A POSTED JOB DESCRIPTION.
+No AMD posting was supplied. The requirement areas below are the target-role
+areas from the tailoring request. Every citation in the audit quotes this brief,
+not a posting. Replace this file with the verbatim posting and rerun the audit
+before applying.
+
+TARGET ROLE (from the brief)
+Applied ML systems and inference engineering at AMD.
+
+REQUIREMENT AREAS (from the brief)
+R1. LLM serving
+R2. ROCm / HIP
+R3. GPU profiling and kernel work
+R4. RL / post-training
+R5. Evaluation rigor
+R6. Distributed orchestration
+R7. Cross-team collaboration
+
+LEAD DIFFERENTIATOR (from the brief)
+Real ROCm bring-up and throughput analysis on an AMD consumer GPU.
+
+-----------------------------------------------------------------
+TRACEABILITY AUDIT
+Resume location | Tailored bullet (short form) | Citation (this brief) | Rationale
+-----------------------------------------------------------------
+Selected Projects, ROCm project, bullets 1-2 | Architecture mismatch behind the RoPE segfault; built sgl_kernel for gfx1100, 9 of 9 correctness cases | R2 ROCm / HIP | Leads the resume with the strongest differentiator. Both facts are in sglang-rocm/LEARNINGS.md.
+Selected Projects, ROCm project, bullet 3 | Fit the server to the desktop; 0.60 mem fraction; 19,203 KV tokens | R1 LLM serving | Shows the serving constraints that a 24 GB card imposes. KV count is 19,203 at load (KV cache 2.94 GB, mem-fraction 0.60) from the bring-up run this session. 22,252 is the LEARNINGS.md value from an earlier boot and is no longer used.
+Selected Projects, ROCm project, bullets 4-5 | Decode baseline 9.7 tok/s vs about 101 tok/s roofline; TTFT and decode medians, 10 of 10 requests | R1 LLM serving; R3 GPU profiling | Presented as a measured baseline with a stated next step. Not presented as an improvement.
+Selected Projects, ROCm project, bullet 6 | Three earlier hypotheses refuted with controlled tests | R3 GPU profiling and debugging | Shows controlled-test discipline. Source: LEARNINGS.md corrections table.
+Selected Projects, ML Systems Lab, bullets 1-3 | Inference internals; GRPO reward shaping and reward hacking; Bradley-Terry and DPO | R4 RL / post-training | Built and verified locally. Labelled a personal project, not employment.
+Selected Projects, ML Systems Lab, bullet 4 | pass@k, bootstrap CI, Holm, power analysis | R5 evaluation rigor | Figures taken from ml-systems-lab/06_eval_statistics notebook output.
+Selected Projects, ML Systems Lab, bullet 5 | Content-addressed DAG; sharded eval with injected crash | R6 distributed orchestration | Figures taken from ml-systems-lab/08_orchestration notebook output.
+Selected Projects, ML Systems Lab, bullets 6-7 | Live concurrency check (2.0x); fp16 numerics failure modes | R1 LLM serving; R3 GPU profiling | Figures taken from notebook output. The GEMM sweep is CPU only and is not claimed as GPU work.
+Professional Experience, Terralogic, bullets 1-6 | Debezium/Kafka/Flink CDC to ClickHouse; context budget (25%); agentic harness; connector SDKs; Kafka reliability | R6 distributed orchestration; R1 | Wording follows OldAmudheswaranResume26Q4.html. No numbers added beyond that file.
+Professional Experience, Terralogic, TODO line | Cross-team collaboration example | R7 cross-team collaboration | No source evidence. Left as a placeholder. Not claimed.
+Professional Experience, JerseySTEM and Deloitte | Orchestration layer; 50% toil cut; 2.5x SQL speed-up | R6 (orchestration) | Wording follows OldAmudheswaranResume26Q4.html.
+Professional Summary and Technical Skills | ROCm, HIP, SGLang, GRPO, DPO, eval statistics added to the canonical skills | R2, R4, R5 | Each added term appears in a bullet above.
+-----------------------------------------------------------------
+
+CHANGES MADE AGAINST THE BASE DRAFT (Resumes/4/base/AmudheswaranResume26.html)
+These were excluded because the canonical baseline (Original_DoNotModify/OldAmudheswaranResume26Q4.html) does not contain them, or because their figures could not be traced to a source:
+- "Stealth (Siayn)" role, title "Founder & Principal Systems Engineer (Solo)", dates "Sep 2026 - Present", and its bullets (150 ms routing latency, sub-millisecond dispatch). The Siayn repository's first commit is dated 2026-10-01. Re-add only after the title, start date, and figures are confirmed.
+- Figures present only in the base draft or earlier tailored resumes: 45 ms p99, 450k+ records, 3 weeks to 2 days, 65% latency cut, 40+ NestJS microservices, 150+ volunteers, 70% review-time cut, "5 backend engineers" mentored.
+- Title "Senior Backend Engineer" for Terralogic. The canonical file says "Software Developer", so that is used here.
+- Ring buffer and Raft projects. They are not in the canonical HTML.
+- The "ClickHouse part fragmentation" mechanism. It appears in the skill's story bank but not in the canonical HTML wording. Confirm before re-adding.
+- Relevant coursework line under the degree (not in the canonical file).
+
+PLACEHOLDERS LEFT IN THE RESUME
+1. Cross-team collaboration example (Terralogic section, amber TODO line).
+2. Dates on the ROCm project ("Oct 2026 - Present") are taken from sglang-rocm/CHANGELOG.md (first entry 2026-10-03) and the current-state note (2026-10-13). Confirm the end date.

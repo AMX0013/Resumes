@@ -1,0 +1,704 @@
+[
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Firmware Validation & Automation Engineer",
+    "job_id": "67090",
+    "location": "Mountain View",
+    "skills": "Python, Test Automation, Shell Scripting, Performance Testing, Regression Testing, Hardware Validation, Functional Testing, Firmware Validation, Linux",
+    "url": "https://www.ust.com/jobs/10000009558",
+    "description": "Firmware Validation & Automation Engineer The Role UST is searching for a highly skilled Firmware Validation Engineer to join our hardware and system validation team. The ideal candidate will be responsible for validating embedded firmware functionality across various platforms, ensuring reliability, performance, and compliance with design specifications. This role requires strong technical expertise in firmware, embedded systems, hardware interfacing, and automation-based validation methodologi"
+  },
+  {
+    "bucket": "3. Data Engineering, ETL & Cloud Analytics",
+    "title": "ETL Developer / Data Integration Engineer",
+    "job_id": "67169",
+    "location": "Meridian",
+    "skills": "Bitbucket, Google Cloud Platform, Data Governance, Healthcare Systems, Performance Tuning, Cloud Data Warehousing, Azure Data Factory, Databricks, Data Validation, ETL, PL/SQL",
+    "url": "https://www.ust.com/jobs/10000009832",
+    "description": "ETL Developer / Data Integration Engineer The Role UST is searching for a skilled ETL Developer / Data Integration Engineer to design, develop, and maintain scalable data integration solutions that support healthcare business operations. The ideal candidate will have expertise in ETL development, SQL, data warehousing, cloud technologies, and modern data engineering practices, with the ability to deliver high-quality and efficient data solutions. What You\u2019ll Do \u00b7 Design, develop, test, and maint"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Data/Business Analytics & AI-Enabled Support Operations Specialist",
+    "job_id": "67176",
+    "location": "Bentonville",
+    "skills": "Reporting and Analytics, Google Gemini, Microsoft Excel, OpenAI, Prompt Engineering, Production Support, Issue Analysis",
+    "url": "https://www.ust.com/jobs/10000009831",
+    "description": "Data/Business Analytics & AI-Enabled Support Operations Specialist The Role UST is searching for a data driven professional with 3-6 years of relevant experience in support operations, analytics, or customer experience role who can analyze support and vendor data, identify patterns, and proactively predict issues before they impact customers. The role requires strong analytical thinking, solid Excel and CRM fundamentals, structured documentation skills, and effective use of AI tools to improve s"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Senior/Lead Software Engineer (Full Stack)",
+    "job_id": "67172",
+    "location": "Plano",
+    "skills": "Spring Boot, Microservices, Java, React, AWS",
+    "url": "https://www.ust.com/jobs/10000010006",
+    "description": "Senior/Lead Software Engineer (Full Stack) The Role UST is searching for a Senior Software Engineer who can build Java-based services and modern frontend applications. You have to lead features end \u2011 to \u2011 end and work effectively in a fast \u2011 paced environment. What You\u2019ll Do \u00b7 Lead features end-to-end and work effectively in a fast-paced environment. \u00b7 Build Java-based, scalable, resilient, and fault-tolerant microservices. \u00b7 Build modern frontend applications. \u00b7 Develop APIs (REST, GraphQL, eve"
+  },
+  {
+    "bucket": "3. Data Engineering, ETL & Cloud Analytics",
+    "title": "Data Engineer",
+    "job_id": "67180",
+    "location": "Sunnyvale",
+    "skills": "Apache Spark, ETL, Apache Airflow, Google Cloud Platform",
+    "url": "https://www.ust.com/jobs/10000010024",
+    "description": "Data Engineer The Role UST is searching for a Data Engineer with spark and streaming skills builds real-time, scalable data pipelines using tools like Spark, Kafka, and cloud services (GCP) to ingest, transform, and deliver data for analytics and ML. What You\u2019ll Do \u00b7 As a Senior Data Engineer, you will Design, develop, and maintain ETL/ELT data pipelines for batch and real-time data ingestion, transformation, and loading using Spark (PySpark/Scala) and streaming technologies (Kafka, Flink). \u00b7 Bu"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Full Stack .NET Application Engineer",
+    "job_id": "66962",
+    "location": "Atlanta",
+    "skills": ".NET, C#, REST, TypeScript, Performance Tuning, CI/CD, CSS, Git, Angular",
+    "url": "https://www.ust.com/jobs/10000009536",
+    "description": "Full Stack .NET Application Engineer The Role UST is searching for a Full Stack .NET Application Engineer responsible for designing, developing, modernizing, and supporting enterprise applications built on Microsoft technologies. The role collaborates with business stakeholders, architects, infrastructure teams, and support organizations to deliver scalable, secure, and high-performing solutions while supporting application modernization and migration initiatives. What You\u2019ll Do \u00b7 Application De"
+  },
+  {
+    "bucket": "3. Data Engineering, ETL & Cloud Analytics",
+    "title": "Data Warehouse Developer",
+    "job_id": "66963",
+    "location": "Atlanta",
+    "skills": "Dashboard Development, Data Modeling, ETL, C#, Git, Reporting and Analytics, SQL Server Reporting Services, .NET",
+    "url": "https://www.ust.com/jobs/10000009537",
+    "description": "Data Warehouse Developer The Role The Data Warehouse Developer is responsible for designing, maintaining, and enhancing the organization\u2019s data warehouse, ETL processes, and reporting solutions. This role involves developing SQL-based data integrations, creating and modifying SSRS and Power BI reports, optimizing data flows, and working closely with business stakeholders to meet analytical and reporting needs. What You\u2019ll Do \u00b7 Data Warehouse Development & Maintenance \u00b7 Maintain and enhance the d"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Application Engineer (Microsoft & Java Technologies)",
+    "job_id": "66964",
+    "location": "Atlanta",
+    "skills": ".NET, Application Migration, Splunk, Apache Kafka, C#, JavaScript, React",
+    "url": "https://www.ust.com/jobs/10000009544",
+    "description": "Application Engineer (Microsoft & Java Technologies) The Role The Senior Application Engineer is responsible for developing, modernizing, and supporting enterprise applications across Microsoft and Java technology stacks. The role supports application migration, modernization, integration, and production support initiatives while working closely with business, infrastructure, and project teams. What You\u2019ll Do \u00b7 Application Development. \u00b7 Develop and maintain applications using C#, ASP.NET, .NET "
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Senior Java Engineer",
+    "job_id": "66882",
+    "location": "Virginia",
+    "skills": "Spring Boot, Microservices, Java, Distributed Systems",
+    "url": "https://www.ust.com/jobs/10000009520",
+    "description": "Senior Java Engineer The Role UST is searching for a Senior Java Engineer; you will work designing and implementing Java-based applications. What You\u2019ll Do \u00b7 Analyzing user requirements to inform application design. \u00b7 Defining application objectives and functionality. \u00b7 Aligning application design with business goals. \u00b7 Developing and testing software. \u00b7 Debugging and resolving technical problems that arise. \u00b7 Producing detailed design documentation. \u00b7 Recommending changes to existing Java infra"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Senior Java Engineer",
+    "job_id": "66883",
+    "location": "Bentonville",
+    "skills": "Microservices, Spring Boot, Apache Kafka, Distributed Systems",
+    "url": "https://www.ust.com/jobs/10000009519",
+    "description": "Senior Java Engineer The Role UST is searching for a Senior Java Engineer; you will work designing and implementing Java-based applications. What You\u2019ll Do \u00b7 Analyzing user requirements to inform application design. \u00b7 Defining application objectives and functionality. \u00b7 Aligning application design with business goals. \u00b7 Developing and testing software. \u00b7 Debugging and resolving technical problems that arise. \u00b7 Producing detailed design documentation. \u00b7 Recommending changes to existing Java infra"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Software Analyst",
+    "job_id": "66932",
+    "location": "Meridian",
+    "skills": "SQL, Process Documentation, Agile, ETL, C#, SolarWinds, Microsoft Office, Microsoft SQL Server, Jira",
+    "url": "https://www.ust.com/jobs/10000009549",
+    "description": "Software Analyst The Role UST is searching for a Software Analyst who is an engaged member of the Applications team. This role is responsible for developing and maintaining various types of electronic files, completing service requests for existing electronic files, and attending meetings as needed to provide continued support to our internal and external customers. What You\u2019ll Do \u00b7 Collaborates and partners with internal and external customers including team members and other departments to del"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Software Solution Architect",
+    "job_id": "66937",
+    "location": "Irvine",
+    "skills": "Agentic AI, AWS, MLOps, Python, LLMs, Prompt Engineering, Solutioning, CI/CD",
+    "url": "https://www.ust.com/jobs/10000009631",
+    "description": "Software Solution Architect The Role UST is searching for a highly skilled Software Solution Architect, or hands-on architect with strong expertise in building scalable, production-ready AI solutions. The ideal candidate will have hands-on experience in agent-based AI systems, LLM-enabled applications, and cloud-native development, with a focus on enterprise-grade implementations What You\u2019ll Do \u00b7 Design and develop AI/ML pipelines and intelligent applications \u00b7 Build and implement agent-based wo"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Software Analyst Team Lead",
+    "job_id": "66957",
+    "location": "Meridian",
+    "skills": "C#, Data Cleansing, ETL, Jira, Process Documentation, Microsoft SQL Server, Visual Studio, System Integration, SolarWinds, SQL, Scrum",
+    "url": "https://www.ust.com/jobs/10000009651",
+    "description": "Software Analyst Team Lead The Role The Software Analyst is an engaged member of the Applications team. This role is responsible for developing and maintaining various types of electronic files, completing service requests for existing electronic files, and attending meetings as needed to provide continued support to our internal and external customers. What You\u2019ll Do \u00b7 Develop and maintain various types of electronic files, complete service requests for existing electronic files, and attend mee"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Forward Deployed Engineer (FDE)",
+    "job_id": "66667",
+    "location": "Seattle",
+    "skills": "Agentic AI, Python, Workflow Automation, Claude",
+    "url": "https://www.ust.com/jobs/10000007926",
+    "description": "The Role A Forward Deployed Engineer who will drive enterprise AI transformation at UST. UST is one of 7 select Anthropic implementation partners globally, and you will build the FDE Practice from first principles. You will work directly with customers implementing Claude across their entire organization: from adoption and enablement through automating critical processes to building AI into their products. This is hands-on technical work combined with strategic advisory. You are not a support fu"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Junior Full Stack Developer (Data CoE)",
+    "job_id": "66812",
+    "location": "Frisco",
+    "skills": "AI Coding Agents, AI Mentor Studio, AI FinOps",
+    "url": "https://www.ust.com/jobs/10000009287",
+    "description": "Junior Full Stack Developer (Data CoE) The Role UST is searching for a high-potential Junior Full Stack Developer to join our Data CoE, focused on building data-driven applications and platforms. This role is ideal for candidates with strong fundamentals and a passion for working at the intersection of application development and data engineering. What You\u2019ll Do \u00b7 Develop and maintain end-to-end full stack applications (frontend + backend) \u00b7 Build scalable data-driven applications and APIs \u00b7 Int"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Junior Full Stack Developer (Data CoE)",
+    "job_id": "66813",
+    "location": "Bellevue",
+    "skills": "AI Asset Inventory, AI FinOps, AI Governance",
+    "url": "https://www.ust.com/jobs/10000009288",
+    "description": "Junior Full Stack Developer (Data CoE) The Role UST is searching for a high-potential Junior Full Stack Developer to join our Data CoE, focused on building data-driven applications and platforms. This role is ideal for candidates with strong fundamentals and a passion for working at the intersection of application development and data engineering. What You\u2019ll Do \u00b7 Develop and maintain end-to-end full stack applications (frontend + backend) \u00b7 Build scalable data-driven applications and APIs \u00b7 Int"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Junior Full Stack Developer (Data CoE)",
+    "job_id": "66811",
+    "location": "Atlanta",
+    "skills": "AI Coding Agents, AI FinOps, AI Governance",
+    "url": "https://www.ust.com/jobs/10000009285",
+    "description": "Junior Full Stack Developer (Data CoE) The Role UST is searching for a high-potential Junior Full Stack Developer to join our Data CoE, focused on building data-driven applications and platforms. This role is ideal for candidates with strong fundamentals and a passion for working at the intersection of application development and data engineering. What You\u2019ll Do \u00b7 Develop and maintain end-to-end full stack applications (frontend + backend) \u00b7 Build scalable data-driven applications and APIs \u00b7 Int"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Junior Full Stack Developer",
+    "job_id": "65496",
+    "location": "Frisco",
+    "skills": "Java, Microsoft Azure, Python",
+    "url": "https://www.ust.com/jobs/10000006817",
+    "description": "Junior Full Stack Developer Developer I - Software Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to "
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Junior Full Stack Developer (Data CoE)",
+    "job_id": "65658",
+    "location": "Bellevue",
+    "skills": "Data Engineering, Azure AI Search, Azure App Service",
+    "url": "https://www.ust.com/jobs/10000007143",
+    "description": "Junior Full Stack Developer (Data CoE) Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly, an"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Senior Java Developer",
+    "job_id": "66859",
+    "location": "Chicago",
+    "skills": "Java, Spring Boot, Spring, AWS, Spring Security, OAuth 2.0, REST, Amazon EC2, Amazon S3, AWS Lambda, Hibernate",
+    "url": "https://www.ust.com/jobs/10000009376",
+    "description": "Senior Java Developer The Role UST is searching for a Senior Java Developer to independently develop, support, and maintain secure Java applications and APIs hosted on AWS. What You\u2019ll Do \u00b7 Independently design, develop, and maintain Java applications and RESTful APIs using the Spring Framework (Spring Boot, Spring Security, Spring Data, and related modules) hosted on AWS. \u00b7 Build and support secure APIs with strong authentication and authorization (OAuth2/OIDC, JWT), input validation, secrets m"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Data Scientist",
+    "job_id": "66871",
+    "location": "Bentonville",
+    "skills": "Python, NumPy, Data Science, Machine Learning",
+    "url": "https://www.ust.com/jobs/10000009472",
+    "description": "Data Scientist The Role UST is searching for an experienced Data Scientist to develop advanced analytics solutions that identify sales anomalies, uncover business insights, and generate actionable recommendations for merchants. The ideal candidate will leverage machine learning, statistical modeling, and data science techniques to detect unusual sales patterns, understand drivers behind sales fluctuations, and provide prescriptive guidance on what merchants should do next to improve performance,"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Java Backend Engineer",
+    "job_id": "61907",
+    "location": "Sunnyvale",
+    "skills": "Java, Design Patterns, Microservices, Apache Kafka, Object-Oriented Programming, Spring Boot, SQL, NoSQL, Microsoft Azure",
+    "url": "https://www.ust.com/jobs/10000000323",
+    "description": "Java Backend Engineer Specialist I - Software Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innov"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "AI Developer",
+    "job_id": "65911",
+    "location": "Chicago",
+    "skills": "Agentic AI, AgentCore, Python, AWS, Multi-Agent Systems, LLMs, Databricks, API Development",
+    "url": "https://www.ust.com/jobs/10000007597",
+    "description": "AI Developer The Role UST is searching for a mid-level AI Developer to help build and deploy agentic and multi-agent AI systems that power next-generation solutions across the healthcare payer space \u2014 spanning claims processing, clinical data, provider operations, and Medicare Advantage. What You\u2019ll Do \u00b7 Design, build, and deploy agentic and multi-agent AI applications using AWS AgentCore, including agent orchestration, tool-calling, memory, and multi-step reasoning workflows \u00b7 Develop productio"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Mainframe Apprenticeship",
+    "job_id": "66688",
+    "location": "Omaha",
+    "skills": "Mainframe Operations, Production Support, Control-M, z/OS",
+    "url": "https://www.ust.com/jobs/10000009141",
+    "description": "Mainframe Apprenticeship The Role This role is part of UST\u2019s registered apprenticeship program and is designed for candidates looking to build hands \u2011 on experience through structured training and real \u2011 world work. The position begins with instructor \u2011 led training, followed by on \u2011 the \u2011 job learning alongside experienced professionals. This is a full \u2011 time role starting June 1, and candidates must be U.S. Citizens or Permanent Residents (Green Card holders). Applicants should be prepared for"
+  },
+  {
+    "bucket": "4. Cloud Architecture, Platform & Integrations",
+    "title": "Performance Test Engineer",
+    "job_id": "66689",
+    "location": "Pennsylvania",
+    "skills": "AWS Lambda, Performance Testing, AWS, Linux",
+    "url": "https://www.ust.com/jobs/10000008982",
+    "description": "Performance Test Engineer The Role We are seeking a Performance Test Engineer to design, execute, and analyze performance tests for enterprise applications and cloud-based systems. The ideal candidate combines deep LoadRunner expertise with strong AWS and Linux skills to identify bottlenecks and improve system reliability. What You\u2019ll Do \u00b7 Design and execute performance, load, and stress tests using LoadRunner \u00b7 Monitor and diagnose application performance issues using Dynatrace \u00b7 Analyze test r"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Validation & Automation Engineer",
+    "job_id": "66537",
+    "location": "Arizona",
+    "skills": "Linux, Test Automation, Debugging, Performance Testing, C, Python, Regression Testing, Computer Architecture, Edge AI, Machine Learning",
+    "url": "https://www.ust.com/jobs/10000008864",
+    "description": "Validation & Automation Engineer The Role UST is searching for highly motivated engineers to support next-generation Physical AI and Edge AI solutions by validation and automation in Linux environment. Your responsibilities will broadly include performance benchmarking, workload execution, regression testing and debug on Linux environments. What You\u2019ll Do Your job responsibilities will include but are not limited to: \u00b7 Platforms bring up by hardware and software configuration. \u00b7 Execute and anal"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Technical Scrum Master \u2014 Healthcare Data & AI",
+    "job_id": "64950",
+    "location": "Chicago",
+    "skills": "Jira, Confluence, Scrum, Stakeholder Management, Data Engineering, HIPAA, AWS, Machine Learning",
+    "url": "https://www.ust.com/jobs/10000005955",
+    "description": "Technical Scrum Master \u2014 Healthcare Data & AI Scrum Master I Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to in"
+  },
+  {
+    "bucket": "4. Cloud Architecture, Platform & Integrations",
+    "title": "Workday Solution Architect",
+    "job_id": "66003",
+    "location": "Cincinnati",
+    "skills": "Workday, Workday Recruiting, Pre-Sales Support, Workday Solutioning",
+    "url": "https://www.ust.com/jobs/10000007781",
+    "description": "Workday Solution Architect The Role Lead Workday solution architecture activities across sales pursuits and implementation projects. Partner with clients, business stakeholders, and delivery teams to design scalable Workday solutions, develop solution strategies, support pre-sales engagements, and ensure successful project delivery. What You\u2019ll Do \u00b7 Define end-to-end Workday solution architecture for HCM, Financials, Payroll, Recruiting, and other Workday modules. \u00b7 Support sales and pre-sales a"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Senior Retail Modernization Director",
+    "job_id": "66235",
+    "location": "Issaquah",
+    "skills": "Stakeholder Management, Portfolio Management, Project Management, Retail Solutions, Risk Management, Change Management, Product Management, Application Migration, Merchandising, Inventory Management",
+    "url": "https://www.ust.com/jobs/10000008088",
+    "description": "The Role UST is searching for an experienced Senior Delivery Leader to serve as the executive accountable for successful delivery of a large-scale, multi-year retail modernization program embedded with a large Retailer in the East Seattle area. This is a non-billable strategic investment in which you will own end-to-end program execution, governance, and delivery of a $15M\u2013$30M transformation initiative modernizing legacy retail infrastructure to cloud-based platforms. You will lead a 200\u2013300 pe"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Full Stack Developer",
+    "job_id": "66406",
+    "location": "Chicago",
+    "skills": "React, REST, AWS, Python, Amazon ECS, AWS Secrets Manager, AWS Lambda, AWS IAM, Express.js, FastAPI, OAuth 2.0",
+    "url": "https://www.ust.com/jobs/10000008541",
+    "description": "Full Stack Developer The Role UST is searching for a Full Stack Developer to design, build, and maintain secure, high-performance web applications. In this role, you will work on everything from responsive user interfaces to scalable backend services. What You\u2019ll Do \u00b7 Build modular, responsive, and highly interactive user interfaces using React JS, Redux/Context API, and modern CSS frameworks. \u00b7 Design and scale robust backend services and microservices using either Python (FastAPI, Django, Flas"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Databricks Engineer",
+    "job_id": "66470",
+    "location": "Bentonville",
+    "skills": "Data Analysis, Databricks, Java, Python, ETL, REST, Test Data Management, Python",
+    "url": "https://www.ust.com/jobs/10000008700",
+    "description": "Databricks Engineer The Role UST is searching for a Databricks Engineer with strong hands-on experience, Python experience working on Java BE, Rest API, familiarity with Databricks pipelines and notebooks is a must. What You\u2019ll Do \u00b7 Develop reusable and efficient code for large-scale data processing workloads. \u00b7 Design, develop, and maintain scalable data processing solutions using Python and Java. \u00b7 Build and optimize data ingestion, transformation, and orchestration pipelines. \u00b7 Ensure data qu"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Senior Java Developer",
+    "job_id": "66469",
+    "location": "Bentonville",
+    "skills": "Spring Boot, Java, Microservices, SQL, Hibernate, Jenkins, Docker, CI/CD",
+    "url": "https://www.ust.com/jobs/10000008699",
+    "description": "Senior Java Developer The Role UST is searching for an experienced Senior Java Developer with 7-10+ years of hands-on experience in designing, developing, and implementing scalable enterprise applications using Java technologies. What You\u2019ll Do \u00b7 Design, develop, and maintain enterprise-grade Java applications and Microservices. \u00b7 Build scalable REST APIs and integrate with third-party services. \u00b7 Develop and maintain Kafka-based messaging systems for real-time data processing. \u00b7 Implement secur"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "BSA \u2013 Claims",
+    "job_id": "66380",
+    "location": "Seattle",
+    "skills": "FACETS, SQL, Business Analysis, Jira",
+    "url": "https://www.ust.com/jobs/10000008428",
+    "description": "BSA \u2013 Claims The Role UST is searching for an experienced Business Systems Analyst (BSA) - Membership with deep expertise in the TriZetto FACETS Membership platform, including Enrollment and Billing operations within a Healthcare Payer environment. This role will serve as a Subject Matter Expert (SME) responsible for driving business analysis, solution design, system enhancements, regulatory mandates, and FACETS modernization initiatives. What You\u2019ll Do \u00b7 Serve as the primary Business Systems An"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Claims Operations",
+    "job_id": "66385",
+    "location": "Seattle",
+    "skills": "FACETS, Claims Management, Healthcare Systems, Stakeholder Management",
+    "url": "https://www.ust.com/jobs/10000008456",
+    "description": "Claims Operations The Role UST is searching for Claims Operations who will act as the primary client-facing lead and trusted advisor for Claims Operations, managing executive stakeholder relationships, governance forums, risk reviews, and operational decision-making. What You\u2019ll Do \u00b7 Lead the end-to-end transition and operational delivery of FACETS Claims Operations, ensuring successful knowledge acquisition, operational readiness, stabilization, and seamless transition to steady-state support \u00b7"
+  },
+  {
+    "bucket": "4. Cloud Architecture, Platform & Integrations",
+    "title": "Lead AWS Platform Engineer",
+    "job_id": "66332",
+    "location": "Chicago",
+    "skills": "AWS CloudFormation, Amazon CloudWatch, Amazon ECS, Infrastructure as Code, Amazon VPC, Amazon Route 53, AWS Secrets Manager, Platform Engineering, Observability, Web Application Firewall, Terraform",
+    "url": "https://www.ust.com/jobs/10000008249",
+    "description": "Lead AWS Platform Engineer The Role UST is searching for an experienced Lead AWS Platform Engineer to design, build, secure, and manage enterprise-scale AWS cloud platforms. What You\u2019ll Do \u00b7 AWS Platform Engineering \u00b7 Design, develop, and maintain enterprise AWS cloud platforms \u00b7 Define and implement cloud platform standards, reusable patterns, and best practices \u00b7 Lead cloud adoption, migration, and modernization initiatives \u00b7 Establish highly available, scalable, and resilient cloud architectu"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Generative AI Engineer",
+    "job_id": "66015",
+    "location": "Bentonville",
+    "skills": "Agentic AI, Python, CI/CD, Generative AI, Issue Analysis, Agentic AI Testing, LLMs, SQL",
+    "url": "https://www.ust.com/jobs/10000007890",
+    "description": "Generative AI Engineer The Role UST is searching for a Generative AI Engineer with 6+ years of experience to build an intelligent Application Troubleshooting and Observability Platform that provides a 360\u00b0 view of application health, dependencies, performance, incidents, and infrastructure. What You\u2019ll Do \u00b7 Design, develop, and maintain an intelligent Application Troubleshooting and Observability Platform providing a unified 360\u00b0 view of application health, performance, dependencies, incidents, "
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Data Engineer",
+    "job_id": "62364",
+    "location": "Bentonville",
+    "skills": "BigQuery, Apache Airflow, Apache Spark, Data Modeling, Apache Kafka, Data Validation, ETL, Google Cloud Platform, Google Cloud Storage, Java, SQL",
+    "url": "https://www.ust.com/jobs/10000001232",
+    "description": "Data Engineer Lead II - Data Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly, "
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Senior Product Manager & Strategist -IT Retail Merchandising",
+    "job_id": "65594",
+    "location": "Issaquah",
+    "skills": "Process Improvement, Digital Transformation, Application Migration, Warehouse Operations, Business Operations, Application Migration, Process Improvement, Stakeholder Management, Retail Solutions, Warehouse Operations",
+    "url": "https://www.ust.com/jobs/10000006622",
+    "description": "Since 1999, UST has worked side by side with the world's best companies to make a powerful impact through transformation. Headquartered in the United States, UST is powered by technology, driven by AI, inspired by people, and led by our purpose, we partner with our clients from design to operation. Our AI-driven digital solutions, proprietary platforms, engineering, R&D, products, and innovation ecosystem turn core challenges into impactful, disruptive business outcomes. With deep industry knowl"
+  },
+  {
+    "bucket": "4. Cloud Architecture, Platform & Integrations",
+    "title": "Technical Project Manager",
+    "job_id": "66020",
+    "location": "Chicago",
+    "skills": "Project Management, Risk Management, Data Privacy, AWS",
+    "url": "https://www.ust.com/jobs/10000007753",
+    "description": "Technical Project Manager The Role UST is seeking a highly technical and hands-on Technical Project Manager to lead a team in managing end-to-end networking upgrades for one of the leading healthcare providers in the US. The ideal candidate will have a strong background in project management, excellent communication skills, and the ability to collaborate effectively with both technical and non-technical stakeholders. What You\u2019ll Do \u00b7 Project Leadership and Execution: \u00b7 Lead and manage the networ"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Machine Learning Engineer",
+    "job_id": "65912",
+    "location": "Chicago",
+    "skills": "Machine Learning Engineering, Python, Feature Store, PyTorch, Databricks, Healthcare Systems, MLOps, Scikit-learn",
+    "url": "https://www.ust.com/jobs/10000007603",
+    "description": "Machine Learning Engineer The Role UST is searching for a Machine Learning Engineer to design, build, and deploy ML models that drive insights and automation across our healthcare payer business \u2014 including claims, clinical, provider, and Medicare Advantage data. What You\u2019ll Do \u00b7 Design, build, and validate machine learning models addressing healthcare payer use cases (e.g., claims risk scoring, clinical outcome prediction, provider network analytics, Medicare Advantage risk adjustment). \u00b7 Devel"
+  },
+  {
+    "bucket": "4. Cloud Architecture, Platform & Integrations",
+    "title": "Senior AWS Cloud Engineer \u2013 Lift & Shift Migration",
+    "job_id": "65844",
+    "location": "Norfolk",
+    "skills": "Docker, AWS Transfer Family, AWS Application Migration Service, Amazon CloudFront, AWS IAM, Elastic Load Balancing, AWS Security Groups, Amazon S3, VPN, AWS",
+    "url": "https://www.ust.com/jobs/10000007491",
+    "description": "Senior AWS Cloud Engineer \u2013 Lift & Shift Migration The Role We are looking for a Senior AWS Cloud Engineer to lead the migration of our on-premises workloads to AWS. This role is focused squarely on lift-and-shift migration \u2014 re-hosting existing applications, storage, and file transfer processes onto AWS infrastructure with minimal re-architecture, while establishing the content delivery, storage, and secure transfer patterns the environment will run on going forward. What You\u2019ll Do \u00b7 Plan and e"
+  },
+  {
+    "bucket": "4. Cloud Architecture, Platform & Integrations",
+    "title": "Senior DevOps Engineer \u2013 Cloud Platform Engineering",
+    "job_id": "65846",
+    "location": "Norfolk",
+    "skills": "AWS CDK, AWS CodePipeline, AWS Fargate, OpenSearch, AWS CloudFormation, AWS Lambda, DevSecOps, DAST, Infrastructure as Code, CI/CD",
+    "url": "https://www.ust.com/jobs/10000007496",
+    "description": "Senior DevOps Engineer \u2013 Cloud Platform Engineering The Role UST is searching for a Senior DevOps Engineer to join our Cloud Platform Engineering team. This is a role for an engineer who thinks in code first, infrastructure second \u2014 someone who can bridge complex business problems and cloud solutions, while enabling product teams to build faster through reusable frameworks, shared constructs, and DevSecOps best practices. What You\u2019ll Do \u00b7 Translate complex business and technical requirements int"
+  },
+  {
+    "bucket": "3. Data Engineering, ETL & Cloud Analytics",
+    "title": "Senior DataOps Product Support Engineer",
+    "job_id": "65856",
+    "location": "San Antonio",
+    "skills": "AWS IAM, CI/CD, BigQuery, Google Cloud Platform",
+    "url": "https://www.ust.com/jobs/10000007476",
+    "description": "Senior DataOps Product Support Engineer The Role The Senior DataOps Product Support Engineer is responsible for production support, operational stability, incident response, and service reliability for Data Solutions workloads running on Google Cloud Platform. The engineer will support BigQuery, Cloud Composer, Dataproc, GCS, Pub/Sub, CI/CD deployment processes, access and IAM requests, and validation activities. What You\u2019ll Do \u00b7 Provide production support for Data Solutions workloads deployed o"
+  },
+  {
+    "bucket": "4. Cloud Architecture, Platform & Integrations",
+    "title": "Senior Performance Test Engineer",
+    "job_id": "65851",
+    "location": "Plano",
+    "skills": "AWS, Linux, Performance Testing, Shell Scripting",
+    "url": "https://www.ust.com/jobs/10000007505",
+    "description": "Senior Performance Test Engineer The Role UST is searching for an experienced Senior Performance Test Engineer with strong expertise in LoadRunner, Dynatrace, and AWS to ensure scalability, reliability, and optimal performance of enterprise and cloud-based applications. What You\u2019ll Do \u00b7 Design, develop, and execute performance test strategies including load, stress, endurance, scalability, and spike testing. \u00b7 Develop and maintain LoadRunner scripts (VuGen, Controller, Analysis) for web applicat"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Senior DataOps AWS Support Engineer",
+    "job_id": "65857",
+    "location": "San Antonio",
+    "skills": "AWS, FastAPI, Apache Kafka, Databricks",
+    "url": "https://www.ust.com/jobs/10000007477",
+    "description": "Senior DataOps AWS Support Engineer The Role UST is searching for a Senior DataOps AWS Support Engineer responsible for the operational stability, monitoring, troubleshooting, and continuous improvement of AWS-based data workloads. What You\u2019ll Do \u00b7 Provide production support for AWS DataOps workloads across Databricks StoreOps and APIHUB \u00b7 Monitor Databricks jobs, workflows, clusters, notebooks, Delta tables, Unity Catalog assets, and data-access controls \u00b7 Support AWS data-lake services, includ"
+  },
+  {
+    "bucket": "4. Cloud Architecture, Platform & Integrations",
+    "title": "Microsoft 365 Expert Solution Architect",
+    "job_id": "65727",
+    "location": "Florida",
+    "skills": "Administration, Microsoft 365, Data Protection",
+    "url": "https://www.ust.com/jobs/10000007273",
+    "description": "Microsoft 365 Expert Solution Architect The Role UST is searching for a Microsoft 365 Expert Solution Architect with expert-level administrative knowledge of Exchange Online, SharePoint Online, and MS Teams. What You\u2019ll Do \u00b7 License Management: work with Global Procurement to report on license utilization and assign licenses as required. \u00b7 Assist with Application and Copilot Integration: Work with application teams to guide them on the usage of Microsoft Graph, help them test in test environment"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Java Backend Engineer",
+    "job_id": "61906",
+    "location": "Sunnyvale",
+    "skills": "Apache Kafka, Microservices, Design Patterns, Object-Oriented Programming, Azure Cosmos DB, Microsoft Azure, NoSQL, Spring Boot, SQL",
+    "url": "https://www.ust.com/jobs/10000000322",
+    "description": "Java Backend Engineer Specialist I - Software Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innov"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Sr Data Scientist",
+    "job_id": "63721",
+    "location": "Washington",
+    "skills": "SQL, Agentic AI, Machine Learning, Apache Spark",
+    "url": "https://www.ust.com/jobs/10000003867",
+    "description": "Sr Data Scientist Lead II - ML Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "AI Agent & MCP Integration Engineer",
+    "job_id": "65032",
+    "location": "Plano",
+    "skills": "Model Context Protocol, OData, REST, Agentic AI, SAP BTP, LangChain, LangGraph, OAuth 2.0, Generative AI, LLMs, JSON",
+    "url": "https://www.ust.com/jobs/10000005805",
+    "description": "AI Agent & MCP Integration Engineer Specialist I - ML Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered "
+  },
+  {
+    "bucket": "4. Cloud Architecture, Platform & Integrations",
+    "title": "GCP Architect",
+    "job_id": "65293",
+    "location": "Chicago",
+    "skills": "Infrastructure as Code, Google Cloud Platform, OAuth 2.0, Terraform, Cloud Infrastructure, mTLS, REST, Apigee",
+    "url": "https://www.ust.com/jobs/10000006480",
+    "description": "GCP Architect Architect II - Cloud Infrastructure Services Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to inno"
+  },
+  {
+    "bucket": "4. Cloud Architecture, Platform & Integrations",
+    "title": "Senior Performance Test Engineer",
+    "job_id": "64145",
+    "location": "Pennsylvania",
+    "skills": "AWS, Linux, Performance Testing, Shell Scripting",
+    "url": "https://www.ust.com/jobs/10000004536",
+    "description": "Senior Performance Test Engineer Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly, and crea"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Core Java Developer",
+    "job_id": "65501",
+    "location": "Bentonville",
+    "skills": "Connexus, Spring Boot, Java, Retail Solutions, ETL, React, Hadoop, Production Support, CI/CD, SQL, Microservices",
+    "url": "https://www.ust.com/jobs/10000006750",
+    "description": "Core Java Developer Specialist II - Software Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innova"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Java Developer",
+    "job_id": "65597",
+    "location": "Addison",
+    "skills": "Kubernetes, Microservices, Spring Boot, Java, AWS, Microsoft Azure, REST, CI/CD",
+    "url": "https://www.ust.com/jobs/10000007057",
+    "description": "Java Developer Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly, and create a lasting and s"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Frontend React Engineer",
+    "job_id": "63725",
+    "location": "Bentonville",
+    "skills": "JavaScript, Microservices, Node.js, React, Grafana, Microsoft Azure, Redux, REST",
+    "url": "https://www.ust.com/jobs/10000003890",
+    "description": "Frontend React Engineer Lead I - Software Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate,"
+  },
+  {
+    "bucket": "4. Cloud Architecture, Platform & Integrations",
+    "title": "Senior Databricks Engineer",
+    "job_id": "64951",
+    "location": "Chicago",
+    "skills": "Databricks, Data Governance, Streaming, PySpark, Apache Iceberg, AWS, Data Protection, HIPAA, Amazon S3, Delta Lake, CI/CD",
+    "url": "https://www.ust.com/jobs/10000005954",
+    "description": "Senior Databricks Engineer Associate Data Architect I Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate,"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Agentic AI / Multi-Agent Systems Engineer",
+    "job_id": "64366",
+    "location": "Oregon",
+    "skills": "Agentic AI, Linux Kernel, OpenVINO, LangChain, RAG, Kubernetes",
+    "url": "https://www.ust.com/jobs/10000005046",
+    "description": "Agentic AI / Multi-Agent Systems Engineer ML Engineer I Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovat"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "ML Engineer I",
+    "job_id": "65128",
+    "location": "Bentonville",
+    "skills": "FastAPI, LangChain, LangGraph, Agentic AI",
+    "url": "https://www.ust.com/jobs/10000006179",
+    "description": "Who W e A re : Born digital , UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29 ,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly, and create a lasting and sustainable"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Data Platform Engineer Merger & Migration",
+    "job_id": "63390",
+    "location": "Chicago",
+    "skills": "Databricks, AWS, Python, SQL, AWS Lambda, AWS IAM, Data Validation, Terraform",
+    "url": "https://www.ust.com/jobs/10000003030",
+    "description": "Data Platform Engineer Merger & Migration Lead I - Data Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowere"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Lead Data Engineer",
+    "job_id": "64752",
+    "location": "Chicago",
+    "skills": "Databricks, Python, AWS, FHIR, Apache Airflow",
+    "url": "https://www.ust.com/jobs/10000005258",
+    "description": "Lead Data Engineer Lead II - Data Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nim"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "AI Engineer",
+    "job_id": "63392",
+    "location": "Chicago",
+    "skills": "Agentic AI, Generative AI, Python, Amazon Bedrock",
+    "url": "https://www.ust.com/jobs/10000003143",
+    "description": "AI Engineer ML Engineer I Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly, and create a la"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Firmware Validation & Debug Engineer",
+    "job_id": "64553",
+    "location": "Mountain View",
+    "skills": "C++, Debugging, Firmware Development, Test Automation, Embedded Systems, Issue Analysis, Python, Regression Testing",
+    "url": "https://www.ust.com/jobs/10000005196",
+    "description": "Firmware Validation & Debug Engineer Lead I - Semiconductor S/W Product Development Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial te"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Senior Production Support Engineer (Java/Golang)",
+    "job_id": "64538",
+    "location": "Richmond",
+    "skills": "Incident Management, Service Level Management, ServiceNow, Apache Kafka, Change Management, Kubernetes",
+    "url": "https://www.ust.com/jobs/10000004877",
+    "description": "Senior Production Support Engineer (Java/Golang) Lead I - Production Support Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Supply Chain Planner II \u2013 Service Parts & Materials",
+    "job_id": "64152",
+    "location": "Austin",
+    "skills": "Production Planning and Scheduling, Kinaxis RapidResponse, Project Management, SAP",
+    "url": "https://www.ust.com/jobs/10000004603",
+    "description": "Supply Chain Planner II \u2013 Service Parts & Materials Lead I \u2013 Procurement Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are emp"
+  },
+  {
+    "bucket": "4. Cloud Architecture, Platform & Integrations",
+    "title": "AWS Infrastructure Lead",
+    "job_id": "63395",
+    "location": "Chicago",
+    "skills": "AWS, Terraform, Infrastructure as Code, AWS IAM",
+    "url": "https://www.ust.com/jobs/10000003089",
+    "description": "AWS Infrastructure Lead Specialist I - Cloud Infrastructure Services Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empower"
+  },
+  {
+    "bucket": "4. Cloud Architecture, Platform & Integrations",
+    "title": "SAP Practice Engagement Director",
+    "job_id": "63664",
+    "location": "Chicago",
+    "skills": "SAP, SAP BTP, SAP Business AI, SAP S/4HANA, Stakeholder Management, Pre-Sales Support, Service Delivery",
+    "url": "https://www.ust.com/jobs/10000003593",
+    "description": "Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly, and create a lasting and sustainable impa"
+  },
+  {
+    "bucket": "3. Data Engineering, ETL & Cloud Analytics",
+    "title": "Junior Data Engineer",
+    "job_id": "63720",
+    "location": "Alpharetta",
+    "skills": "Databricks, PySpark, Microsoft Azure, Terraform",
+    "url": "https://www.ust.com/jobs/10000003417",
+    "description": "Junior Data Engineer Associate II - Data Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, "
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "AI/ML Engineer",
+    "job_id": "63599",
+    "location": "Aliso Viejo",
+    "skills": "Agentic AI, Generative AI, LLMs, NLP, Machine Learning, Prompt Engineering, Python, RAG, REST",
+    "url": "https://www.ust.com/jobs/10000003355",
+    "description": "AI/ML Engineer ML Engineer I Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly, and create a"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Principal AI Solutions Architect \u2013 Intelligent Automation",
+    "job_id": "58018",
+    "location": "CALIFORNIA",
+    "skills": "machine learning,genai,intelligent automation,ai/ml,",
+    "url": "https://www.ust.com/jobs/6750248968",
+    "description": "Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 30,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly, and create a lasting and sustainable impa"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Java Backend Engineer",
+    "job_id": "60619",
+    "location": "SUNNYVALE",
+    "skills": "java,spring boot,kafka,sql,nosql,kubernetes,microservices architecture",
+    "url": "https://www.ust.com/jobs/5036000514",
+    "description": "Java Backend Engineer Lead I - Software Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, a"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Java Backend Engineer",
+    "job_id": "60618",
+    "location": "SUNNYVALE",
+    "skills": "java,kubernetes,spring boot,kafka connect,sql,nosql,rest api,",
+    "url": "https://www.ust.com/jobs/5938178010",
+    "description": "Java Backend Engineer Lead II - Software Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, "
+  },
+  {
+    "bucket": "3. Data Engineering, ETL & Cloud Analytics",
+    "title": "IT Delivery Manager",
+    "job_id": "60901",
+    "location": "ATLANTA",
+    "skills": "delivery management,invoicing,it delivery management,stakeholder management,financial governance,account mining,proposal creation,telecom,engineering metrics,automation,financial management,data engineering,ai tools,quality standards",
+    "url": "https://www.ust.com/jobs/8172049196",
+    "description": "IT Delivery Manager Delivery Manager II Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly, a"
+  },
+  {
+    "bucket": "3. Data Engineering, ETL & Cloud Analytics",
+    "title": "PLSQL Developer",
+    "job_id": "62315",
+    "location": "Bentonville",
+    "skills": "PL/SQL, Shell Scripting, Performance Tuning, Oracle APEX, Data Modeling, Jenkins, Oracle REST Data Services, ETL, Liquibase, Flyway, Oracle",
+    "url": "https://www.ust.com/jobs/10000001194",
+    "description": "PLSQL Developer Specialist I - Software Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, a"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Junior Full Stack Developer (Data CoE)",
+    "job_id": "62701",
+    "location": "New Jersey",
+    "skills": "Java, Microsoft Azure, Python",
+    "url": "https://www.ust.com/jobs/10000001971",
+    "description": "Junior Full Stack Developer (Data CoE) Developer I - Software Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are em"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Senior Java Engineer",
+    "job_id": "63101",
+    "location": "Bentonville",
+    "skills": "Apache Kafka, Java, Microservices, Spring Boot, Apache Kafka, Java, Microservices, Docker",
+    "url": "https://www.ust.com/jobs/10000002630",
+    "description": "Senior Java Engineer Who We Are: Born digital , UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29 ,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly, and create a lasti"
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "Senior Camunda Java Engineer",
+    "job_id": "63192",
+    "location": "Bentonville",
+    "skills": "Java, Camunda, Microservices, Apache Kafka",
+    "url": "https://www.ust.com/jobs/10000002736",
+    "description": "Senior Camunda Java Engineer Who We Are: Born digital , UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29 ,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly, and create"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Lead AI Developer",
+    "job_id": "63393",
+    "location": "Chicago",
+    "skills": "Agentic AI, Generative AI, Python, Amazon Bedrock",
+    "url": "https://www.ust.com/jobs/10000003140",
+    "description": "Lead AI Developer Lead I - ML Engineering Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly,"
+  },
+  {
+    "bucket": "1. AI Agents, GenAI & LLM Orchestration",
+    "title": "Machine Learning Engineer",
+    "job_id": "63405",
+    "location": "Oregon",
+    "skills": "Agentic AI, Python, Linux, MCP3, RAG, Kubernetes",
+    "url": "https://www.ust.com/jobs/10000003317",
+    "description": "Machine Learning Engineer ML Engineer II Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly, "
+  },
+  {
+    "bucket": "2. Backend, Distributed Systems & Microservices (Python/Java/Node/Go)",
+    "title": "MLOps Engineer",
+    "job_id": "63470",
+    "location": "Chicago",
+    "skills": "AWS Step Functions, Amazon SageMaker, MLOps, DevSecOps, AI Governance, Observability, Python",
+    "url": "https://www.ust.com/jobs/10000003334",
+    "description": "MLOps Engineer ML Engineer I Who We Are: Born digital, UST transforms lives through the power of technology. We walk alongside our clients and partners, embedding innovation and agility into everything they do. We help them create transformative experiences and human-centered solutions for a better world. UST is a mission-driven group of 29,000+ practical problem solvers and creative thinkers in more than 30 countries. Our entrepreneurial teams are empowered to innovate, act nimbly, and create a"
+  }
+]

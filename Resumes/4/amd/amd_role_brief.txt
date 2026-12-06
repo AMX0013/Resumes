@@ -1,0 +1,75 @@
+AMD ML SYSTEMS RESEARCH ENGINEER: TRACEABILITY AUDIT
+====================================================
+
+SOURCE POSTING: Resumes/4/amd/amd_role_posting.txt (verbatim, pasted by the user).
+Role: ML Systems Research Engineer, RL, inference and evaluation infrastructure for AI-for-engineering systems. Santa Clara, CA.
+Every citation below quotes the posting. Posting line 37 begins with a stray "1" before "Strong collaboration skills"; the quote omits it.
+
+RULES APPLIED
+- Only skills, tools and techniques that a resume bullet supports are listed.
+- Posting items with no evidence are listed in the GAP LIST. They are not claimed.
+- Lab items are personal work, built and verified locally. They are not employment.
+- Figures come from the notebook outputs, sglang-rocm/LEARNINGS.md, and the baseline JSON.
+
+TRACEABILITY AUDIT
+Resume location | Tailored bullet (short form) | Cited posting text | Rationale
+
+Selected Projects, ROCm project, bullet 1 | Architecture mismatch behind the RoPE segfault (gfx1151 vs gfx1100) | Preferred experience: "Familiarity with GPU systems, ROCm/HIP, CUDA, profiling, kernel benchmarking, model serving, or distributed training/inference." | Controlled HIP test and kernel build; ROCm/HIP evidence. CUDA is not claimed.
+Selected Projects, ROCm project, bullet 2 | Built sgl_kernel for gfx1100; 9 of 9 correctness cases vs float32 reference | Responsibilities: "Support optimization workflows with systems for candidate generation, benchmark execution, correctness checking, profiler feedback, reward modeling, and model-level improvement." | Correctness checking against a reference, with a stated pass count.
+Selected Projects, ROCm project, bullet 3 | Mem-fraction 0.60; 19,203 KV-cache tokens at load; 8 GB RAM and 8 CPU container cap | Focus areas: "Inference systems for LLMs and agents, including latency, throughput, batching, sampling, reliability, and observability." | Serving reliability constraints on a 24 GB card.
+Selected Projects, ROCm project, bullet 4 | Batch-1 decode baseline 9.7 tok/s vs roofline of about 101 tok/s; labelled a baseline, about 9.6% of ceiling | Preferred qualifications: "Strong understanding of model inference, batching, sampling, latency, throughput, observability, and reliability tradeoffs." | Roofline arithmetic from 960 GB/s and 9.51 GB. Not presented as an improvement. CUDA-graph decode is the next experiment, not done.
+Selected Projects, ROCm project, bullet 5 | Latency and throughput benchmark: 5 repeats per prompt size; TTFT 0.24 s and 0.41 s; decode 9.73 and 9.69 tok/s; 10 of 10 requests | Responsibilities: "Support optimization workflows with systems for ... benchmark execution ..." (see bullet 2) | Client-side benchmark run. Results saved as JSON.
+Selected Projects, ROCm project, bullet 6 | Three earlier hypotheses refuted with controlled runs; corrections logged | Responsibilities: "Analyze experimental results and turn system behavior into actionable guidance for model, agent, tool, and reward improvements." | Partial. The evidence is about debugging the serving stack, not model or agent guidance.
+Selected Projects, ML Systems Lab, bullet 1 | Inference and batching: sampling checked against references; continuous batching 7.71 vs static 2.96 tokens per step at batch 8 | Preferred qualifications: "Strong understanding of model inference, batching, sampling, latency, throughput, observability, and reliability tradeoffs." | Simulation of a batching policy, not a measured GPU result.
+Selected Projects, ML Systems Lab, bullet 2 | Repair loop: candidates run against unit tests in a 10 s timed subprocess; failing assertions fed back; scripted generator; live tool-use run 3 of 3 | Responsibilities: "...candidate generation, benchmark execution, correctness checking..."; Preferred experience: "Experience with LLM agents, tool-use systems, code generation, automated program repair, ... or benchmark-driven development." | Partial. The candidates are scripted. Live-model candidate generation for repair was not run (see gap list).
+Selected Projects, ML Systems Lab, bullet 3 | GRPO shaped reward 0.68 to 0.74 vs binary 0.30 to 0.58; proxy reward 0.996 with true fraction-correct near 0.1 | Preferred experience: "Experience with reinforcement learning, RLHF, GRPO, preference optimization, reward modeling, reward shaping, or post-training systems."; Responsibilities: "Partner with AI research scientists on reward hacking research, reward shaping, ..." | Toy task, not engineering-domain rewards. Shown as a demonstration of reward hacking.
+Selected Projects, ML Systems Lab, bullet 4 | Bradley-Terry reward model 0.838 vs 0.841 Bayes ceiling; length bias; DPO gradient matches finite differences to about 1e-10 | Preferred experience: "...preference optimization, reward modeling, ..." | Toy data and small models. Not post-training infrastructure for tool-using agents (see gap list).
+Selected Projects, ML Systems Lab, bullet 5 | Bootstrap CI coverage 0.957 vs 0.95 nominal; pass@k exact to about 2e-16; power analysis 920 to 1,800 paired items | Responsibilities: "Design staged rewards, proxy graders, sliced evaluation paths, retry strategies, and uncertainty-aware evaluation methods." Preferred qualifications: "Ability to design experiments and evaluation pipelines with clear metrics, logs, reproducibility, and statistical discipline." | Uncertainty-aware evaluation evidenced. Staged rewards and sliced evaluation paths are not evidenced.
+Selected Projects, ML Systems Lab, bullet 6 | Exact McNemar and Holm correction across five variants; run manifests written for each evaluation | Focus areas: "Distributed experimentation, job orchestration, caching, data pipelines, dashboards, and reproducible run management." Responsibilities: "Standardize datasets, eval definitions, run logs, ..." | Run logs and manifests evidenced. Leaderboards and failure taxonomies are not evidenced.
+Selected Projects, ML Systems Lab, bullet 7 | Content-addressed task DAG on a process pool; exponential-backoff retry; repeat run executed 0 tasks; sharded eval with one injected worker crash | Responsibilities: "Build RL and inference systems for agentic engineering workflows, including job orchestration, sampling, scoring, caching, experiment tracking, and reproducible evaluation."; "...retry strategies..." | Single-machine process pool. Not a cluster or distributed scheduler.
+Selected Projects, ML Systems Lab, bullet 8 | Client-side TTFT and decode timing; live check 2.0x latency for two concurrent requests | Focus areas: "Inference systems for LLMs and agents, including latency, throughput, batching, sampling, reliability, and observability." | Observability evidenced on one local server.
+Selected Projects, ML Systems Lab, bullet 9 | torch.profiler CPU traces of an MLP forward and backward pass; two fp16 failure modes in RMSNorm and softmax | Responsibilities: "...profiler feedback..."; Preferred experience: "...profiling, kernel benchmarking..." | CPU profiler only. No GPU profiler feedback loop is claimed.
+Professional Experience, Terralogic, bullet 1 | Debezium and Kafka CDC with Flink reshaping; sub-second MongoDB to ClickHouse replication | Focus areas: "...data pipelines, dashboards, ..." | Wording and figures from OldAmudheswaranResume26Q4.html.
+Professional Experience, Terralogic, bullet 2 | Token budgeting and reflection loops; runtime inference costs cut 25% | Responsibilities: "Build scalable inference and tool-use pipelines for LLM agents ..." | Wording and figure from the canonical file. Cost, not latency.
+Professional Experience, Terralogic, bullet 3 | Blazey agentic harness (LangGraph, FastAPI, OpenRouter, MongoDB vector memory) | Preferred qualifications: "Experience building ML systems, RL infrastructure, inference services, agent frameworks, ..." | Agent framework evidenced. Compilers, profilers, simulators and formal tools are not claimed.
+Professional Experience, Terralogic, bullet 4 | Text-to-dashboard agent: questions to ClickHouse SQL; auto-provisioned chart schemas | Focus areas: "...dashboards..." | Wording from the canonical file.
+Professional Experience, Terralogic, bullet 5 | Connector SDKs and webhook processors integrating Zendesk, ServiceNow, Jira, Google Workspace as agent MCP tools | Focus areas: "Integration with external tools such as ... ticketing or knowledge systems." | Ticketing integration evidenced. Compilers, simulators and validation systems are not claimed.
+Professional Experience, Terralogic, bullet 6 | Idempotent Kafka wrapper, outbox and receipt logs, OpenTelemetry logger, GCP Cloud Monitor alerts | Preferred qualifications: "Strong understanding of ... observability, and reliability tradeoffs." | Reliability and observability on production Kafka consumers.
+Professional Experience, Terralogic, TODO line | Cross-team collaboration example | Preferred qualifications: "Strong collaboration skills with AI researchers, applied engineers, infrastructure engineers, and hardware domain experts." | No source evidence. Placeholder left, not claimed.
+Professional Experience, JerseySTEM, bullet 1 | Stateful Python orchestration layer (LangGraph, FastAPI, Pydantic) for ticket triage | Preferred experience: "Experience with LLM agents, tool-use systems, ..." | Volunteer project; agent orchestration evidenced at small scale.
+Professional Experience, Deloitte, bullet 1 | SQL calculation speed-up 2.5x; ETL pipeline tuning | Preferred experience: "Experience with distributed systems, job orchestration, ..., data pipelines, ..." | Performance analysis evidence. Wording from the canonical file.
+Professional Experience, Deloitte, bullet 2 | ETL to Azure Data Factory; CI/CD in Azure DevOps | Preferred experience: "...data pipelines..." | Wording from the canonical file.
+Technical Skills, all rows | Each skill appears in a bullet above | Preferred qualifications: "Strong programming skills in Python and experience with ML frameworks such as PyTorch, JAX, TensorFlow, or similar." | Python and PyTorch are evidenced. JAX and TensorFlow are not.
+Education | MS Computer Science, University at Buffalo, SUNY (Feb 2024) | Education: "...Master's preferred; PhD is a plus..." | Master's meets the preference. PhD not claimed. Coursework: reinforcement learning, per the user (not in the canonical file; course title and term unknown).
+
+GAP LIST (posting requirements with no evidence; NOT claimed on the resume)
+1. Responsibilities: "Develop infrastructure for long-horizon and high-latency reward tasks where validation can take minutes to hours." Longest validation in the lab is a 10 s timeout.
+2. Responsibilities: "Design staged rewards, proxy graders, sliced evaluation paths, ..." No staged rewards or sliced evaluation.
+3. Responsibilities: "...metareasoning..." No evidence.
+4. Responsibilities: "...interact with compilers, profilers, simulators, formal tools, ..." Only a CPU profiler is evidenced. No compiler, simulator, or formal-tool work.
+5. Responsibilities: "Standardize datasets, eval definitions, run logs, leaderboards, failure taxonomies, ..." Leaderboards and failure taxonomies not evidenced.
+6. Responsibilities: "...candidate generation..." Repair candidates were scripted. No live-model candidate generation for repair was run.
+7. Focus areas: "Evaluation systems for tasks with expensive, delayed, mixed, or sparse rewards." Not evidenced.
+8. Focus areas: "Reward design for engineering domains where correctness, performance, quality, and resource usage must be balanced." Rewards were toy tasks only.
+9. Focus areas: "Reinforcement learning and post-training infrastructure for tool-using agents." RL is now evidenced by coursework (reinforcement learning in the UB master's program, per the user), but not by industry work. The lab RL work is toy-scale and does not cover tool-using agents.
+10. Focus areas: "Distributed experimentation, job orchestration, ..." Process-pool orchestration on one machine only.
+11. Preferred qualifications: "...JAX, TensorFlow..." Not evidenced.
+12. Preferred qualifications: "Strong collaboration skills with ... hardware domain experts." Placeholder only.
+13. Preferred experience: "...Kubernetes, Ray, Slurm, workflow engines, ... large-scale experiment management." Not evidenced. The lab's Kubernetes, Ray and Slurm material is a comparison table, not experience.
+14. Preferred experience: "...distributed training/inference." Single GPU, tensor parallel size 1.
+15. Preferred experience: "...CUDA..." Not evidenced.
+16. Preferred experience: "Exposure to hardware engineering workflows such as design, verification, firmware, simulation, or performance analysis..." Performance analysis is evidenced. Design, verification, firmware and simulation are not.
+17. Preferred experience: "Publications or shipped systems in ..." No publications. Shipped systems are evidenced only in general production work, not ML systems specifically.
+18. Preferred experience: "...compiler optimization..." Not evidenced.
+19. Location: Santa Clara, CA. Not in the source material. Not claimed.
+
+CHANGES AGAINST THE PREVIOUS RESUME VERSION
+- Skills removed because no bullet supports them: Kubernetes (AKS/GKE), Terraform, Redis, PostgreSQL, Java, Go, C++, TypeScript, Linux Bash, Triton.
+- Summary and subtitle reworded toward the posting's language. Figures unchanged.
+- ROCm bullet 3: 19,203 KV-cache tokens at load (KV cache 2.94 GB, mem-fraction 0.60), from the bring-up run this session. 22,252 is the LEARNINGS.md value from an earlier boot and is no longer used on the resume.
+- Open item, not changed: sglang-rocm and ml-systems-lab/deep_dive_throughput/throughput_story.ipynb still use 22,252 from LEARNINGS.md.
+- Excluded from the base draft (unchanged): the Stealth (Siayn) role; figures not in the canonical file (45 ms p99, 450k+, 65%, 40+ microservices, 150+ volunteers, 70%, 5 engineers mentored); title "Senior Backend Engineer"; ring buffer and Raft projects; ClickHouse part-fragmentation mechanism; relevant coursework line.
+
+PLACEHOLDERS LEFT IN THE RESUME
+1. Cross-team collaboration example (amber TODO line in the Terralogic section).
+2. ROCm project end date "Present" (start Oct 2026 from sglang-rocm/CHANGELOG.md). Confirm.

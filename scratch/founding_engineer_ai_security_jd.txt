@@ -1,0 +1,66 @@
+Founding Software Engineer
+Backend Engineering | AI Infrastructure | Security
+BASE SALARY: $160K–$300K
+LOCATION: San Francisco, CA, On-site
+LEVEL: Early-Career Engineer / Founding Team
+EMPLOYMENT: Full-Time
+
+About the Company
+An early-stage technology company building infrastructure to help large enterprises securely adopt, monitor, and control AI systems at scale.
+As enterprises rapidly expand their use of AI models and autonomous agents, they often lack visibility into how these tools are used, what data they access, and the risks they introduce. The company's platform helps security and IT teams monitor AI activity, detect threats, and enforce security policies in real time.
+With enterprises increasingly deploying AI across complex internal systems, the company is building foundational infrastructure to address the growing challenges of enterprise AI security and management.
+
+Engineering Environment
+The company operates in a fast-paced, founding-stage environment where engineers own features end-to-end, make key architectural decisions, and work directly with enterprise customers.
+The company has already established relationships with major enterprises, including Wells Fargo, Ripple, Rakuten, and SailPoint. Customer demand is growing faster than engineering capacity, creating an opportunity to build and ship production features that deliver direct business impact.
+
+Role Overview
+We are looking for a Founding Software Engineer who can independently build and ship production software. The ideal candidate has strong backend fundamentals, takes ownership from design through deployment, and thrives in a high-intensity startup environment. Experience in distributed systems, security, or applied ML is a plus.
+
+Position Details
+COMPENSATION: $160,000–$300,000 base salary, depending on experience and qualifications.
+EQUITY: Equity opportunities of up to 1%, subject to the company's compensation structure and applicable terms.
+WORK ARRANGEMENT: Full-time, on-site position in San Francisco, California.
+WORK AUTHORIZATION: Eligible candidates requiring visa transfers or new sponsorship may be considered, including candidates on OPT and those requiring H-1B or TN authorization, subject to eligibility and applicable requirements.
+EMPLOYMENT TYPE: Direct, full-time position with the company.
+
+What the Engineer Will Work On
+• Own and ship complete features end-to-end, delivering production-ready solutions to Fortune 500 enterprise customers within weeks.
+• Build scalable data ingestion systems that process high-volume, heterogeneous enterprise telemetry from endpoint security, network, identity, and AI model gateways.
+• Design and implement real-time detection and policy enforcement systems to identify and prevent risky AI agent behavior.
+• Develop integrations across enterprise security, identity management, networking, and cloud infrastructure.
+• Build backend services and distributed systems that support reliable, scalable, and low-latency processing.
+• Train or apply small machine learning models to make fast, inline decisions based on behavioral baselines and system activity.
+• Test and evaluate AI models and agents to identify security vulnerabilities, including prompt injection, unauthorized tool use, data exfiltration, and unintended changes in agent behavior.
+• Work directly with enterprise customers during proof-of-concept evaluations, integrations, and deployments.
+• Ship production features quickly in response to customer requirements and real-world technical challenges.
+• Contribute to system architecture, engineering standards, technical trade-offs, and long-term platform direction.
+• Work independently in a high-intensity startup environment with minimal supervision and limited existing infrastructure or processes.
+
+Core Requirements (Non-Negotiable)
+• Approximately 1–4 years of software engineering experience, including relevant internships.
+• Strong backend engineering fundamentals, with the ability to develop reliable production software.
+• Demonstrated experience building, deploying, and maintaining production systems or meaningful software projects.
+• Ability to own features end-to-end, from design and implementation through testing, deployment, and ongoing maintenance.
+• Strong problem-solving skills and sound understanding of software engineering fundamentals, including data structures, algorithms, debugging, and system design.
+• Ability to work independently, make sound technical decisions, and deliver results with minimal supervision.
+• Comfort working in a fast-paced, early-stage startup environment with significant technical ownership and rapidly changing priorities.
+• Strong communication and collaboration skills, including the ability to work directly with enterprise customers during technical evaluations and deployments.
+• Willingness and ability to work on-site in San Francisco, California.
+
+Preferred Qualifications & Technical Skills
+• Programming Languages: Go (Golang) and Rust are preferred. Candidates with strong backend engineering fundamentals in other languages may also be considered.
+• Backend & Systems Engineering: Backend Engineering, Distributed Systems, Cloud Infrastructure, Real-Time Data Processing
+• Security Engineering: Enterprise Security, AI Security, Identity Systems, Security Integrations
+• AI & ML: Enterprise LLMs, AI Agents, Applied Machine Learning, Model Inference
+• Additional Technical Backgrounds: Competitive Programming, Quantitative Engineering, Algorithm Design, Data Structures, and other technically rigorous problem-solving environments.
+
+Interview Process
+1 Recruiter Phone Screen (30 minutes)
+2 Behavioral Interview (45 minutes)
+3 Technical Interview (1 hour)
+4 On-site Interview (1–2 days)
+
+How to Apply
+Interested candidates are encouraged to share an updated resume highlighting their software engineering experience, production projects, technical skills, and end-to-end ownership of engineering work.
+Mohamed Hanan, Talent Acquisition Specialist

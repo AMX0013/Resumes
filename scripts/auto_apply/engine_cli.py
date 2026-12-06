@@ -14,6 +14,7 @@ import argparse
 import asyncio
 import json
 import os
+import random
 import re
 import sys
 import tempfile
@@ -50,6 +51,27 @@ def _api(method: str, path: str, body: object = None, timeout: float = 30) -> ob
     return json.loads(raw) if raw else None
 
 
+class ServiceRefused(RuntimeError):
+    """The service answered, and said no: a GraphQL error, or a record that does not exist."""
+
+
+def _read(document: str, variables: dict, field: str, legacy_path: str) -> object:
+    """One read from the service's GraphQL endpoint, returning the named field's value.
+
+    A service built before the endpoint existed answers 404 or 405; the read then goes to the route it replaced, so an
+    application already running under that service keeps working until it is restarted on this build.
+    """
+    try:
+        reply = _api("POST", "/api/v1/graphql", {"query": document, "variables": variables}) or {}
+    except HTTPError as error:
+        if error.code not in (404, 405):
+            raise
+        return _api("GET", legacy_path)
+    if reply.get("errors"):
+        raise ServiceRefused(reply["errors"][0].get("message", "the query failed"))
+    return (reply.get("data") or {}).get(field)
+
+
 def _apply(
     url: str,
     submit: bool,
@@ -58,12 +80,25 @@ def _apply(
     entered_shot: str | None,
     submitted_shot: str | None,
     profile_dir: str | None,
+    resume_id: str | None = None,
+    resume_pdf: str | None = None,
 ) -> dict:
     base = {"url": url, "submit": submit}
     try:
-        preferences = _api("GET", "/api/v1/preferences") or {}
-        resume = _api("GET", "/api/v1/resumes/default")
-    except (URLError, HTTPError) as error:
+        preferences = _read("{ preferences }", {}, "preferences", "/api/v1/preferences") or {}
+        # The resume this application is written with: the one it names, or the default.
+        if resume_id:
+            resume = _read(
+                "query Resume($id: Int!) { resume(id: $id) { id text } }",
+                {"id": int(resume_id)},
+                "resume",
+                f"/api/v1/resumes/{resume_id}",
+            )
+        else:
+            resume = _read("{ default_resume { id text } }", {}, "default_resume", "/api/v1/resumes/default")
+        if resume is None:
+            raise ServiceRefused(f"resume {resume_id} does not exist" if resume_id else "no default resume is set")
+    except (URLError, HTTPError, ServiceRefused) as error:
         return {**base, "status": "failed", "error": f"job-apply service did not answer: {error}"}
 
     workdir = Path(tempfile.mkdtemp(prefix="job-apply-"))
@@ -77,8 +112,11 @@ def _apply(
     # The agent reads its profile, resume text and PDF from these module settings, so this run uses the service's copies.
     agent.PROFILE_PATH = str(profile_path)
     agent.RESUME_MD = str(resume_md)
-    pdf = Path(resume["path"]).with_suffix(".pdf")
-    agent.RESUME_PATH = str(pdf) if pdf.exists() else ""
+    # The PDF the service staged for this application. A service that predates staging sends only the resume's local path, so
+    # its PDF is found beside that file.
+    if resume_pdf is None and resume.get("path"):
+        resume_pdf = str(Path(resume["path"]).with_suffix(".pdf"))
+    agent.RESUME_PATH = resume_pdf if resume_pdf and Path(resume_pdf).exists() else ""
     # The company and title the service recorded win over what the page parse says.
     agent.COMPANY_OVERRIDE = company or None
     agent.TITLE_OVERRIDE = title or None
@@ -92,16 +130,34 @@ def _apply(
         return {**base, "status": "failed", "error": "the local model server (Ollama on 127.0.0.1:11434) is not answering"}
 
     from playwright.async_api import async_playwright
+    try:
+        from playwright_stealth.stealth import Stealth
+    except ImportError:
+        Stealth = None
 
     async def drive():
         async with async_playwright() as p:
+            vp = random.choice([
+                {"width": 1440, "height": 900},
+                {"width": 1536, "height": 864},
+                {"width": 1600, "height": 900},
+                {"width": 1920, "height": 1080},
+            ])
             context = await p.chromium.launch_persistent_context(
                 user_data_dir=agent.AUTO_PROFILE_DIR,
                 headless=agent.headless_mode(),
                 channel="chrome",
-                args=["--start-maximized", "--no-first-run", "--no-default-browser-check"],
+                viewport=vp,
+                args=[
+                    "--no-first-run",
+                    "--no-default-browser-check",
+                    "--disable-blink-features=AutomationControlled",
+                ],
+                ignore_default_args=["--enable-automation"],
             )
             try:
+                if Stealth:
+                    await Stealth().apply_stealth_async(context)
                 return await agent.run_posting(context, url, submit)
             finally:
                 await context.close()
@@ -131,11 +187,13 @@ def apply(
     entered_shot: str | None = None,
     submitted_shot: str | None = None,
     profile_dir: str | None = None,
+    resume_id: str | None = None,
+    resume_pdf: str | None = None,
 ) -> dict:
     """One application, as one span under the trace the service started for it."""
     attributes = {"posting.url": url, "posting.submit": submit, "posting.company": company or "", "posting.title": title or ""}
     with telemetry.tracer().start_as_current_span("engine.apply", context=telemetry.parent_context(), attributes=attributes) as span:
-        outcome = _apply(url, submit, company, title, entered_shot, submitted_shot, profile_dir)
+        outcome = _apply(url, submit, company, title, entered_shot, submitted_shot, profile_dir, resume_id, resume_pdf)
         status = outcome.get("status", "failed")
         span.set_attribute("engine.status", status)
         span.set_attribute("engine.engine_status", outcome.get("engine_status") or "")
@@ -156,8 +214,16 @@ def main() -> None:
     apply_cmd.add_argument("--entered-screenshot", default=None, help="file for the full-page picture of the filled form")
     apply_cmd.add_argument("--submitted-screenshot", default=None, help="file for the full-page picture after the submit")
     apply_cmd.add_argument("--profile-dir", default=None, help="the browser profile this worker uses")
+    apply_cmd.add_argument("--provider", default=None, help="the applicant tracking system of the posting")
+    apply_cmd.add_argument("--resume-id", default=None, help="the resume to apply with; the default when omitted")
+    apply_cmd.add_argument("--resume-pdf", default=None, help="the resume's PDF, staged by the service for this application")
     args = parser.parse_args()
     telemetry.setup()
+    if args.provider:
+        # The verification code lookup needs to know which mail is this posting's.
+        import system1_agent as agent
+
+        agent.PROVIDER = args.provider
     try:
         outcome = apply(
             args.url,
@@ -167,6 +233,8 @@ def main() -> None:
             args.entered_screenshot,
             args.submitted_screenshot,
             args.profile_dir,
+            args.resume_id,
+            args.resume_pdf,
         )
     except Exception as error:  # the service must always get an outcome line
         outcome = {"url": args.url, "submit": args.submit, "status": "failed", "error": f"{type(error).__name__}: {error}"}

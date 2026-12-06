@@ -20,6 +20,7 @@ import argparse
 import asyncio
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -28,6 +29,10 @@ from typing import Any
 
 sys.path.append(os.path.dirname(__file__))
 from playwright.async_api import BrowserContext, Page, async_playwright  # noqa: E402
+try:
+    from playwright_stealth.stealth import Stealth
+except ImportError:
+    Stealth = None
 
 from autonomous_loop import (  # noqa: E402
     AUTO_PROFILE_DIR,
@@ -50,6 +55,13 @@ TERMS_REJECTION = re.compile(r"please (?:accept|agree)|accept the terms|agree to
 # Set by engine_cli.py from the job-apply service's record of the posting; None when the agent runs on its own.
 COMPANY_OVERRIDE: str | None = None
 TITLE_OVERRIDE: str | None = None
+# The applicant tracking system of the posting (greenhouse, lever, ashby); it tells the code lookup which mail is ours.
+PROVIDER: str | None = None
+# How many times a missing or rejected verification code is retried, each retry after a resend. The first wait is not a retry.
+CODE_RETRIES = 3
+# A code's window opens this many seconds before the moment its request was made: Gmail's arrival times and this machine's
+# clock can disagree by a few seconds, and a code must never be missed for that.
+CLOCK_ALLOWANCE = 30
 # Where the picture of the filled form is saved for this application; None means no picture is taken.
 ENTERED_SCREENSHOT: str | None = None
 # Where the picture of the page after the submit is saved for this application; None means no picture is taken.
@@ -342,6 +354,16 @@ class Agent:
         source = OBSERVE_JS.replace("LIMIT", str(ELEMENT_LIMIT)).replace("TEXT_CHARS", str(TEXT_LIMIT * 2))
         return await self.page.evaluate(source)
 
+    async def natural_scroll(self, steps: int = 3) -> None:
+        """Simulates natural user reading by scrolling down in steps rather than an instant jump."""
+        try:
+            for _ in range(steps):
+                distance = random.randint(200, 420)
+                await self.page.mouse.wheel(0, distance)
+                await asyncio.sleep(random.uniform(0.25, 0.55))
+        except Exception:
+            pass
+
     async def _click(self, index: int) -> None:
         count_before = len(self.context.pages)
         await self.page.locator(f'[data-s1="{index}"]').click(timeout=8000)
@@ -363,8 +385,10 @@ class Agent:
         needle = value.split(",")[0].strip().lower()
         try:
             await box.click(timeout=6000)
-            await box.fill(value, timeout=6000)
-            await self.page.wait_for_timeout(1000)
+            await asyncio.sleep(random.uniform(0.08, 0.2))
+            await box.fill("")
+            await box.press_sequentially(value, delay=random.randint(35, 75))
+            await self.page.wait_for_timeout(random.randint(800, 1400))
             options = self.page.get_by_role("option")
             for index in range(min(await options.count(), 20)):
                 option = options.nth(index)
@@ -383,7 +407,7 @@ class Agent:
         return False
 
     async def _safe_fill(self, element: dict[str, Any], value: str, run: Run, label: str) -> bool:
-        """Types a value into one field. A value the field cannot take is left unanswered, and the run goes on."""
+        """Types a value into one field with humanized per-keystroke pacing. A value the field cannot take is left unanswered."""
         if element.get("type") == "number":
             wanted = r"\d{4}" if re.search(r"year", label, re.I) else r"\d+"
             found = re.search(wanted, value)
@@ -394,7 +418,16 @@ class Agent:
             value = found.group(0)
         for attempt in (1, 2):
             try:
-                await self.page.locator(f'[data-s1="{element["index"]}"]').fill(value, timeout=6000)
+                locator = self.page.locator(f'[data-s1="{element["index"]}"]')
+                await locator.click(timeout=6000)
+                await asyncio.sleep(random.uniform(0.08, 0.2))
+                # For standard input fields (short/medium length), type with realistic keystroke delay
+                if len(value) <= 120 and element.get("tag") != "textarea":
+                    await locator.fill("")
+                    await locator.press_sequentially(value, delay=random.randint(30, 70))
+                else:
+                    await locator.fill(value, timeout=6000)
+                await asyncio.sleep(random.uniform(0.12, 0.28))
                 return True
             except Exception as error:
                 # The page may have re-rendered since it was observed, which leaves the element index stale. Observe again
@@ -607,22 +640,29 @@ class Agent:
         """Get the portal's one-time code from the candidate's mailbox and enter it.
 
         The code's length and character set come from the form's own wording. Each attempt waits for a code that arrived
-        after its request, matched to the company. A rejected code, or none arriving, triggers a resend, up to three
-        attempts. Returns False when the code is never accepted; no code value is printed.
+        after its request, matched to the company. A missing or rejected code is retried CODE_RETRIES times, each retry
+        after a resend. When the last retry fails the run stops: no further code is requested and nothing is left waiting.
+        Returns False when the code is never accepted; no code value is printed.
         """
         spec = otp_client.parse_code_spec(await self.page_text()) or (8, True)
-        since = submitted_at
-        for attempt in range(1, 4):
+        since = submitted_at - CLOCK_ALLOWANCE
+        for attempt in range(1, CODE_RETRIES + 2):
+            last_attempt = attempt == CODE_RETRIES + 1
             try:
-                code = await asyncio.to_thread(otp_client.fetch_code, since, company, spec[0], spec[1])
+                code = await asyncio.to_thread(otp_client.fetch_code, since, company, spec[0], spec[1], provider=PROVIDER or "")
             except otp_client.OtpUnavailable as error:
                 say(f"[S1] verification code not read: {error}")
                 return False
             if not code:
+                if last_attempt:
+                    say(f"[S1] attempt {attempt}: no code arrived; {CODE_RETRIES} retries used, stopping")
+                    return False
                 say(f"[S1] attempt {attempt}: no matching code arrived; requesting a new one")
+                # The window opens before the resend is clicked: the new code can arrive before the click returns.
+                requested_at = time.time()
                 if not await self.click_resend():
                     return False
-                since = time.time()
+                since = requested_at - CLOCK_ALLOWANCE
                 continue
             observation = await self.observe()
             # Some portals use one box; others split the code over eight boxes that advance on their own. Clicking the first
@@ -658,10 +698,14 @@ class Agent:
             if not re.search(r"invalid|incorrect|expired|doesn'?t match|try again", text, re.I):
                 say(f"[S1] verification code accepted on attempt {attempt}")
                 return True
+            if last_attempt:
+                say(f"[S1] attempt {attempt}: the portal rejected the code; {CODE_RETRIES} retries used, stopping")
+                return False
             say(f"[S1] attempt {attempt}: the portal rejected the code; requesting a new one")
+            requested_at = time.time()
             if not await self.click_resend():
                 return False
-            since = time.time()
+            since = requested_at - CLOCK_ALLOWANCE
         return False
 
     async def click_resend(self) -> bool:
@@ -745,10 +789,16 @@ async def _run_posting(context: BrowserContext, url: str, submit: bool) -> Run:
     run = Run(url=url)
     failures_at_start = model_io.CALL_FAILURES
     page = await context.new_page()
+    if Stealth:
+        try:
+            await Stealth().apply_stealth_async(page)
+        except Exception as error:
+            say(f"[S1] warning: could not apply stealth to page: {error}")
     agent = Agent(context, page, submit)
     try:
         await page.goto(url, wait_until="domcontentloaded", timeout=45000)
-        await page.wait_for_timeout(3000)
+        await agent.natural_scroll(steps=random.randint(2, 4))
+        await page.wait_for_timeout(random.randint(1500, 2500))
         observation = await agent.observe()
         posting = await read_posting(observation["text"])
         run.title, run.company = posting.get("title"), posting.get("company")
@@ -798,6 +848,9 @@ async def _run_posting(context: BrowserContext, url: str, submit: bool) -> Run:
                 (e for e in observation["elements"] if SUBMIT_LABEL.search(e["label"]) and _allowed(e["label"])), None
             )
             if submit_control:
+                # Scroll slightly and pause naturally before submit, like a human reviewing the filled form
+                await agent.natural_scroll(steps=1)
+                await asyncio.sleep(random.uniform(1.2, 2.4))
                 # The form as it stands is what the portal is about to receive, so it is kept before the submit control is pressed.
                 run.entered_shot = await capture_page(agent.page, ENTERED_SCREENSHOT, "filled form")
                 if not submit:
@@ -946,12 +999,29 @@ async def main(urls: list[str], submit: bool) -> None:
         say("[S1] the local model server is not answering on 127.0.0.1:11434; start Ollama first. Nothing was run.")
         return
     async with async_playwright() as p:
+        vp = random.choice([
+            {"width": 1440, "height": 900},
+            {"width": 1536, "height": 864},
+            {"width": 1600, "height": 900},
+            {"width": 1920, "height": 1080},
+        ])
         context = await p.chromium.launch_persistent_context(
             user_data_dir=AUTO_PROFILE_DIR,
             headless=headless_mode(),
             channel="chrome",
-            args=["--start-maximized", "--no-first-run", "--no-default-browser-check"],
+            viewport=vp,
+            args=[
+                "--no-first-run",
+                "--no-default-browser-check",
+                "--disable-blink-features=AutomationControlled",
+            ],
+            ignore_default_args=["--enable-automation"],
         )
+        if Stealth:
+            try:
+                await Stealth().apply_stealth_async(context)
+            except Exception as error:
+                say(f"[S1] warning: could not apply stealth to context: {error}")
         for index, url in enumerate(urls, 1):
             say(f"\n=== {index}/{len(urls)} {url}")
             run = await run_posting(context, url, submit)

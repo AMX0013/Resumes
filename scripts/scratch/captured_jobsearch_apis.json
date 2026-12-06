@@ -1,0 +1,1619 @@
+[
+  {
+    "url": "https://www.ust.com/services/search?currentDate=1793081503030",
+    "data": {
+      "token": "eyJhbGciOiJIUzI1NiJ9.eyJ2OCI6dHJ1ZSwidG9rZW5JZCI6InZrZmE2NnRrZXlldTZicXFzM2JhcWVzaXZpIiwib3JnYW5pemF0aW9uIjoidXN0Z2xvYmFscHJvZHVjdGlvbjRnZ3J0eDd2IiwidXNlcklkcyI6W3sidHlwZSI6IlVzZXIiLCJuYW1lIjoiYW5vbnltb3VzX3VzZXJAYW5vbnltb3VzLmNvdmVvLmNvbSIsInByb3ZpZGVyIjoiRW1haWwgU2VjdXJpdHkgUHJvdmlkZXIifV0sInJvbGVzIjpbInF1ZXJ5RXhlY3V0b3IiXSwiaXNzIjoiU2VhcmNoQXBpIiwiZXhwIjoxNzkzMTY3OTAzLCJpYXQiOjE3OTMwODE1MDN9.vull-AQDEcrevD10RAfHv2FOXz54MynvXjdQpY2CpD8"
+    }
+  },
+  {
+    "url": "https://www.ust.com/services/search?currentDate=1793081503134",
+    "data": {
+      "token": "eyJhbGciOiJIUzI1NiJ9.eyJ2OCI6dHJ1ZSwidG9rZW5JZCI6InVtZHJ0dmpvZXhkb2NmYnRudW9xZ3djbWZxIiwib3JnYW5pemF0aW9uIjoidXN0Z2xvYmFscHJvZHVjdGlvbjRnZ3J0eDd2IiwidXNlcklkcyI6W3sidHlwZSI6IlVzZXIiLCJuYW1lIjoiYW5vbnltb3VzX3VzZXJAYW5vbnltb3VzLmNvdmVvLmNvbSIsInByb3ZpZGVyIjoiRW1haWwgU2VjdXJpdHkgUHJvdmlkZXIifV0sInJvbGVzIjpbInF1ZXJ5RXhlY3V0b3IiXSwiaXNzIjoiU2VhcmNoQXBpIiwiZXhwIjoxNzkzMTY3OTAzLCJpYXQiOjE3OTMwODE1MDN9.9QfwwMpmRUsHbF5iEzste6M881Qo55YRE17KlLLQoBA"
+    }
+  },
+  {
+    "url": "https://ustglobalproduction4ggrtx7v.org.coveo.com/rest/search/v2?organizationId=ustglobalproduction4ggrtx7v",
+    "data": {
+      "totalCount": 1211,
+      "totalCountFiltered": 1211,
+      "duration": 21,
+      "indexDuration": 8,
+      "requestDuration": 15,
+      "searchUid": "449965de-2302-4aef-9c8f-cb4b157499e2",
+      "pipeline": "jobs-search-pipeline",
+      "apiVersion": 2,
+      "queryCorrections": [],
+      "index": "ustglobalproduction4ggrtx7v-vbvs4uio-Indexer-4-rw7mcvqmsppsnar76fxmd3kez4",
+      "logicalIndex": "default",
+      "indexRegion": "us-east-2",
+      "indexToken": "dXN0Z2xvYmFscHJvZHVjdGlvbjRnZ3J0eDd2LXZidnM0dWlvLUluZGV4ZXItNC1ydzdtY3ZxbXNwcHNuYXI3NmZ4bWQza2V6NA==",
+      "refinedKeywords": [],
+      "triggers": [],
+      "termsToHighlight": {},
+      "phrasesToHighlight": {},
+      "groupByResults": [],
+      "facets": [
+        {
+          "facetId": "city",
+          "field": "city",
+          "moreValuesAvailable": false,
+          "values": [
+            {
+              "value": "Addison",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Ahmedabad",
+              "state": "idle",
+              "numberOfResults": 8
+            },
+            {
+              "value": "Alcorcon",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Aliso",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Aliso Viejo",
+              "state": "idle",
+              "numberOfResults": 19
+            },
+            {
+              "value": "Alpharetta",
+              "state": "idle",
+              "numberOfResults": 6
+            },
+            {
+              "value": "Arizona",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Atlanta",
+              "state": "idle",
+              "numberOfResults": 14
+            },
+            {
+              "value": "Austin",
+              "state": "idle",
+              "numberOfResults": 6
+            },
+            {
+              "value": "Bangalore",
+              "state": "idle",
+              "numberOfResults": 373
+            },
+            {
+              "value": "Barcelona",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Bayan Lepas",
+              "state": "idle",
+              "numberOfResults": 17
+            },
+            {
+              "value": "Bellevue",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "Bengaluru",
+              "state": "idle",
+              "numberOfResults": 61
+            },
+            {
+              "value": "Bentonville",
+              "state": "idle",
+              "numberOfResults": 16
+            },
+            {
+              "value": "Berlin",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Bogota",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Boston",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Bucuresti",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Bukit Mertajam",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "Calabasas",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "California",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "Chennai",
+              "state": "idle",
+              "numberOfResults": 99
+            },
+            {
+              "value": "Chicago",
+              "state": "idle",
+              "numberOfResults": 20
+            },
+            {
+              "value": "Chiyoda-Ku",
+              "state": "idle",
+              "numberOfResults": 6
+            },
+            {
+              "value": "CINCINNATI",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Coimbatore",
+              "state": "idle",
+              "numberOfResults": 19
+            },
+            {
+              "value": "Colorado",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Cyberjaya",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "Dallas",
+              "state": "idle",
+              "numberOfResults": 7
+            },
+            {
+              "value": "Detroit",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Florida",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "Folsom",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "Fort Collins",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Frisco",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "Gdansk",
+              "state": "idle",
+              "numberOfResults": 21
+            },
+            {
+              "value": "Georgia",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "GLASGOW",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Guadalajara",
+              "state": "idle",
+              "numberOfResults": 7
+            },
+            {
+              "value": "Gurgaon",
+              "state": "idle",
+              "numberOfResults": 10
+            },
+            {
+              "value": "Gurugram",
+              "state": "idle",
+              "numberOfResults": 16
+            },
+            {
+              "value": "Heredia",
+              "state": "idle",
+              "numberOfResults": 8
+            },
+            {
+              "value": "Hillsboro",
+              "state": "idle",
+              "numberOfResults": 9
+            },
+            {
+              "value": "Houston",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Hyderabad",
+              "state": "idle",
+              "numberOfResults": 141
+            },
+            {
+              "value": "Irvine",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Issaquah",
+              "state": "idle",
+              "numberOfResults": 6
+            },
+            {
+              "value": "Kochi",
+              "state": "idle",
+              "numberOfResults": 62
+            },
+            {
+              "value": "Kolkata",
+              "state": "idle",
+              "numberOfResults": 16
+            },
+            {
+              "value": "Krakow",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Kuala Lumpur",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "kyiv",
+              "state": "idle",
+              "numberOfResults": 4
+            },
+            {
+              "value": "LEEDS",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "Lincoln",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "LONDON",
+              "state": "idle",
+              "numberOfResults": 24
+            },
+            {
+              "value": "Madrid",
+              "state": "idle",
+              "numberOfResults": 67
+            },
+            {
+              "value": "Melbourne",
+              "state": "idle",
+              "numberOfResults": 6
+            },
+            {
+              "value": "Meridian",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "MEX",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "Mexico City",
+              "state": "idle",
+              "numberOfResults": 6
+            },
+            {
+              "value": "Minato-Ku",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Montreal",
+              "state": "idle",
+              "numberOfResults": 5
+            },
+            {
+              "value": "Mountain View",
+              "state": "idle",
+              "numberOfResults": 6
+            },
+            {
+              "value": "Mumbai",
+              "state": "idle",
+              "numberOfResults": 13
+            },
+            {
+              "value": "New Jersey",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "New York",
+              "state": "idle",
+              "numberOfResults": 4
+            },
+            {
+              "value": "Noida",
+              "state": "idle",
+              "numberOfResults": 36
+            },
+            {
+              "value": "Norfolk",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "Nottingham",
+              "state": "idle",
+              "numberOfResults": 7
+            },
+            {
+              "value": "Omaha",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Ontario",
+              "state": "idle",
+              "numberOfResults": 8
+            },
+            {
+              "value": "Oregon",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "Orlando",
+              "state": "idle",
+              "numberOfResults": 5
+            },
+            {
+              "value": "Pennsylvania",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "Philadelphia",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Plano",
+              "state": "idle",
+              "numberOfResults": 4
+            },
+            {
+              "value": "Pune",
+              "state": "idle",
+              "numberOfResults": 104
+            },
+            {
+              "value": "Redmond",
+              "state": "idle",
+              "numberOfResults": 5
+            },
+            {
+              "value": "Richardson",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Richmond",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "San Antonio",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "San Diego",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "San Francisco",
+              "state": "idle",
+              "numberOfResults": 6
+            },
+            {
+              "value": "San Francisco del Rincon",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "San Jose",
+              "state": "idle",
+              "numberOfResults": 5
+            },
+            {
+              "value": "Santa Clara",
+              "state": "idle",
+              "numberOfResults": 6
+            },
+            {
+              "value": "Schaumburg",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Seattle",
+              "state": "idle",
+              "numberOfResults": 15
+            },
+            {
+              "value": "Shinagawa-Ku",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Silao de la Victoria",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Singapore",
+              "state": "idle",
+              "numberOfResults": 10
+            },
+            {
+              "value": "Summit",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "Sunnyvale",
+              "state": "idle",
+              "numberOfResults": 5
+            },
+            {
+              "value": "Sydney",
+              "state": "idle",
+              "numberOfResults": 6
+            },
+            {
+              "value": "Taguig",
+              "state": "idle",
+              "numberOfResults": 7
+            },
+            {
+              "value": "Taguig City",
+              "state": "idle",
+              "numberOfResults": 19
+            },
+            {
+              "value": "Taipei City",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "TAUNTON",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Tel Aviv",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Texas",
+              "state": "idle",
+              "numberOfResults": 5
+            },
+            {
+              "value": "Thiruvananthapuram",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "Thrissur",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Toronto",
+              "state": "idle",
+              "numberOfResults": 10
+            },
+            {
+              "value": "Trivandrum",
+              "state": "idle",
+              "numberOfResults": 210
+            },
+            {
+              "value": "Virginia",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "Washington",
+              "state": "idle",
+              "numberOfResults": 4
+            }
+          ],
+          "indexScore": 0.2942857142857143,
+          "label": "City"
+        },
+        {
+          "facetId": "country",
+          "field": "country",
+          "moreValuesAvailable": false,
+          "values": [
+            {
+              "value": "Australia",
+              "state": "idle",
+              "numberOfResults": 12
+            },
+            {
+              "value": "Canada",
+              "state": "idle",
+              "numberOfResults": 20
+            },
+            {
+              "value": "Colombia",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Costa Rica",
+              "state": "idle",
+              "numberOfResults": 16
+            },
+            {
+              "value": "Germany",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "India",
+              "state": "idle",
+              "numberOfResults": 750
+            },
+            {
+              "value": "Israel",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Japan",
+              "state": "idle",
+              "numberOfResults": 6
+            },
+            {
+              "value": "Malaysia",
+              "state": "idle",
+              "numberOfResults": 25
+            },
+            {
+              "value": "Mexico",
+              "state": "idle",
+              "numberOfResults": 15
+            },
+            {
+              "value": "Philippines",
+              "state": "idle",
+              "numberOfResults": 25
+            },
+            {
+              "value": "Poland",
+              "state": "idle",
+              "numberOfResults": 22
+            },
+            {
+              "value": "Romania",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "Singapore",
+              "state": "idle",
+              "numberOfResults": 10
+            },
+            {
+              "value": "Spain",
+              "state": "idle",
+              "numberOfResults": 68
+            },
+            {
+              "value": "Taiwan",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "Ukraine",
+              "state": "idle",
+              "numberOfResults": 4
+            },
+            {
+              "value": "United Kingdom",
+              "state": "idle",
+              "numberOfResults": 34
+            },
+            {
+              "value": "United States of America",
+              "state": "idle",
+              "numberOfResults": 197
+            }
+          ],
+          "indexScore": 0.2942857142857143,
+          "label": "Country"
+        },
+        {
+          "facetId": "exprangeinyears",
+          "field": "exprangeinyears",
+          "moreValuesAvailable": false,
+          "values": [
+            {
+              "value": "0 - 2",
+              "state": "idle",
+              "numberOfResults": 14
+            },
+            {
+              "value": "1 - 2",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "10 - 14",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "10 - 15",
+              "state": "idle",
+              "numberOfResults": 5
+            },
+            {
+              "value": "12 - 15",
+              "state": "idle",
+              "numberOfResults": 23
+            },
+            {
+              "value": "12 - 18",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "12 - 20",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "13 - 17",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "14 - 18",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "14 - 20",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "15 - 25",
+              "state": "idle",
+              "numberOfResults": 24
+            },
+            {
+              "value": "18 - 30",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "2 - 15",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "2 - 3",
+              "state": "idle",
+              "numberOfResults": 54
+            },
+            {
+              "value": "2 - 4",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "2 - 5",
+              "state": "idle",
+              "numberOfResults": 4
+            },
+            {
+              "value": "2 - 6",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "3 - 10",
+              "state": "idle",
+              "numberOfResults": 4
+            },
+            {
+              "value": "3 - 4",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "3 - 5",
+              "state": "idle",
+              "numberOfResults": 146
+            },
+            {
+              "value": "3 - 6",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "3 - 7",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "3 - 8",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "3 - 9",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "4 - 10",
+              "state": "idle",
+              "numberOfResults": 4
+            },
+            {
+              "value": "4 - 5",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "4 - 6",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "4 - 8",
+              "state": "idle",
+              "numberOfResults": 4
+            },
+            {
+              "value": "4 - 9",
+              "state": "idle",
+              "numberOfResults": 4
+            },
+            {
+              "value": "5 - 10",
+              "state": "idle",
+              "numberOfResults": 9
+            },
+            {
+              "value": "5 - 11",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "5 - 12",
+              "state": "idle",
+              "numberOfResults": 5
+            },
+            {
+              "value": "5 - 15",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "5 - 6",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "5 - 7",
+              "state": "idle",
+              "numberOfResults": 180
+            },
+            {
+              "value": "5 - 8",
+              "state": "idle",
+              "numberOfResults": 7
+            },
+            {
+              "value": "5 - 9",
+              "state": "idle",
+              "numberOfResults": 6
+            },
+            {
+              "value": "6 - 10",
+              "state": "idle",
+              "numberOfResults": 7
+            },
+            {
+              "value": "6 - 12",
+              "state": "idle",
+              "numberOfResults": 7
+            },
+            {
+              "value": "6 - 15",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "6 - 8",
+              "state": "idle",
+              "numberOfResults": 4
+            },
+            {
+              "value": "6 - 9",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "7 - 10",
+              "state": "idle",
+              "numberOfResults": 6
+            },
+            {
+              "value": "7 - 11",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "7 - 12",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "7 - 14",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "7 - 15",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "7 - 16",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "7 - 9",
+              "state": "idle",
+              "numberOfResults": 107
+            },
+            {
+              "value": "8 - 10",
+              "state": "idle",
+              "numberOfResults": 3
+            },
+            {
+              "value": "8 - 12",
+              "state": "idle",
+              "numberOfResults": 6
+            },
+            {
+              "value": "8 - 13",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "8 - 14",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "8 - 15",
+              "state": "idle",
+              "numberOfResults": 2
+            },
+            {
+              "value": "8 - 17",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "8 - 20",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "9 - 12",
+              "state": "idle",
+              "numberOfResults": 58
+            },
+            {
+              "value": "9 - 16",
+              "state": "idle",
+              "numberOfResults": 1
+            },
+            {
+              "value": "9 - 18",
+              "state": "idle",
+              "numberOfResults": 1
+            }
+          ],
+          "indexScore": 0.25923369116432704,
+          "label": "Experience"
+        },
+        {
+          "facetId": "isremote",
+          "field": "isremote",
+          "moreValuesAvailable": false,
+          "values": [],
+          "indexScore": 0.0,
+          "label": "isremote"
+        }
+      ],
+      "suggestedFacets": [],
+      "categoryFacets": [],
+      "results": [
+        {
+          "title": "Data Architect I- Multi Cloud",
+          "uri": "https://www.ust.com/jobs/4827971493",
+          "printableUri": "https://www.ust.com/jobs/4827971493",
+          "clickUri": "https://www.ust.com/jobs/4827971493",
+          "uniqueId": "42.13915$https://www.ust.com/jobs/4827971493",
+          "primaryid": "OAZUU6BQNQZXG6JTKRTXIRZVJQXDCMZZGE2S4ZDFMZQXK3DU",
+          "excerpt": "",
+          "firstSentences": null,
+          "summary": null,
+          "flags": "HasAllMetaDataStream",
+          "hasHtmlVersion": false,
+          "hasMobileHtmlVersion": false,
+          "score": 0,
+          "percentScore": 0.0,
+          "rankingInfo": null,
+          "rating": 0.0,
+          "isTopResult": false,
+          "isRecommendation": false,
+          "isUserActionView": false,
+          "titleHighlights": [],
+          "firstSentencesHighlights": [],
+          "excerptHighlights": [],
+          "printableUriHighlights": [],
+          "summaryHighlights": [],
+          "parentResult": null,
+          "childResults": [],
+          "totalNumberOfChildResults": 0,
+          "absentTerms": [],
+          "raw": {
+            "sysurihash": "p3Jx0l3sy3TgtG5L",
+            "exprangeinyears": "15 - 25",
+            "urihash": "p3Jx0l3sy3TgtG5L",
+            "minexpinmonths": "180",
+            "country": "India",
+            "data": "<p>Data Architect \u2013 Multi\u2011Cloud (Azure / AWS / GCP Migration)</p>\n<div></div>\n<div><strong>Role Overview </strong></div>\n<div>We are looking for a highly experienced Data Architect having 10+ years of experience with deep expertise across multiple cloud platforms (Azure, AWS, GCP) and hands-on experience in cloud-to-cloud migration initiatives. The ideal candidate will lead the architecture, design, and modernization of large\u2011scale data ecosystems as organizations transition workloads between clouds.</div>\n<div><strong>Key Responsibilities </strong></div>\n<div>Cloud & Migration Architecture Design end\u2011to\u2011end data architectures supporting Azure \u279d AWS, AWS \u279d GCP, or similar multi\u2011cloud migration paths. Define migration strategies for data lakes, data warehouses, ETL/ELT pipelines, real\u2011time processing layers, and analytical platforms. Conduct assessment of existing data platforms and propose modern cloud\u2011native replacements (e.g., Azure Synapse to Redshift/BigQuery, ADF to Airflow/Glue, etc.).</div>\n<div></div>\n<div><strong>Solution Design & Implementation </strong></div>\n<div><span>Architect scalable, secure, high\u2011performance data solutions using services such as: Azure: ADF, ADLS, Synapse, Databricks AWS: Glue, Redshift, EMR, S3, Athena GCP: BigQuery, Dataflow, Dataproc, GCS Drive design sessions, produce HLD/LLD, create data flow diagrams, and ensure alignment with enterprise standards. </span></div>\n<div></div>\n<div><strong>Data Engineering Leadership </strong></div>\n<div></div>\n<div>Guide engineering teams through redesign, code conversion, and cloud\u2011native optimization (e.g., BigQuery SQL rewrites, Spark tuning).</div>\n<div><span> </span></div>\n<div><span><strong> Stakeholder & Technical Leadership </strong></span></div>\n<div>Work closely with business owners, product managers, platform leads, and engineering teams. Lead PoCs, evaluate emerging tools, and guide cloud\u2011agnostic modernization roadmaps.</div>\n<div></div>\n<div><strong>Soft Skills </strong></div>\n<div>Strong communication and stakeholder engagement skills. Ability to lead cross\u2011functional technical teams. Analytical mindset, problem\u2011solving skills, and ability to navigate ambiguity.</div>",
+            "permanentid": "2975a49347810355dc827238b5432569a0db8fb7dcb962839d4f6a6aebb6",
+            "skills_clean": "<p>data architecture,data governance,data integration,solution architecture,</p>",
+            "sourcetype": "GenericRest",
+            "maxexpinmonths": "300",
+            "noofopenings": "1",
+            "syssource": "rippleHire-api",
+            "jobid": "51886",
+            "apientityid": "IND",
+            "source": "rippleHire-api",
+            "collection": "default",
+            "city": [
+              "Trivandrum",
+              "Kochi"
+            ],
+            "syssourcetype": "GenericRest",
+            "jobtitle": "Data Architect I- Multi Cloud",
+            "syscollection": "default"
+          },
+          "Title": "Data Architect I- Multi Cloud",
+          "Uri": "https://www.ust.com/jobs/4827971493",
+          "PrintableUri": "https://www.ust.com/jobs/4827971493",
+          "ClickUri": "https://www.ust.com/jobs/4827971493",
+          "UniqueId": "42.13915$https://www.ust.com/jobs/4827971493",
+          "Excerpt": "",
+          "FirstSentences": null
+        },
+        {
+          "title": "Lead I - Software Engineering",
+          "uri": "https://www.ust.com/jobs/2560904762",
+          "printableUri": "https://www.ust.com/jobs/2560904762",
+          "clickUri": "https://www.ust.com/jobs/2560904762",
+          "uniqueId": "42.13915$https://www.ust.com/jobs/2560904762",
+          "primaryid": "MV3XO43UJZFGY6SEGN3WGRCKKIXDCMZZGE2S4ZDFMZQXK3DU",
+          "excerpt": "",
+          "firstSentences": null,
+          "summary": null,
+          "flags": "HasAllMetaDataStream",
+          "hasHtmlVersion": false,
+          "hasMobileHtmlVersion": false,
+          "score": 0,
+          "percentScore": 0.0,
+          "rankingInfo": null,
+          "rating": 0.0,
+          "isTopResult": false,
+          "isRecommendation": false,
+          "isUserActionView": false,
+          "titleHighlights": [],
+          "firstSentencesHighlights": [],
+          "excerptHighlights": [],
+          "printableUriHighlights": [],
+          "summaryHighlights": [],
+          "parentResult": null,
+          "childResults": [],
+          "totalNumberOfChildResults": 0,
+          "absentTerms": [],
+          "raw": {
+            "sysurihash": "ewwstNJlzD3wcDJR",
+            "exprangeinyears": "5 - 7",
+            "urihash": "ewwstNJlzD3wcDJR",
+            "minexpinmonths": "60",
+            "country": "India",
+            "data": "<p><strong>Education and Work Experience Requirements:</strong></p>\n<p><strong>\u00a0</strong></p>\n<p>Minimum 8-10 Yrs of experience in the field of Application Development (Java) is required, Microservices. with Engineering degree in Electronics/Computer science background to play a key role in the Bosch Home comfort Software projects. The ideal candidate must have strong expertise in Java, sprint boot, Microservices and AWS cloud.</p>\n<p>Tasks / Responsibilities:</p>\n<p>Lead requirement analysis, solution architecture, and cloud migration design on AWS while defining Java technical strategy using Spring, Microservices, and Event-Driven Architecture for enterprise and IoT solutions.<br>Provide technical leadership through architecture governance, code reviews, mentoring, Agile best practices, CI/CD, operations planning, and multi-project delivery with global teams.</p>\n<p>Expected skill set:</p>\n<ul>\n<li>Strong experience in Java technologies with 8+ years of industry exposure, including deep expertise in Spring Framework (Spring Boot, Spring Security, Spring Cloud, Spring Data JPA), RESTful Web Services, Microservices architecture, and Event-Driven Architecture.</li>\n<li>Lead requirement analysis, solution architecture, traditional system to cloud migration, and data cloud migration design, delivering scalable and secure cloud service solutions.</li>\n<li>Work closely with global teams to drive end-to-end implementation and delivery of IoT projects, with regular synchronization and technical alignment with architects and leadership teams.</li>\n<li>Act as a Java Technical Lead, defining architecture strategies, driving solution design, and collaborating with managers and leads on costing, estimation, and pricing models.</li>\n<li>Design and govern operations and maintenance strategies on the AWS cloud platform, supporting production stability, monitoring, and continuous improvement.</li>\n<li>Provide strong hands-on leadership in Java development, including coding, code reviews, CI/CD pipelines, build and release management, and deployment automation.</li>\n<li>Demonstrate expert-level understanding of OOPS, design patterns, data structures, and enterprise-grade application design principles.</li>\n<li>Drive architecture design, security implementation, system modernization, and migration programs for highly available and reliable systems.</li>\n<li>Possess advanced knowledge of AWS services, cloud-native design patterns, performance optimization, scalability, and security best practices.</li>\n<li>Exhibit mastery in SDLC processes, technical documentation, and modeling using UML and sequence diagrams.</li>\n<li>Proven ability to mentor, coach, and lead high-performing engineering teams, driving technical excellence and independent ownership.</li>\n<li>Exceptional analytical, problem-solving, and troubleshooting skills, handling complex technical challenges across multiple projects.</li>\n<li>Capable of managing multiple high-priority projects simultaneously while meeting tight deadlines and business expectations.</li>\n<li>Rich experience working with globally distributed teams, vendors, and cross-functional stakeholders.</li>\n<li>Excellent verbal and written communication skills in English, with the ability to present complex technical ideas clearly to both technical and non-technical audiences.</li>\n<li>Strong team player with outstanding collaboration, leadership presence, and stakeholder management skills.</li>\n</ul>\n<p>Added advantage:</p>\n<ul>\n<li>Knowledge of DEVOPS, CICD tools like Jenkins, Understand CI/CD and deployment on AWS.</li>\n<li>Knowledge of containers, dockers & AWS software configuration & deployments.</li>\n<li>Understand automated deployment tools.</li>\n</ul>\n<p>Good to Have skills:</p>\n<ul>\n<li>Knowledge of software development lifecycle and Agile methodologies.</li>\n</ul>\n<p></p>",
+            "permanentid": "54b26b0b01f81bc345746589eb18072da12e217ea3e5da2f90fd96548a58",
+            "skills_clean": "<p>java,spring boot,microservices,event-driven architecture,restful web services,ci/cd,devops,jenkins,docker</p>",
+            "sourcetype": "GenericRest",
+            "maxexpinmonths": "84",
+            "noofopenings": "0",
+            "syssource": "rippleHire-api",
+            "jobid": "53549",
+            "apientityid": "IND",
+            "source": "rippleHire-api",
+            "collection": "default",
+            "city": [
+              "Coimbatore"
+            ],
+            "syssourcetype": "GenericRest",
+            "jobtitle": "Lead I - Software Engineering",
+            "syscollection": "default"
+          },
+          "Title": "Lead I - Software Engineering",
+          "Uri": "https://www.ust.com/jobs/2560904762",
+          "PrintableUri": "https://www.ust.com/jobs/2560904762",
+          "ClickUri": "https://www.ust.com/jobs/2560904762",
+          "UniqueId": "42.13915$https://www.ust.com/jobs/2560904762",
+          "Excerpt": "",
+          "FirstSentences": null
+        },
+        {
+          "title": "Associate II - Semiconductor Product Validation",
+          "uri": "https://www.ust.com/jobs/1728083199",
+          "printableUri": "https://www.ust.com/jobs/1728083199",
+          "clickUri": "https://www.ust.com/jobs/1728083199",
+          "uniqueId": "42.13915$https://www.ust.com/jobs/1728083199",
+          "primaryid": "KRZUWTLBGVLGKVSYIJYWU6LPKUXDCMZZGE2S4ZDFMZQXK3DU",
+          "excerpt": "",
+          "firstSentences": null,
+          "summary": null,
+          "flags": "HasAllMetaDataStream",
+          "hasHtmlVersion": false,
+          "hasMobileHtmlVersion": false,
+          "score": 0,
+          "percentScore": 0.0,
+          "rankingInfo": null,
+          "rating": 0.0,
+          "isTopResult": false,
+          "isRecommendation": false,
+          "isUserActionView": false,
+          "titleHighlights": [],
+          "firstSentencesHighlights": [],
+          "excerptHighlights": [],
+          "printableUriHighlights": [],
+          "summaryHighlights": [],
+          "parentResult": null,
+          "childResults": [],
+          "totalNumberOfChildResults": 0,
+          "absentTerms": [],
+          "raw": {
+            "sysurihash": "TsKMa5VeVXBqjyoU",
+            "exprangeinyears": "2 - 3",
+            "urihash": "TsKMa5VeVXBqjyoU",
+            "minexpinmonths": "24",
+            "country": "India",
+            "data": "<p><strong>Location: Bangalore</strong></p>\n<p><strong>Position: 1</strong></p>\n<p><strong>Grade: 2</strong></p>\n<p><strong>\u00a0</strong></p>\n<p><strong>Job Description:</strong></p>\n<p><!-- [if !supportLists]--></p>\n<ul>\n<li><!--[endif]-->Automotive technical knowledge in combination with practical experience\n<p><!-- [if !supportLists]--></p>\n</li>\n<li><!--[endif]-->Open minded/ effective communicator\n<p><!-- [if !supportLists]--></p>\n</li>\n<li><!--[endif]-->Precise, structured and ability to visualize vehicle fitted components\n<p><!-- [if !supportLists]--></p>\n</li>\n<li><!--[endif]-->Drawing comprehension, able to read and understand technical drawings\n<p><!-- [if !supportLists]--></p>\n</li>\n<li><!--[endif]--><strong>Experience in 2-wheeler systems </strong>\n<p>In depth knowledge on all vehicle Systems listed below, <strong>Anti-theft System</strong></p>\n<p><strong>Central locking </strong></p>\n<p><strong>Seat Electronics </strong></p>\n<p><strong>Cruise control </strong></p>\n<p><strong>Steering </strong></p>\n<p><strong>Front Lighting </strong></p>\n<p><strong>Sunroof Control</strong></p>\n<p><strong>Heated window </strong></p>\n<p><strong>Window lifter </strong></p>\n<p><strong>Horn System </strong></p>\n<p><strong>Wiper system </strong></p>\n<p><strong>Interior Lighting </strong></p>\n<p><strong>Convertible Top control </strong></p>\n<p><strong>Mirror</strong></p>\n<p><strong>Main Power supply </strong></p>\n<p><strong>Navigation system </strong></p>\n<p><strong>Engine management </strong></p>\n<p><strong>Radio system </strong></p>\n<p><strong>Airbag </strong></p>\n<p><strong>Rear Lighting </strong></p>\n<p><strong>ABS/ESP </strong></p>\n<p><strong>Running gear </strong></p>\n<p><strong>Data bus </strong></p>\n<p><strong>Parking aid </strong></p>\n<p><strong>Transmission </strong></p>\n<p><!-- [if !supportLists]--></p>\n</li>\n<li><!--[endif]-->Knowledge and experience on CAN, UDS and Diagnostics.\n<p><!-- [if !supportLists]--></p>\n</li>\n<li><!--[endif]-->Experience in vehicle diagnostic data formats like OTX, ODX, Grade X would be an added advantage\n<p><strong>Must Have Skills: </strong></p>\n<p>Automotive technical knowledge in combination with practical experience, Knowledge on system fitted in either 2-wheeler or cars</p>\n<p><strong>Good to Have Skills: </strong></p>\n<p><!-- [if !supportLists]--></p>\n</li>\n<li><!--[endif]-->Experience in vehicle diagnostic data formats like ODX, OTX, Grade-x etc\n<p><!-- [if !supportLists]--></p>\n</li>\n<li><!--[endif]-->MS Office macros, Automation JIRA, Python\u00a0 \u00a0</li>\n</ul>\n<p></p>",
+            "permanentid": "c0e1fbb30f76c5f8c0dba471108f2027e36548e6f046796ef00862d1ee47",
+            "skills_clean": "<p>vehicle diagnostics,anti-theft system,central locking,seat electronics,cruise control,front lighting,vehicle systems,automotive technical knowledge,python,jira</p>",
+            "sourcetype": "GenericRest",
+            "maxexpinmonths": "36",
+            "noofopenings": "0",
+            "syssource": "rippleHire-api",
+            "jobid": "55703",
+            "apientityid": "IND",
+            "source": "rippleHire-api",
+            "collection": "default",
+            "city": [
+              "Bangalore"
+            ],
+            "syssourcetype": "GenericRest",
+            "jobtitle": "Associate II - Semiconductor Product Validation",
+            "syscollection": "default"
+          },
+          "Title": "Associate II - Semiconductor Product Validation",
+          "Uri": "https://www.ust.com/jobs/1728083199",
+          "PrintableUri": "https://www.ust.com/jobs/1728083199",
+          "ClickUri": "https://www.ust.com/jobs/1728083199",
+          "UniqueId": "42.13915$https://www.ust.com/jobs/1728083199",
+          "Excerpt": "",
+          "FirstSentences": null
+        },
+        {
+          "title": "Associate II - Semiconductor Product Validation",
+          "uri": "https://www.ust.com/jobs/8872516520",
+          "printableUri": "https://www.ust.com/jobs/8872516520",
+          "clickUri": "https://www.ust.com/jobs/8872516520",
+          "uniqueId": "42.13915$https://www.ust.com/jobs/8872516520",
+          "primaryid": "IRZUMNDOHBYG4U2ZNFGTMSL2MYXDCMZZGE2S4ZDFMZQXK3DU",
+          "excerpt": "",
+          "firstSentences": null,
+          "summary": null,
+          "flags": "HasAllMetaDataStream",
+          "hasHtmlVersion": false,
+          "hasMobileHtmlVersion": false,
+          "score": 0,
+          "percentScore": 0.0,
+          "rankingInfo": null,
+          "rating": 0.0,
+          "isTopResult": false,
+          "isRecommendation": false,
+          "isUserActionView": false,
+          "titleHighlights": [],
+          "firstSentencesHighlights": [],
+          "excerptHighlights": [],
+          "printableUriHighlights": [],
+          "summaryHighlights": [],
+          "parentResult": null,
+          "childResults": [],
+          "totalNumberOfChildResults": 0,
+          "absentTerms": [],
+          "raw": {
+            "sysurihash": "DsF4n8pnSYiM6Izf",
+            "exprangeinyears": "2 - 3",
+            "urihash": "DsF4n8pnSYiM6Izf",
+            "minexpinmonths": "24",
+            "country": "India",
+            "data": "<p>\u00a0Location : COIMBATORE\u00a0</p>\n<div>Skill set 1 Vehicle Diagnostics Engineer Should be able to perform as an Individual developer for the project team in Automotive diagnostic Content generation for Bosch IAM tool chainAutomotive diagnostic Knowledgeknowledge in Vehicle communication network (CAN/SAE/Flexray/LIN/KWP /MOST/UDS/CANFD/DOIP)Vehicle diagnostic content authoring & ValidationVehicle testing & diagnostics of various ECUADAS application sequence creation & calibration Skills required MandatoryExperience in handling OEM/IAM Vehicle Diagnostic toolsExperience in Vehicle diagnostic content authoring & ValidationExperience in reverse engineering process and its implementation/validation using vehicle simulatorStrong knowledge in Vehicle communication network (CAN/SAE/Flexray/LIN/KWP/MOST/UDS) and related protocolsExperience in Vehicle testing & diagnostics of various ECU(Electronic Control Unit) systems\u00a0<span>Thorough knowledge of diagnostic assets (Identification, DTC, Sensor data, Actuators and Special Tests)</span>Experience in Vector tools and Samtec tools such as CANdela, CANoe, CANdiva , ODX Studio, HSX and HS+., ODX data and AUTOSAR is preferable AdvantageVehicle knowledge with ADAS controllers with calibration/Reset functionsExperience in ADAS application sequence creation & calibration of the sameAble to extract service manuals from OEM portals and able to do Reverse Engineer with OEM toolsExposure to any of the programming language (Python, C, SQL etc.) would be added advantage. Excellent problem identification and solving skills (exposure to CAR, 8D, etc) Certification 1. On-Board Diagnostics (OBD-II) Certification 2. SAE J2534 Programming & Diagnostics Certification 3. Original Equipment Manufacturer (OEM) Certifications 4. Certifications related to DOIP\u00a0</div>",
+            "permanentid": "683d270df18fa23dbd5936f8da84e5e6453b7bc391d3961ea4994d0a4081",
+            "skills_clean": "<p>vehicle diagnostics,automotive diagnostic,can,sae,flexray,lin,vehicle diagnostic content authoring,kwp,uds,canfd,doip,adas,reverse engineering,vehicle testing</p>",
+            "sourcetype": "GenericRest",
+            "maxexpinmonths": "36",
+            "noofopenings": "2",
+            "syssource": "rippleHire-api",
+            "jobid": "57689",
+            "apientityid": "IND",
+            "source": "rippleHire-api",
+            "collection": "default",
+            "city": [
+              "Coimbatore"
+            ],
+            "syssourcetype": "GenericRest",
+            "jobtitle": "Associate II - Semiconductor Product Validation",
+            "syscollection": "default"
+          },
+          "Title": "Associate II - Semiconductor Product Validation",
+          "Uri": "https://www.ust.com/jobs/8872516520",
+          "PrintableUri": "https://www.ust.com/jobs/8872516520",
+          "ClickUri": "https://www.ust.com/jobs/8872516520",
+          "UniqueId": "42.13915$https://www.ust.com/jobs/8872516520",
+          "Excerpt": "",
+          "FirstSentences": null
+        },
+        {
+          "title": "Associate II - Semiconductor Product Validation",
+          "uri": "https://www.ust.com/jobs/5959082236",
+          "printableUri": "https://www.ust.com/jobs/5959082236",
+          "clickUri": "https://www.ust.com/jobs/5959082236",
+          "uniqueId": "42.13915$https://www.ust.com/jobs/5959082236",
+          "primaryid": "LHB3CQKDMVVGEQZQOJNGWRTWJNQS4MJTHEYTKLTEMVTGC5LMOQ",
+          "excerpt": "",
+          "firstSentences": null,
+          "summary": null,
+          "flags": "HasAllMetaDataStream",
+          "hasHtmlVersion": false,
+          "hasMobileHtmlVersion": false,
+          "score": 0,
+          "percentScore": 0.0,
+          "rankingInfo": null,
+          "rating": 0.0,
+          "isTopResult": false,
+          "isRecommendation": false,
+          "isUserActionView": false,
+          "titleHighlights": [],
+          "firstSentencesHighlights": [],
+          "excerptHighlights": [],
+          "printableUriHighlights": [],
+          "summaryHighlights": [],
+          "parentResult": null,
+          "childResults": [],
+          "totalNumberOfChildResults": 0,
+          "absentTerms": [],
+          "raw": {
+            "sysurihash": "Y\u00f1ACejbC0rZkFvKa",
+            "exprangeinyears": "2 - 3",
+            "urihash": "Y\u00f1ACejbC0rZkFvKa",
+            "minexpinmonths": "24",
+            "country": "India",
+            "data": "<p>JD-</p>\n<p>Bachelors/master s degree in Engineering or Computer Science</p>\n<ul>\n<li>Excellent analytical, problem solving, debugging skills & interpretation skills</li>\n<li>2+ Years of relevant industry experience</li>\n<li>Basic knowledge of fundamental concepts in Wireless Communications and Signal Processing.</li>\n<li>Excellent analytical, problem solving, debugging skills & interpretation skills</li>\n<li>Experience with lab equipment such as oscilloscopes, spectrum analysers, logic analysers, etc. is required</li>\n<li>Experience in any one of the programming languages like Python is a must, C and Java are good to have</li>\n<li>Knowledge on git,bitbucket and devops and jira knowledge </li>\n</ul>\n<p></p>",
+            "permanentid": "a72b2f95744c7132448e292e3841f6a8a9cd34378530032e9887cce0aac5",
+            "skills_clean": "<p>semiconductor product validation,analytical skills,python,c,</p>",
+            "sourcetype": "GenericRest",
+            "maxexpinmonths": "36",
+            "noofopenings": "1",
+            "syssource": "rippleHire-api",
+            "jobid": "58723",
+            "apientityid": "IND",
+            "source": "rippleHire-api",
+            "collection": "default",
+            "city": [
+              "Bangalore"
+            ],
+            "syssourcetype": "GenericRest",
+            "jobtitle": "Associate II - Semiconductor Product Validation",
+            "syscollection": "default"
+          },
+          "Title": "Associate II - Semiconductor Product Validation",
+          "Uri": "https://www.ust.com/jobs/5959082236",
+          "PrintableUri": "https://www.ust.com/jobs/5959082236",
+          "ClickUri": "https://www.ust.com/jobs/5959082236",
+          "UniqueId": "42.13915$https://www.ust.com/jobs/5959082236",
+          "Excerpt": "",
+          "FirstSentences": null
+        },
+        {
+          "title": "Developer II - Embedded Software",
+          "uri": "https://www.ust.com/jobs/5628648683",
+          "printableUri": "https://www.ust.com/jobs/5628648683",
+          "clickUri": "https://www.ust.com/jobs/5628648683",
+          "uniqueId": "42.13915$https://www.ust.com/jobs/5628648683",
+          "primaryid": "NJEEJQ5RIRBDG33TGNME4NSWMJBC4MJTHEYTKLTEMVTGC5LMOQ",
+          "excerpt": "",
+          "firstSentences": null,
+          "summary": null,
+          "flags": "HasAllMetaDataStream",
+          "hasHtmlVersion": false,
+          "hasMobileHtmlVersion": false,
+          "score": 0,
+          "percentScore": 0.0,
+          "rankingInfo": null,
+          "rating": 0.0,
+          "isTopResult": false,
+          "isRecommendation": false,
+          "isUserActionView": false,
+          "titleHighlights": [],
+          "firstSentencesHighlights": [],
+          "excerptHighlights": [],
+          "printableUriHighlights": [],
+          "summaryHighlights": [],
+          "parentResult": null,
+          "childResults": [],
+          "totalNumberOfChildResults": 0,
+          "absentTerms": [],
+          "raw": {
+            "sysurihash": "jHD\u00f1DB3os3XN6VbB",
+            "exprangeinyears": "2 - 3",
+            "urihash": "jHD\u00f1DB3os3XN6VbB",
+            "minexpinmonths": "24",
+            "country": "India",
+            "data": "<p><strong>Location: </strong>BAN</p>\n<p><span>Slot Integration/ PI Integration/CI</span></p>\n<p>Perform manual software integration activities across multiple environments.</p>\n<p>Automated software integration activities</p>\n<p>Configure, maintain, and monitor CI/CD pipelines using Jenkins.</p>\n<p>Troubleshoot build, deployment, and integration issues in development and test environments</p>\n<p>Awareness of SW development process for Embedded system lifecycles.</p>\n<p>Knowledge of Python, Groovy and other scripting languages.</p>\n<p>Knowledge of Linux/Unix environments and basic networking concepts</p>\n<p>Ensure electrostatic discharge compliance while using targets.</p>\n<p>Ensure careful and safe handling of targets / project equipment.</p>\n<p>Hands on experience in setting up and working with Target hardware.</p>\n<p>1. Experience in software integration, build and release management using GIT and Bitbucket/GitHub and artifact management tools(Artifactory).</p>\n<p>2. Integration Automation using Shell, Python scripts.</p>\n<p>3. Strong knowledge of Jenkins for CI/CD pipeline creation and maintenance using Groovy script.</p>\n<p>4. SW package using Conan. Experience in CMAKE, Docker is added advantage.</p>\n<p>5. Familiar with SW development processes.</p>\n<p>6. Understanding of Linux/Unix environments and basic networking concepts.</p>\n<p>7. Strong troubleshooting and analytical skills.</p>\n<p>8. Good communication and teamwork abilities.</p>\n<p></p>",
+            "permanentid": "66dc768bae103b5e1eec6ce962c211e1d01bcfc5e33791c57690bacdaedd",
+            "skills_clean": "<p>embedded software development,python scripting,jenkins,linux,groovy script,cicd pipeline,software integration,environments testing,networking concepts,automation,cd pipelines</p>",
+            "sourcetype": "GenericRest",
+            "maxexpinmonths": "36",
+            "noofopenings": "0",
+            "syssource": "rippleHire-api",
+            "jobid": "59898",
+            "apientityid": "IND",
+            "source": "rippleHire-api",
+            "collection": "default",
+            "city": [
+              "Bangalore"
+            ],
+            "syssourcetype": "GenericRest",
+            "jobtitle": "Developer II - Embedded Software",
+            "syscollection": "default"
+          },
+          "Title": "Developer II - Embedded Software",
+          "Uri": "https://www.ust.com/jobs/5628648683",
+          "PrintableUri": "https://www.ust.com/jobs/5628648683",
+          "ClickUri": "https://www.ust.com/jobs/5628648683",
+          "UniqueId": "42.13915$https://www.ust.com/jobs/5628648683",
+          "Excerpt": "",
+          "FirstSentences": null
+        },
+        {
+          "title": "Developer II - Enterprise Solutions",
+          "uri": "https://www.ust.com/jobs/3830564337",
+          "printableUri": "https://www.ust.com/jobs/3830564337",
+          "clickUri": "https://www.ust.com/jobs/3830564337",
+          "uniqueId": "42.13915$https://www.ust.com/jobs/3830564337",
+          "primaryid": "HFSE4MLVI5LGQZKQO43VUQKTHEXDCMZZGE2S4ZDFMZQXK3DU",
+          "excerpt": "",
+          "firstSentences": null,
+          "summary": null,
+          "flags": "HasAllMetaDataStream",
+          "hasHtmlVersion": false,
+          "hasMobileHtmlVersion": false,
+          "score": 0,
+          "percentScore": 0.0,
+          "rankingInfo": null,
+          "rating": 0.0,
+          "isTopResult": false,
+          "isRecommendation": false,
+          "isUserActionView": false,
+          "titleHighlights": [],
+          "firstSentencesHighlights": [],
+          "excerptHighlights": [],
+          "printableUriHighlights": [],
+          "summaryHighlights": [],
+          "parentResult": null,
+          "childResults": [],
+          "totalNumberOfChildResults": 0,
+          "absentTerms": [],
+          "raw": {
+            "sysurihash": "9dN1uGVhePw7ZAS9",
+            "exprangeinyears": "2 - 3",
+            "urihash": "9dN1uGVhePw7ZAS9",
+            "minexpinmonths": "24",
+            "country": "India",
+            "data": "<p><!-- [if !supportLists]--><!--[endif]-->Tasks/Activities to be performed in the OHEP</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Monitor end-to-end data pipelines, job executions across python, EPM Cloud, EPM Automate to ensure seamless data flow.</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Proactively track data load status (Success / Failed / Running / Delayed), ensure proper communication and resolution for failures or performance bottlenecks.</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Perform required maintenance activities within the established time frames across EPM Cloud, its related processes, LINUX servers, databases and file shares.</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Manage and implement change requests within EPM Cloud (EPBCS / TRCS) applications, ensuring comprehensive documentation.</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Assist with ad-hoc request from Clients</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Perform root cause analysis (RCA) for recurring failures and critical incidents</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Support various Upgrade Activities in the system and perform required tests post upgrade.</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Ensure timely ticket assignment, prioritization and end-to-end ownership tracking</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Adhere to Incident SLA timelines for response and resolution</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Coordinate with Oracle, SAP BW and Infrastructure teams for analysis and resolution of cross platform issues if required</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Provide regular updates to stakeholders and end users</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Ensure proper communication, validation and documentation before ticket closure</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Maintain documentation of issues, fixes, and known error patterns</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Adherence to KPI as per the definition from BGSW and follow the process as per BGSW Guidelines</p>\n<p><strong>2. Knowledge, Skill & Abilities:</strong></p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Proven analytical skills with information systems</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Excellent communication and collaboration</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Knowledge of information security</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Experience working across disciplines, groups and teams</p>\n<p><strong>3. Skills:</strong></p>\n<p><!-- [if !supportLists]--><!--[endif]-->Technical:</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Oracle EPM Cloud (EPBCS / TRCS)</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Oracle Database (PL/SQL)</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Python</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->LINUX</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Shell scripting</p>\n<p><!-- [if !supportLists]--><!--[endif]-->Process:</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Support process & Maintenance best practices</p>\n<p><!-- [if !supportLists]--><!--[endif]-->Domain:</p>\n<p><!-- [if !supportLists]-->o <!--[endif]-->Oracle EPM Cloud</p>\n<p></p>",
+            "permanentid": "1d97b8281e408dee0d4f5e6b27d3dfe8649eaf3fe796afa714b169322ac4",
+            "skills_clean": "<p>oracle,oracle database,oracle epm,cloud computing,linux servers,python,pl/sql,sql,bottlenecks,enterprise performance management,ticketing</p>",
+            "sourcetype": "GenericRest",
+            "maxexpinmonths": "36",
+            "noofopenings": "0",
+            "syssource": "rippleHire-api",
+            "jobid": "59826",
+            "apientityid": "IND",
+            "source": "rippleHire-api",
+            "collection": "default",
+            "city": [
+              "Hyderabad"
+            ],
+            "syssourcetype": "GenericRest",
+            "jobtitle": "Developer II - Enterprise Solutions",
+            "syscollection": "default"
+          },
+          "Title": "Developer II - Enterprise Solutions",
+          "Uri": "https://www.ust.com/jobs/3830564337",
+          "PrintableUri": "https://www.ust.com/jobs/3830564337",
+          "ClickUri": "https://www.ust.com/jobs/3830564337",
+          "UniqueId": "42.13915$https://www.ust.com/jobs/3830564337",
+          "Excerpt": "",
+          "FirstSentences": null
+        },
+        {
+          "title": "Lead II - Software Testing (SDET- Automation Testing, Playwright, TypeScript, API automation, Azure)",
+          "uri": "https://www.ust.com/jobs/1528140813",
+          "printableUri": "https://www.ust.com/jobs/1528140813",
+          "clickUri": "https://www.ust.com/jobs/1528140813",
+          "uniqueId": "42.13915$https://www.ust.com/jobs/1528140813",
+          "primaryid": "YOYWI53FONLVCVKUIFHGKQTYKZLC4MJTHEYTKLTEMVTGC5LMOQ",
+          "excerpt": "",
+          "firstSentences": null,
+          "summary": null,
+          "flags": "HasAllMetaDataStream",
+          "hasHtmlVersion": false,
+          "hasMobileHtmlVersion": false,
+          "score": 0,
+          "percentScore": 0.0,
+          "rankingInfo": null,
+          "rating": 0.0,
+          "isTopResult": false,
+          "isRecommendation": false,
+          "isUserActionView": false,
+          "titleHighlights": [],
+          "firstSentencesHighlights": [],
+          "excerptHighlights": [],
+          "printableUriHighlights": [],
+          "summaryHighlights": [],
+          "parentResult": null,
+          "childResults": [],
+          "totalNumberOfChildResults": 0,
+          "absentTerms": [],
+          "raw": {
+            "sysurihash": "\u00f1dwesWQUTANeBxVV",
+            "exprangeinyears": "6 - 12",
+            "urihash": "\u00f1dwesWQUTANeBxVV",
+            "minexpinmonths": "72",
+            "country": "India",
+            "data": "<p><strong>Job Title:</strong> Lead Automation Test Engineer \u2013 Playwright (TypeScript)</p>\n<p><strong>Experience:</strong> 6+ Years<br><strong>Job Location:</strong> Hyderabad</p>\n<p><strong>Role Overview</strong></p>\n<p>We are looking for a highly skilled and experienced <strong>Lead Automation Test Engineer</strong> with strong expertise in <strong>Playwright (TypeScript)</strong>, <strong>API Automation</strong>, and <strong>SQL</strong>, along with hands-on experience in <strong>Azure DevOps</strong>. The ideal candidate must have <strong>solid leadership experience</strong>, capable of driving automation strategy, mentoring teams, and ensuring high-quality deliveries.</p>\n<p><strong>Key Responsibilities</strong></p>\n<ul>\n<li>Lead and drive the <strong>test automation strategy</strong> using Playwright with TypeScript.</li>\n<li>Design, develop, and maintain <strong>robust UI automation frameworks</strong>.</li>\n<li>Build and execute <strong>API automation tests</strong>.</li>\n<li>Collaborate with cross-functional teams (Developers, Product Owners, DevOps) to ensure quality at every stage.</li>\n<li>Analyze requirements and define <strong>test scenarios, test cases, and automation strategies</strong>.</li>\n<li>Integrate automation suites into <strong>CI/CD pipelines using Azure DevOps</strong>.</li>\n<li>Perform <strong>database validation using SQL queries</strong>.</li>\n<li>Mentor junior team members and provide technical guidance.</li>\n<li>Ensure best practices in <strong>test automation, code quality, and reporting</strong>.</li>\n<li>Monitor test execution, debug failures, and provide root cause analysis.</li>\n<li>Participate in Agile ceremonies and contribute to continuous improvement.</li>\n</ul>\n<p><strong>Mandatory Skills</strong></p>\n<ul>\n<li>Strong hands-on experience in <strong>Playwright with TypeScript</strong></li>\n<li>Expertise in <strong>UI test automation frameworks</strong></li>\n<li>Experience in <strong>API automation</strong> (RESTful services)</li>\n<li>Experience in <strong>SQL / Database testing</strong></li>\n<li>Experience with <strong>Azure DevOps (CI/CD pipelines, test management)</strong></li>\n<li>Strong understanding of <strong>automation design patterns and best practices</strong></li>\n<li><strong>Leadership experience (must-have)</strong> \u2013 handling teams, mentoring, and delivery ownership</li>\n</ul>\n<p><strong>Good to Have</strong></p>\n<ul>\n<li>Experience with BDD frameworks (e.g., Cucumber)</li>\n<li>Knowledge of performance testing basics</li>\n<li>Exposure to cloud environments (Azure preferred)</li>\n<li>Experience in version control tools like Git</li>\n</ul>",
+            "permanentid": "621f7cdc886ccbf080b3c3131980881adaa284566663f3cddfba7b5f2bc1",
+            "skills_clean": "<p>SDET, Playwright, Typescript, Agile, Automation testing, Selenium webdriver, Java, API, SQL</p>",
+            "sourcetype": "GenericRest",
+            "maxexpinmonths": "144",
+            "noofopenings": "1",
+            "syssource": "rippleHire-api",
+            "jobid": "59983",
+            "apientityid": "IND",
+            "source": "rippleHire-api",
+            "collection": "default",
+            "city": [
+              "Hyderabad"
+            ],
+            "syssourcetype": "GenericRest",
+            "jobtitle": "Lead II - Software Testing (SDET- Automation Testing, Playwright, TypeScript, API automation, Azure)",
+            "syscollection": "default"
+          },
+          "Title": "Lead II - Software Testing (SDET- Automation Testing, Playwright, TypeScript, API automation, Azure)",
+          "Uri": "https://www.ust.com/jobs/1528140813",
+          "PrintableUri": "https://www.ust.com/jobs/1528140813",
+          "ClickUri": "https://www.ust.com/jobs/1528140813",
+          "UniqueId": "42.13915$https://www.ust.com/jobs/1528140813",
+          "Excerpt": "",
+          "FirstSentences": null
+        },
+        {
+          "title": "Associate II - Semiconductor Product Validation",
+          "uri": "https://www.ust.com/jobs/3101123182",
+          "printableUri": "https://www.ust.com/jobs/3101123182",
+          "clickUri": "https://www.ust.com/jobs/3101123182",
+          "uniqueId": "42.13915$https://www.ust.com/jobs/3101123182",
+          "primaryid": "JVEDS5KIIR3EYMZQNBWFKR3QMMXDCMZZGE2S4ZDFMZQXK3DU",
+          "excerpt": "",
+          "firstSentences": null,
+          "summary": null,
+          "flags": "HasAllMetaDataStream",
+          "hasHtmlVersion": false,
+          "hasMobileHtmlVersion": false,
+          "score": 0,
+          "percentScore": 0.0,
+          "rankingInfo": null,
+          "rating": 0.0,
+          "isTopResult": false,
+          "isRecommendation": false,
+          "isUserActionView": false,
+          "titleHighlights": [],
+          "firstSentencesHighlights": [],
+          "excerptHighlights": [],
+          "printableUriHighlights": [],
+          "summaryHighlights": [],
+          "parentResult": null,
+          "childResults": [],
+          "totalNumberOfChildResults": 0,
+          "absentTerms": [],
+          "raw": {
+            "sysurihash": "MH9uHDvL30hlUGpc",
+            "exprangeinyears": "2 - 3",
+            "urihash": "MH9uHDvL30hlUGpc",
+            "minexpinmonths": "24",
+            "country": "India",
+            "data": "<p>Vehicle diagnostics, workshop maintenance & Content Authoring</p>\n<p>Hands-on experience in vehicle repair and maintenance</p>\n<p>Development of vehicle diagnostics (including remote diagnostics)</p>\n<p>ECU programming and flashing</p>\n<p>Strong knowledge in:</p>\n<p>CAN communication</p>\n<p>UDS protocol</p>\n<p>DTC (Diagnostic Trouble Codes)</p>\n<p></p>",
+            "permanentid": "db018925c7591bd5796ab6402db2d282f897e0efba0783ca41d5f39bbc95",
+            "skills_clean": "<p>vehicle diagnostics,content authoring,vehicle repair,repair and maintenance,remote diagnostics,</p>",
+            "sourcetype": "GenericRest",
+            "maxexpinmonths": "36",
+            "noofopenings": "0",
+            "syssource": "rippleHire-api",
+            "jobid": "60046",
+            "apientityid": "IND",
+            "source": "rippleHire-api",
+            "collection": "default",
+            "city": [
+              "Bangalore"
+            ],
+            "syssourcetype": "GenericRest",
+            "jobtitle": "Associate II - Semiconductor Product Validation",
+            "syscollection": "default"
+          },
+          "Title": "Associate II - Semiconductor Product Validation",
+          "Uri": "https://www.ust.com/jobs/3101123182",
+          "PrintableUri": "https://www.ust.com/jobs/3101123182",
+          "ClickUri": "https://www.ust.com/jobs/3101123182",
+          "UniqueId": "42.13915$https://www.ust.com/jobs/3101123182",
+          "Excerpt": "",
+          "FirstSentences": null
+        },
+        {
+          "title": "Tester II - Embedded Testing",
+          "uri": "https://www.ust.com/jobs/10000000130",
+          "printableUri": "https://www.ust.com/jobs/10000000130",
+          "clickUri": "https://www.ust.com/jobs/10000000130",
+          "uniqueId": "42.13915$https://www.ust.com/jobs/10000000130",
+          "primaryid": "KBIGOTLOJVKW6QZUKVFDSZODWFSS4MJTHEYTKLTEMVTGC5LMOQ",
+          "excerpt": "",
+          "firstSentences": null,
+          "summary": null,
+          "flags": "HasAllMetaDataStream",
+          "hasHtmlVersion": false,
+          "hasMobileHtmlVersion": false,
+          "score": 0,
+          "percentScore": 0.0,
+          "rankingInfo": null,
+          "rating": 0.0,
+          "isTopResult": false,
+          "isRecommendation": false,
+          "isUserActionView": false,
+          "titleHighlights": [],
+          "firstSentencesHighlights": [],
+          "excerptHighlights": [],
+          "printableUriHighlights": [],
+          "summaryHighlights": [],
+          "parentResult": null,
+          "childResults": [],
+          "totalNumberOfChildResults": 0,
+          "absentTerms": [],
+          "raw": {
+            "sysurihash": "PPgMnMUoC4UJ9e\u00f1e",
+            "exprangeinyears": "2 - 3",
+            "urihash": "PPgMnMUoC4UJ9e\u00f1e",
+            "minexpinmonths": "24",
+            "country": "India",
+            "data": "<p>System test automation Location: BAN Experience: 3-6 years HC: 4 Essential Skills \u2022Strong fundamentals programming in C, embedded system concepts \u2022Prior experience in V&V projects related to Automotive Embedded product/s, has exp being part of team that designs \u2022Familiarity with CAN, LIN protocols and validating the products that use mentioned protocols \u2022Should have exp/knowledge in Scripting language. \u2022Prior experience in ALM, DOORS, CCM tools, AI Methods /Tools will be added advantage.</p>",
+            "permanentid": "49b861c4da245d2962b3767dbb857734b1b0a9c464c493e48fa0e693186a",
+            "skills_clean": "<p>C, Embedded Systems, Test Automation, CAN, LIN, HP ALM, IBM DOORS</p>",
+            "sourcetype": "GenericRest",
+            "maxexpinmonths": "36",
+            "noofopenings": "0",
+            "syssource": "rippleHire-api",
+            "jobid": "61748",
+            "apientityid": "IND",
+            "source": "rippleHire-api",
+            "collection": "default",
+            "city": [
+              "Bangalore"
+            ],
+            "syssourcetype": "GenericRest",
+            "jobtitle": "Tester II - Embedded Testing",
+            "syscollection": "default"
+          },
+          "Title": "Tester II - Embedded Testing",
+          "Uri": "https://www.ust.com/jobs/10000000130",
+          "PrintableUri": "https://www.ust.com/jobs/10000000130",
+          "ClickUri": "https://www.ust.com/jobs/10000000130",
+          "UniqueId": "42.13915$https://www.ust.com/jobs/10000000130",
+          "Excerpt": "",
+          "FirstSentences": null
+        }
+      ],
+      "extendedResults": {}
+    }
+  },
+  {
+    "url": "https://analytics.cloud.coveo.com/rest/ua/v15/analytics/search?visitor=71a566df-0d53-48f7-8888-747a288add8f",
+    "data": {
+      "searchEventUid": "449965de-2302-4aef-9c8f-cb4b157499e2",
+      "visitId": "4d6b88b6-d3ac-40c8-8f4f-ccc3f855d6b3",
+      "visitorId": "71a566df-0d53-48f7-8888-747a288add8f",
+      "clientId": "71a566df-0d53-48f7-8888-747a288add8f"
+    }
+  }
+]

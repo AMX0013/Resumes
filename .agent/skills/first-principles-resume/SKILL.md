@@ -1,6 +1,6 @@
 ---
 name: first-principles-resume
-description: Deconstructs job postings from first principles, cracks the non-technical recruiter 20-second screen (worse than ATS) by drafting an ideal resume baseline with 100% required experiences match, enforces the "Cheeseburger vs. Hot Dog" qualification formula (Keyword + How used + Where used + Result/Reason, ban on vanity metrics, in-bullet skill integration, and 1:1 Expertise-to-Responsibility mapping), audits authentic technical stories with zero BS, enforces the Human Engineering Journal voice (matter-of-fact, pragmatic work logs, zero AI fluff/brag, realistic incremental upgrade metrics, authentic systems mechanics), crafts high-agency resume bullets using unwinding concepts and evocative engineering analogies, and mandates full JD citation for every change. Use when tailoring resumes, analyzing JDs, preparing behavioral stories, or elevating experience bullets into memorable, conversation-striking engineering narratives.
+description: Deconstructs job postings from first principles, cracks the non-technical recruiter 20-second screen (worse than ATS) by drafting an ideal resume baseline with 100% required experiences match, enforces the "Cheeseburger vs. Hot Dog" qualification formula (Keyword + How used + Where used + Result/Reason, ban on vanity metrics, in-bullet skill integration, and 1:1 Expertise-to-Responsibility mapping), enforces the Logical Completeness Check (mandating explicit baselines, operational pivot reasons, and causal mechanisms for every architectural claim), audits authentic technical stories with zero BS, enforces the Human Engineering Journal voice (matter-of-fact, pragmatic work logs, zero AI fluff/brag, realistic incremental upgrade metrics, authentic systems mechanics), crafts high-agency resume bullets using unwinding concepts and evocative engineering analogies, and mandates full JD citation for every change. Use when tailoring resumes, analyzing JDs, preparing behavioral stories, or elevating experience bullets into memorable, conversation-striking engineering narratives.
 ---
 
 # First-Principles Resume & Narrative Engineering
@@ -56,6 +56,13 @@ Instead of matching buzzwords or relying on blind faith in ATS algorithms, this 
     * **The Trap**: Over-optimizing bullets to satisfy multiple keywords often creates breathless, over-engineered run-on sentences that cram 4–5 compound clauses together.
     * **The Standard**: Keep it simple, direct, and conversational. An engineer should be able to read each bullet in one breath without stumbling. State the core action, the system, and the practical outcome plainly.
     * **The Golden Rule**: Good engineering is about making complex systems simple—never make straightforward work sound needlessly convoluted.
+11. **The Logical Completeness & Baseline Mandate (The "Compared to What?" Test)**:
+    * **The Trap**: Claiming an isolated performance improvement or architectural win (e.g. *"Cut serving TTFT by 65%"* or *"reduced latency by 4x"*) without stating the pre-existing baseline or the operational reason for the change. In technical loops, Senior and Staff Engineers immediately ask: *"Compared to what? What was the system running before, and why did you have to change it?"*
+    * **The Standard**: Every architectural claim, performance boost, or systems migration must be **logically complete** by explicitly declaring:
+      1. **The Pre-Existing Friction / Baseline**: What was the baseline workload or bottleneck (e.g. *heavy background agentic workflow builds running uncached prefill*)?
+      2. **The Operational Pivot Reason**: What new product or systems requirement forced the change (e.g. *supporting regular on-the-fly interactive chat sessions that demanded sub-second responsiveness*)?
+      3. **The Causal Mechanism**: How did the chosen tool/pattern directly solve the problem (e.g. *routing parallel short tasks to vLLM while reserving SGLang with RadixAttention prefix caching for long agentic runs on GPU pools*)?
+      4. **The Grounded Comparison**: Stating the metric relative to that specific baseline (e.g. *cutting TTFT by 65% over uncached baseline serving*).
 
 ---
 
@@ -190,11 +197,13 @@ Every tailored bullet must trace its lineage back to these verified production a
    * *Engineering*: Python natural language analytics agent using SQLAlchemy and Pydantic converting user questions into optimized ClickHouse SQL. Post-processing utility auto-provisions chart visualization schemas and ClickHouse Materialized Views.
 7. **Terralogic: Idempotent Kafka Wrapper, Outbox & Observability**:
    * *Engineering*: Standardized idempotent Kafka wrapper across consumers and producers with Transactional Outbox library and receipt logs. OpenTelemetry collector and structured logger to trace causation IDs and slash MTTD on worker contention.
-8. **JerseySTEM: AI Orchestration Layer & Volunteer HR Suite**:
+8. **Terralogic: In-App AuditTrail Module & Entity Change Tracking (SOC2 Compliance)**:
+   * *Architecture*: Built dedicated `AuditTrailModule` in NestJS maintained directly within MongoDB (distinct from Debezium + Kafka + Flink CDC which tails MongoDB changestreams to microbatch into ClickHouse OLAP). Monitors state mutations across all business entities (tickets, support teams, invoices, etc.) to power interactive in-app audit screens and diff timelines for SOC2 compliance.
+9. **JerseySTEM: AI Orchestration Layer & Volunteer HR Suite**:
    * *Engineering*: Built lightweight volunteer HR management suite using TypeScript and Node.js for onboarding, shifts, and automated profile scoring. Engineered Python AI orchestration layer (LangGraph, FastAPI, Pydantic) to automate ticket triage and administrative workflows, cutting administrative toil by 50%.
-9. **Deloitte: AT&T Sales Incentive Compensation Management**:
+10. **Deloitte: AT&T Sales Incentive Compensation Management**:
    * *Engineering*: Accelerated SQL calculation speeds by 2.5x by optimizing Azure Data Factory ETL pipelines and refactoring complex stored procedures and aggregations for high-volume sales datasets; engineered Java microservice consuming Kafka streams and AWS SQS message buffers with Dead Letter Queues to process 50k+ sales events/min without message loss.
-10. **Technical Projects & Systems Craftsmanship**:
+11. **Technical Projects & Systems Craftsmanship**:
     * *Lock-Free Ring Buffer (C, Windows DLL)*: Eliminated kernel context-switching latency in inter-process communication with deterministic sub-microsecond message queuing.
     * *Raft Key-Value Store (Go, gRPC)*: Fault-tolerant distributed key-value store implementing Raft consensus, automated leader election, and log compaction to prevent split-brain states.
 
@@ -304,7 +313,7 @@ A senior engineer’s resume must exude quiet competence, empirical precision, a
   * ❌ `"ship-break-fix chaos"`: Overly dramatic and cynical. Replace with: *"production regressions"*.
   * ❌ `"tactical UI degradation"`: Sounds like intentionally shipping broken UI. Replace with: *"decoupling heavy analytics from transactional stores"*.
   * ❌ `"deceptive vanity metrics"` / `"phantom solves"`: Combative framing. Replace with: *"auditing telemetry heartbeats to prevent premature ticket closure"*.
-  * ❌ `"Tech Lead"` / `"tech lead"`: Absolutely poisonous hype title that triggers recruiter skepticism, title inflation scrutiny, or leveling misalignment. Remove mentioning of "tech lead" everywhere across titles, summaries, and bullets. Replace with clean titles like *"Senior Software Engineer"*, *"Core Software Developer"*, or the exact target role title.
+  * ❌ `"Tech Lead"` / `"tech lead"`: Absolutely poisonous hype title that triggers recruiter skepticism, title inflation scrutiny, or leveling misalignment. Remove mentioning of "tech lead" everywhere across titles, summaries, and bullets. Replace with clean, authentic engineering titles like *"Senior Software Engineer"* or *"Software Engineer"*. NEVER morph titles to mimic a target job requisition.
   * ✅ **Functional Leadership Verbs are Fine & Encouraged**: Concrete action verbs like *"led a team of 5 engineers"*, *"led and mentored junior team members"*, or *"guided cross-functional developers"* are completely acceptable. The ban applies strictly to pretentious hype titles and self-aggrandizing labels (*"Tech Lead"*, *"Lead Architect"*, *"Guru"*), not to describing authentic leadership and team mentorship actions.
 
 #### 2. No Sycophancy (No Corporate Flattery or Performative Buzzwords)
@@ -340,7 +349,42 @@ A senior engineer’s resume must exude quiet competence, empirical precision, a
      * *Adding task worker heartbeats and persistent receipt logging to catch silent drop-offs and stalled executions.*
      * *Using OpenTelemetry correlation IDs to catch upstream schema drift before breaking downstream consumers.*
 
-### 5. Mandatory JD-Citing Change Audit (Forensic Traceability)
+#### 4. The Anti-Overfitting Guardrail: Absolute Ban on Mutating Headlines & Job Titles
+* **The Absolute Rule:** NEVER modify whole job titles, and NEVER modify the resume headline/subheading for the sake of one specific job. Overfitting headers is a glaring sign of sloppy, opportunistic AI tailoring that immediately discredits the candidate.
+* **Why Overfitting Fails:** Parroting the exact job posting title in the candidate's top headline (e.g. mutating the headline to *"AI Agent & MCP Integration Engineer"* because the posting is titled that) screams artificial tailoring and desperation. Technical screeners and hiring managers spot it instantly.
+* **The Standard:**
+  * **Resume Headline / Subheading:** Keep it clean, senior, and authentically generic:
+    `Software Engineer • Agentic AI & Distributed Systems • UB Alum` (or `Software Engineer • Agentic AI & Distributed Systems`).
+    Never warp the headline into an echo of the target JD's requisition title.
+  * **Experience Job Titles:** The candidate is **always a Software Engineer first**. Keep historical role titles factual and authentic (`Founding Software Engineer (AI & Platform)`, `Software Engineer`). Never rewrite past employment titles to mirror a target opening.
+  * **Where Tailoring Actually Belongs:** Tailoring happens 100% inside the **technical bullets and systems architecture** (the 4-part qualification formula), proving hands-on experience with the required tools in real production contexts—NEVER by mutating headers or titles.
+
+### 5. The Logical Completeness & Baseline Audit (The "No Unsubstantiated Leaps" Rule)
+
+Every bullet that cites a performance upgrade, architectural pivot, or distributed systems optimization must pass the **Logical Completeness Audit** before it is approved. 
+
+Senior and Staff Engineers during technical screen loops have zero patience for metrics without context. If a candidate claims *"Cut latency by 65%"*, the immediate cross-examination is:
+> *"What was your baseline? What was the system doing before? Why did you pick that tool? Why couldn't you keep doing what you were doing?"*
+
+#### The 4-Part Logical Completeness Checklist:
+Every systems bullet must answer all four questions in a single, tight breath:
+1. **The Explicit Baseline / System Bottleneck:** Name the prior state or competing workload (e.g., *uncached prefill*, *heavy agentic workflow pipelines*, *direct micro-inserts into columnar storage*, *at-least-once webhook retries*).
+2. **The Operational Pivot Reason:** State the functional tension or product requirement that made the status quo untenable (e.g., *on-the-fly interactive chat sessions demanding sub-second response*, *ClickHouse small-part table fragmentation*, *duplicate financial ledger transactions*).
+3. **The Concrete Mechanical Lever:** State the precise engineering action taken (e.g., *routing parallel short tasks to vLLM and deploying SGLang with RadixAttention prefix caching for long agentic runs*, *buffering micro-batches in Apache Flink*, *atomic Redis deduplication keys with TTL*).
+4. **The Grounded Relative Outcome:** Express the outcome strictly relative to that defined baseline (e.g., *cutting TTFT by 65% over uncached baseline serving*, *stabilizing consumer lag at 400ms without part fragmentation*).
+
+#### Hall-of-Fame Logical Completeness Audit:
+
+| Screener Failure Mode (Incomplete / Unsubstantiated) | Staff Engineer Critique | Logically Complete Work Log (Adopted) |
+| :--- | :--- | :--- |
+| ❌ *"Cut serving TTFT by 65% on Kubernetes GPU pools by deploying SGLang RadixAttention prefix caching alongside vLLM."* | *"65% compared to what? What is the split between vLLM and SGLang? What was the workload that suffered high latency?"* | ✅ *"Routed parallel short-context tasks to vLLM while deploying SGLang with RadixAttention prefix caching for long agentic runs (e.g., visual workflow builder), cutting multi-turn TTFT by 65% over uncached prefill via tool-schema KV reuse."* |
+| ❌ *"Streamed enterprise telemetry into ClickHouse using Kafka and Flink, cutting latency by 4x."* | *"It wasn't telemetry—it was CDC data mutations to recreate OLTP state in OLAP! And latency is NOT the brag since columnar OLAPs hate frequent writes. How did you protect ClickHouse while decoupling analytics?"* | ✅ *"Decoupled heavy analytics from transactional OLTP stores by streaming CDC data mutations into ClickHouse via Debezium and Kafka, using Apache Flink to buffer micro-writes into wide columnar batches and stop small-part fragmentation."* |
+| ❌ *"Used Redis to guarantee idempotency across webhook endpoints."* | *"Why was idempotency an issue? Did you drop events or get duplicates? How did the key structure work?"* | ✅ *"Eliminated duplicate transactions and agent webhook re-executions by engineering an idempotent state ledger with Redis deduplication keys and webhook listeners, ensuring data consistency under network retries."* |
+| ❌ *"Built a distributed key-value store in Go with Raft consensus."* | *"What failure modes did Raft handle? What did you do about network partitions or log growth?"* | ✅ *"Architected a distributed, fault-tolerant key-value store in Go implementing Raft consensus, leader election, log compaction, and gRPC routing pipelines to ensure linearizable consistency under network partitions."* |
+
+---
+
+### 6. Mandatory JD-Citing Change Audit (Forensic Traceability)
 
 **ALL changes made to a resume during tailoring must be informed and documented at the end by explicitly citing the posted JD.**
 
@@ -354,7 +398,7 @@ Never deliver modified bullets, added experiences, or adjusted phrasing without 
 | **Role 2** (Company B, Bullet 1) | *"Engineered Debezium-Kafka CDC pipeline..."* | *"Key Responsibilities: Design and maintain distributed Kafka streaming pipelines..."* | Eliminates generic abstraction by injecting the explicit "Kafka" keyword demanded by the JD, anchored to burst-write absorption. |
 ```
 
-### 6. Verification Commands
+### 7. Verification Commands
 Always verify the output against the workspace test harnesses:
 ```powershell
 # 1. Lint bullets for length, banned words, poison tropes, and pattern rotation
@@ -369,6 +413,197 @@ python scripts/laya_resume_evaluator.py --resume "Resumes/<path>/AmudheswaranRes
 
 ---
 
+## 🧭 Role Duty Loops (The Duty List)
+
+Every engineering job runs the same loop. The role decides which artifact changes in that loop and how "correct" is proven.
+
+```
+Design → Build → Test/Eval → CI/CD → Deploy → Observe → Operate (Infra) → feedback → Design
+```
+
+| Role | Unit that changes | How "correct" is proven | Determinism |
+| :--- | :--- | :--- | :--- |
+| Software Engineer | code, APIs, schemas | unit, integration, and contract tests; SLOs | deterministic |
+| Data Engineer | pipelines, data models, the data itself | data contracts, source-to-target reconciliation, freshness SLAs | depends on sources |
+| ML Engineer (train/eval, MLOps) | features, training code, model artifacts | held-out and slice metrics vs. the champion model, confidence intervals | seeded, but noisy |
+| AI Engineer | prompts, tools, retrieval, policies, model version, agent graph | trajectory and task-success evals, golden sets, judged outputs | non-deterministic |
+
+**Rule:** the duty list decodes JDs (Phase 1) and finds evidence (Phase 4). Never claim a duty the candidate hasn't done. Each duty that has evidence becomes one 4-part qualification bullet.
+
+### Software Engineer
+
+| Stage | Duties | Artifacts | Resume evidence to look for |
+| :--- | :--- | :--- | :--- |
+| Design | Write RFCs and LLDs; define API contracts and data models; set latency and throughput budgets; analyze failure modes; choose sync vs. async and the idempotency strategy | RFC, LLD, OpenAPI or protobuf spec, ERD | "designed X API contract", "LLD reviewed by N engineers", "set p99 budget of N ms" |
+| Build | Implement services, APIs, and background workers; write schema migrations (Alembic, Flyway); integrate third-party APIs; add retries, idempotency keys, and backpressure | service code, migrations, client SDKs | language, framework, and system named together ("NestJS service…", "idempotency keys for webhooks") |
+| Test | Unit tests; integration tests against real dependencies (Testcontainers); consumer-driven contract tests (Pact); load tests (k6, Locust); fault injection | test suites, load-test reports | "contract tests", "load tested to N rps", "fault-injected Kafka consumer" |
+| CI/CD | PR checks (lint, types, tests); build and sign images; staged deploys; canary or blue-green; feature flags; rollback; semantic versioning | pipelines (GitHub Actions, Azure DevOps), release notes | "canary rollout", "one-step rollback", "pipeline cut deploy lead time" |
+| Observability | Structured logs; RED and USE metrics; OpenTelemetry traces; SLOs and burn-rate alerts; runbooks; on-call | dashboards, SLO docs, runbooks | "SLO", "burn-rate alert", "OpenTelemetry traces", "MTTD" |
+| Infra / Operate | Containerize (Docker); deploy on Kubernetes with Helm; infrastructure as code (Terraform); secrets; autoscaling; cost | Dockerfiles, Helm charts, Terraform modules | "Helm chart", "Terraform", "autoscaling on queue depth" |
+
+### Data Engineer
+
+| Stage | Duties | Artifacts | Resume evidence to look for |
+| :--- | :--- | :--- | :--- |
+| Design | Inventory sources; choose batch, CDC, or streaming; model the warehouse (star schema, wide tables, OLAP vs. OLTP); define freshness SLAs; classify PII and PHI; choose partitioning and sort keys | data contracts, ERD, SLA doc | "data contracts", "star schema", "freshness SLA" |
+| Build | Ingestion connectors; CDC (Debezium); stream processing (Kafka, Flink, Spark); transforms (dbt, SQL, PySpark, Polars); orchestration (Airflow, Dagster, Temporal); backfills; idempotent upserts; schema evolution | DAGs, dbt models, connectors | "CDC pipeline", "backfilled N rows", "idempotent upserts" |
+| Test | Data quality checks (dbt tests, Great Expectations, Soda); source-to-target reconciliation (counts, sums, keys); schema-change tests; transform unit tests; sampled audits | test suites, DQ reports | "reconciliation", "DQ checks", "verified zero data loss" |
+| CI/CD | dbt CI on PRs with slim builds; dev → stage → prod promotion; migration versioning; blue-green table swaps; backfill runbooks | pipelines, migration files | "dbt CI", "blue-green table swap" |
+| Observability | Consumer lag; SLA-miss alerts; freshness dashboards; lineage (OpenLineage, DataHub); cost per query | lag dashboards, lineage graph | "consumer lag alert", "lineage", "SLA dashboard" |
+| Infra / Operate | Warehouse or lakehouse operations (Snowflake, BigQuery, Databricks, ClickHouse); partition and compaction tuning; storage tiers; cost controls; masking and access control | cluster configs, cost reports | "ClickHouse MergeTree tuning", "partition pruning", "cost reduced" |
+
+### ML Engineer (training and eval pipeline, MLOps)
+
+| Stage | Duties | Artifacts | Resume evidence to look for |
+| :--- | :--- | :--- | :--- |
+| Design | Frame the label and success metric; pick baselines; define splits (time-based, group-based) to prevent leakage; define slices (region, cohort) and guardrail metrics; set a compute budget | problem brief, metric spec, split spec | "defined success metric", "time-based split to prevent leakage" |
+| Build | Feature pipelines and feature store (Feast); training code (PyTorch, scikit-learn); hyperparameter search (Optuna, Ray Tune); distributed training (DDP, FSDP); export (ONNX, TorchScript) | training code, feature definitions, model artifacts | "trained on N examples", "FSDP across N GPUs", "ONNX export" |
+| Test / Eval | Data validation before training; held-out and slice metrics; calibration; bootstrap confidence intervals; ablations; leakage checks; regression vs. the champion model | eval reports, champion/challenger tables | "held-out set", "bootstrap CI", "ablation", "beat champion on slice X" |
+| CI/CD (MLOps) | Training pipelines as DAGs (Kubeflow, Airflow, Metaflow); experiment tracking (MLflow, W&B); model-registry promotion gates; automated retraining triggers; shadow, canary, and A/B rollouts | pipeline DAGs, registry entries | "MLflow model registry", "retraining trigger", "A/B test" |
+| Observability | Offline vs. online metric gap; data drift (PSI, KS); prediction drift; feature freshness; serving latency and error rate | drift dashboards, alerts | "PSI drift monitor", "feature freshness alert" |
+| Infra / Operate | GPU node pools (GKE, EKS); serving (Triton, KServe, TorchServe); batch scoring; cost per prediction; spot instances and preemption handling | serving configs, cost reports | "Triton serving", "cost per 1k predictions" |
+
+### AI Engineer (evals pipeline first; inference and training underneath)
+
+#### Duty list
+
+| Stage | Duties | Artifacts | Resume evidence to look for |
+| :--- | :--- | :--- | :--- |
+| Design | Decompose the task into a single call, a workflow, or an agent; choose model and provider on quality, latency, cost, and safety; decide RAG vs. fine-tuning vs. prompting; design memory and context budgets; define human escalation; write the eval plan before building | architecture doc, model-selection memo, eval plan | "chose RAG over fine-tuning because…", "eval plan written before build" |
+| Build | Prompt and config versioning; tool definitions (MCP servers, function calling); retrieval (ingest, chunk, embed, index, rerank); agent orchestration (LangGraph); structured outputs (Pydantic); model routing and fallback; guardrails | agent graph, tool schemas, index config | "MCP server", "hybrid reranking", "structured outputs" |
+| Test / Eval | See the evals pipeline below | eval datasets, judge configs, regression reports | "golden set", "trajectory eval", "LLM-as-judge calibrated against human labels" |
+| CI/CD | Eval gate in CI (no regression on the golden set); prompt and model version pinning; canary model rollout; shadow traffic; feature flag to switch models; one-step rollback to the prior prompt or model | pipeline config, version registry | "eval gate", "canary model rollout", "rollback to prior prompt" |
+| Observability | Trace every LLM and tool call (inputs, outputs, tokens, latency, cost); log retrieval hits; failure taxonomy (hallucination, wrong tool, timeout, refusal); online sampling evals; user feedback loop; input-distribution drift | traces (Langfuse, LangSmith, OpenTelemetry), dashboards | "traces per tool call", "failure taxonomy", "cost per task" |
+| Infra / Operate | Inference serving (below); sandboxed tool execution; rate-limit handling; caching; token budgets; cost controls | serving configs, sandbox policy | "token budget", "sandboxed tool execution", "cost per task" |
+
+#### Evals pipeline (the core of the AI role)
+1. **Dataset:** golden sets built from real traces, labeled against rubrics, with a holdout. When people label, measure inter-annotator agreement (Cohen's kappa).
+2. **Metrics by layer:** retrieval (recall@k, MRR, nDCG); generation (faithfulness, groundedness, format validity); agent (task success, tool-call correctness, steps to completion, recovery after failure); safety (refusal correctness, policy violations).
+3. **Judges:** LLM-as-judge with a written rubric; calibrate against human labels; use pairwise comparison for ranking; track judge drift over time.
+4. **Harness:** sandboxed environment with mocked APIs; repeated trials per case because outputs are non-deterministic; confidence intervals across runs.
+5. **Gates:** block merges on regression; per-slice thresholds; adversarial and red-team sets; release criteria written before the change.
+6. **Feedback:** production failures become new golden cases; online evals run on sampled traffic.
+
+#### Inference pipeline (deeper)
+- **Serving:** vLLM, SGLang, TGI, TensorRT-LLM; continuous batching; prefix or KV-cache reuse (e.g., RadixAttention); speculative decoding.
+- **Efficiency:** quantization (AWQ, GPTQ, INT8/INT4); token budgets; context truncation policy.
+- **Scale:** GPU node pools; autoscaling on queue depth and TTFT; multi-provider routing with failover.
+- **Metrics:** TTFT, inter-token latency, tokens/s, cost per task, cache hit rate, GPU utilization.
+- **Resume evidence:** "benchmarked X vs. Y on TTFT", "prefix caching cut latency N%", "INT4 quantization to fit N GB".
+
+#### Training pipeline (deeper)
+- **Data:** curation, deduplication, decontamination against eval sets, synthetic generation with a judge, data versioning.
+- **Post-training:** SFT; LoRA and QLoRA; preference tuning (DPO, or RLHF with a reward model).
+- **Run:** distributed training (FSDP, DeepSpeed); checkpointing; experiment tracking; compute budget; eval-in-the-loop on each checkpoint; early stopping on eval metrics.
+- **Resume evidence:** "LoRA fine-tune on N examples", "DPO on preference pairs", "decontaminated against the eval set".
+
+### Duty-to-Evidence Check (run on every JD)
+1. Pick the role type from the JD title and responsibilities.
+2. For each responsibility, find its duty cell or cells above.
+3. Mark each cell as evidence on the resume (cite the bullet), evidence in source docs only, or a gap.
+4. Gaps stay gaps. Extrapolate only from a concept the resume already names (e.g., "observability" → OpenTelemetry), never from tools the candidate hasn't used.
+
+### Smell Test per Role (claims a reviewer discounts)
+- **SWE:** "99.99% uptime" with no SLO, measurement window, or source.
+- **Data:** "real-time" with no freshness number; "zero data loss" with no reconciliation.
+- **ML:** accuracy with no held-out set, split method, or baseline.
+- **AI:** "hallucination reduced N%" with no golden set, judge calibration, or sample size.
+
+---
+
+## 🔁 Technology Equivalence Map (key → interchangeable keywords)
+
+Keys are **functions** the product needs, not vendors. Values are tools that do the same job, so they can stand in for each other in the vocabulary. The **Your stack** column lists only what is verified in `career-ops/cv.md`, the Q4 file, or the user's own statements. Mark anything else `[confirm]`.
+
+### How to use it on a new JD
+1. Extract every tool and keyword the JD names.
+2. Find each one's key in the table below. If none fits, create a key, add the tool, and record the new key in the change audit.
+3. Read the key's **Your stack** entry:
+   - **You have a tool in the key, and it differs from the JD's tool:** keep your real tool. Use the key's category term in the JD's wording. Example: the JD asks for Pydantic Logfire, and you use LangSmith. The bullet reads "agent observability with LangSmith tracing." The JD's category appears, and Logfire doesn't, because you haven't used it.
+   - **You have used the JD's exact tool** (verified in `cv.md` or your statements): name it.
+   - **The key has no verified entry in your stack:** it's a gap. Don't swap. Report it.
+4. Record each swap in the JD citation table with its key.
+
+### Rules
+- Never write a JD's tool into a bullet unless you used it. The map gives you vocabulary, not claims.
+- When your stack changes (for example, LangSmith → Langfuse), update that row first, then the bullets.
+- A tool that fits two keys goes in both.
+- Verified means `cv.md`, the Q4 file, or a statement from the user. Anything else is `[confirm]`.
+
+| Key | Interchangeable keywords | Your stack (source) |
+| :--- | :--- | :--- |
+| **Observability for AI agents** | LangSmith, Pydantic Logfire, Langfuse, Arize Phoenix, Braintrust, Helicone, OpenLLMetry (Traceloop) | LangSmith (current); Langfuse (planned, Product_Deep_Dives §6) |
+| Evals for LLMs and agents | LangSmith evals, Braintrust, Promptfoo, Ragas, DeepEval, OpenAI Evals, Inspect | LLM-as-judge against expectation (user, 2026-10-20); no tool named |
+| Agent orchestration | LangGraph, LangChain, CrewAI, AutoGen, LlamaIndex Workflows, OpenAI Agents SDK, Claude Agent SDK, Pydantic AI | LangGraph, LangChain (cv.md) |
+| Tool and context protocol | Model Context Protocol (MCP), OpenAI function calling, Anthropic tool use, OpenAPI-described tools | MCP (cv.md) |
+| LLM gateway and routing | OpenRouter, LiteLLM, Portkey, Cloudflare AI Gateway | OpenRouter (base .md only) |
+| Structured output and validation | Pydantic, Instructor, JSON Schema, Zod | Pydantic (cv.md) |
+| Vector store | MongoDB Atlas Vector Search, pgvector, Pinecone, Weaviate, Milvus, Qdrant, Elasticsearch, OpenSearch | MongoDB vector memory (cv.md) |
+| Reranking | Cohere Rerank, cross-encoder rerankers (bge-reranker), Vertex AI Ranking API | hybrid reranking (Q4 file) |
+| Embeddings | OpenAI text-embedding, Voyage, Cohere Embed, bge, Vertex AI embeddings | none verified |
+| Self-hosted LLM serving | vLLM, SGLang, TGI, TensorRT-LLM, llama.cpp, Ollama (dev only) | vLLM, SGLang (stories.md, base .md) |
+| Quantization | AWQ, GPTQ, bitsandbytes, GGUF | none verified |
+| Fine-tuning techniques | LoRA, QLoRA, SFT, DPO, RLHF | none verified |
+| Fine-tuning tooling | TRL, PEFT, Axolotl, Unsloth | none verified |
+| Prompt and config versioning | Langfuse prompts, LangSmith prompt hub, PromptLayer, Git-tracked prompt files | none verified |
+| Prototype UI | Streamlit, Gradio, Dash, Retool | Streamlit (cv.md) |
+| Message broker | Apache Kafka, Google Pub/Sub, AWS SQS/SNS, Kinesis, RabbitMQ, Azure Event Hubs | Kafka (cv.md); Pub/Sub (user, 2026-10-20); SQS (unverified) |
+| Change data capture | Debezium, Fivetran, Airbyte, AWS DMS, GCP Datastream | Debezium (cv.md) |
+| Stream processing | Apache Flink, Spark Structured Streaming, Kafka Streams, Apache Beam, Dataflow | Flink (cv.md) |
+| Batch transforms | dbt, Spark, PySpark, Polars, Pandas, SQL | SQL (cv.md) |
+| Pipeline orchestration | Airflow, Dagster, Prefect, Kubeflow Pipelines, Metaflow, Azure Data Factory | Azure Data Factory (cv.md) |
+| Durable workflows | Temporal, AWS Step Functions, Azure Durable Functions, Cadence | custom workflow engine (cv.md); not Temporal |
+| OLAP warehouse | ClickHouse, Snowflake, BigQuery, Redshift, Databricks SQL, Apache Druid, Apache Pinot | ClickHouse (cv.md) |
+| Document store | MongoDB, DynamoDB, Firestore, Cosmos DB | MongoDB (cv.md) |
+| Relational database | PostgreSQL, MySQL, SQL Server, Aurora, CockroachDB | PostgreSQL (cv.md) |
+| Cache and rate limiting | Redis, Memcached, Valkey | Redis leaky bucket (cv.md) |
+| Data quality | Great Expectations, Soda, dbt tests, Monte Carlo | none |
+| Lineage and catalog | OpenLineage, DataHub, Marquez, Atlan, Collibra | none |
+| Table formats | Delta Lake, Apache Iceberg, Apache Hudi | none |
+| Experiment tracking | MLflow, Weights & Biases, Neptune, Comet, ClearML | MLflow (extrapolated, [confirm]) |
+| Hyperparameter search | Optuna, Ray Tune, W&B Sweeps, Hyperopt | none |
+| Feature store | Feast, Tecton, Vertex AI Feature Store, SageMaker Feature Store, Hopsworks | none |
+| Distributed training | PyTorch DDP, FSDP, DeepSpeed, Megatron-LM, Horovod | none verified |
+| ML model serving | NVIDIA Triton, KServe, TorchServe, BentoML, Seldon | none |
+| ML pipelines | Kubeflow Pipelines, Metaflow, SageMaker Pipelines, Vertex AI Pipelines | none |
+| Deep learning framework | PyTorch, TensorFlow, JAX, Keras | PyTorch (cv.md) |
+| Classical ML | scikit-learn, XGBoost, LightGBM | scikit-learn (unverified) |
+| Drift monitoring | Evidently, WhyLabs, Arize, NannyML, Fiddler | none |
+| GPU compute | GKE GPU node pools, EKS GPU node groups, AKS GPU pools, Vertex AI custom training, SageMaker training | GKE GPU node pools (cv.md) |
+| Container orchestration | Kubernetes (GKE, EKS, AKS), OpenShift, Nomad, ECS | Kubernetes (GKE) (cv.md) |
+| Containers | Docker, Podman, containerd | Docker (unverified) |
+| Packaging | Helm, Kustomize | none |
+| GitOps | Argo CD, Flux | none |
+| Infrastructure as code | Terraform, OpenTofu, Pulumi, CloudFormation, Bicep | none |
+| CI/CD | GitHub Actions, GitLab CI, Azure DevOps Pipelines, CircleCI, Jenkins, Google Cloud Build | Azure DevOps (cv.md); GitHub deploy path (user, 2026-10-20) |
+| Runtime config secrets | GCP Secret Manager, AWS Secrets Manager, Azure Key Vault, Kubernetes Secrets | [confirm] where env secrets live |
+| PII secret store | HashiCorp Vault, GCP Cloud KMS, AWS KMS, Azure Key Vault | Vault for PII (user, 2026-10-20) |
+| Workload identity | GCP Workload Identity, AWS IRSA or Pod Identity, Azure Workload Identity | IAM service accounts [confirm binding] |
+| Cloud load balancing and WAF | Google Cloud Load Balancing with Cloud Armor, AWS ALB with WAF, Azure Front Door with WAF | load balancer and allowlist [confirm] |
+| Cloud networking | VPC, VNet, private GKE cluster | VPC layer (user, 2026-10-20) |
+| Cloud platforms | GCP, AWS, Azure | GCP, Azure (cv.md) |
+| Metrics and dashboards | Prometheus with Grafana, Datadog, GCP Cloud Monitoring, AWS CloudWatch, Azure Monitor | GCP Cloud Monitoring (cv.md) |
+| Logging | GCP Cloud Logging, ELK or OpenSearch, Grafana Loki, Datadog Logs, CloudWatch Logs | shared logging library (user, 2026-10-20); backend [confirm] |
+| Distributed tracing | OpenTelemetry, Jaeger, Grafana Tempo, Zipkin, GCP Cloud Trace, Datadog APM | OpenTelemetry (cv.md) |
+| Error tracking | Sentry, Rollbar, Bugsnag | none |
+| SLO and alerting | Sloth, Nobl9, Datadog SLOs, GCP SLO monitoring | alarms (user, 2026-10-20); no SLOs |
+| Identity provider | Auth0, Okta, AWS Cognito, Keycloak, Firebase Auth, Microsoft Entra ID | Auth0 (cv.md) |
+| Second factor | Email OTP, TOTP (authenticator app), SMS OTP, WebAuthn passkeys | email OTP (user, 2026-10-20) |
+| Token standards | JWT, OAuth2, OIDC, SAML | JWT, OAuth2 (cv.md) |
+| Access control | RBAC, ABAC, Open Policy Agent (OPA), Cedar | RBAC (cv.md) |
+| Payments | Stripe, Adyen, Braintree, Fiserv, TSYS, Repay, PayPal | Stripe (cv.md) |
+| US payroll provider | CheckHQ, Gusto, Rippling, ADP, Paychex, Deel | CheckHQ (cv.md) |
+| Backend framework | NestJS, FastAPI, Express, Django, Spring Boot, Flask, Gin | NestJS, FastAPI (cv.md) |
+| Frontend | React, Next.js, Vue, Angular, Svelte | none verified |
+| API contracts | OpenAPI, protobuf and gRPC, Pact, Specmatic | gRPC, Protobuf (cv.md) |
+| Load testing | k6, Locust, JMeter, Gatling, Artillery | none |
+| Integration tests | Testcontainers, Docker Compose test stacks | none |
+| ORM and migrations | SQLAlchemy with Alembic, Prisma, TypeORM, Django ORM, Flyway, Liquibase | SQLAlchemy (cv.md) |
+| SaaS connectors | ServiceNow, Salesforce, QuickBooks, Jira, Slack, Zendesk, Outlook 365, Google Workspace, HubSpot | all listed (cv.md) |
+| Ticketing | Jira, ServiceNow, Zendesk, Linear | Jira (cv.md); in-house, modelled on Zendesk and ServiceNow (cv.md) |
+
+---
+
 ## 📋 Multi-Pass Execution Checklist for the Agent
 
 When instructed to apply this skill to a new job posting:
@@ -376,6 +611,7 @@ When instructed to apply this skill to a new job posting:
    * Identify company stage, founder/executive blind spots, unsaid operational pressures, and the core architectural dilemma.
    * Forensically extract the **Recruiter's Requested Cheeseburgers**: every explicit requirement under "Minimum Qualifications", "Required Expertise", mandatory role verbs (e.g., *"lead and mentor"*), and exact technical strings.
    * **Construct the Expertise-to-Responsibility Crosswalk Matrix**: map every required expertise keyword directly to its target workstream responsibility.
+   * **Look up every JD tool in the Technology Equivalence Map**: find its key, then apply the swap rule. Keep the candidate's real tool, and use the key's category term in the JD's wording. Name a JD tool only if the candidate used it.
 2. **Pass 2: Derive the Ideal Employee Archetype**: Formulate the operating virtues and cultural persona.
 3. **Pass 3: Draft the "Ideal Resume" Baseline (100% Match Target)**: Construct the theoretical gold-standard resume profile achieving 100% coverage of all required experiences, evaluation systems, and toolchains.
 4. **Pass 4: Mine Authentic Lived Evidence Across Career Span**: Map candidate's authentic background (via `stories.md`, previous roles) to the ideal baseline, identifying lived parallels for every required domain across all roles without fabricating claims.

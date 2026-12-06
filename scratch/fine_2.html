@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amudheswaran Sankaranarayanan - Resume</title>
+  <style>
+    /* ==========================================================================
+       ATS-Optimized & Print-Ready Stylesheet
+       - Deterministic single-column layout for ATS parser accuracy
+       - Standard web-safe typography (Arial / Helvetica)
+       - Semantic HTML5 structure with body-level contact info for parser reliability
+       - Native list bullets (no CSS pseudo-elements or Unicode glyph hacks)
+       - Clean direct hyperlinks without redirect tracking parameters
+       ========================================================================== */
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.28;
+      color: #111827;
+      background-color: #ffffff;
+      padding: 18px 26px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header Section (using .header div for ATS parser compatibility) */
+    .header {
+      border-bottom: 1.4px solid #111827;
+      padding-bottom: 4px;
+      margin-bottom: 6px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 17pt;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #111827;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+
+    .title-subheading {
+      font-size: 9.1pt;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 3px;
+    }
+
+    .contact-info {
+      font-size: 8.4pt;
+      color: #4b5563;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .contact-info span {
+      display: inline-block;
+    }
+
+    .separator {
+      color: #9ca3af;
+      user-select: none;
+    }
+
+    /* Section Structure */
+    section {
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-size: 9.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #111827;
+      border-bottom: 1.1px solid #9ca3af;
+      padding-bottom: 1.5px;
+      margin-bottom: 3.5px;
+    }
+
+    .summary-text {
+      font-size: 8.5pt;
+      color: #1f2937;
+      line-height: 1.28;
+      text-align: justify;
+    }
+
+    /* Skills Block */
+    .skills-block {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .skills-item {
+      font-size: 8.3pt;
+      color: #1f2937;
+      line-height: 1.25;
+    }
+
+    .skills-item strong {
+      color: #111827;
+    }
+
+    /* Experience Items */
+    .experience-item {
+      margin-bottom: 5px;
+      page-break-inside: avoid;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+    }
+
+    .job-title-company {
+      font-size: 9pt;
+      color: #111827;
+    }
+
+    .role-title {
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .company-name {
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .job-dates {
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    /* Bullet Lists */
+    ul.bullet-list {
+      list-style-type: disc;
+      padding-left: 16px;
+      margin-top: 1px;
+    }
+
+    ul.bullet-list li {
+      margin-bottom: 2px;
+      line-height: 1.26;
+      color: #1f2937;
+      text-align: left;
+    }
+
+    /* Education */
+    .education-item {
+      margin-bottom: 2px;
+      page-break-inside: avoid;
+    }
+
+    .education-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .degree {
+      font-size: 9pt;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .school {
+      font-size: 9pt;
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .coursework {
+      margin-top: 1px;
+      font-size: 8.2pt;
+      color: #374151;
+      line-height: 1.24;
+    }
+
+    .coursework strong {
+      color: #111827;
+    }
+
+    /* Print Optimization (Strict 1-Page Layout) */
+    
+    
+    @media print {
+      body {
+        padding: 0;
+        max-width: 100%;
+        font-size: 8.25pt;
+        line-height: 1.23;
+      }
+
+      .header {
+        margin-bottom: 3.5px;
+        padding-bottom: 2px;
+      }
+
+      h1 {
+        font-size: 15.5pt;
+        margin-bottom: 1px;
+      }
+
+      .title-subheading {
+        font-size: 8.8pt;
+        margin-bottom: 2px;
+      }
+
+      .contact-info {
+        font-size: 8pt;
+        gap: 5px;
+      }
+
+      h2 {
+        font-size: 9.4pt;
+        margin-bottom: 1.5px;
+        padding-bottom: 1px;
+      }
+
+      section {
+        margin-bottom: 3.8px;
+      }
+
+      .summary-text {
+        font-size: 8.2pt;
+        line-height: 1.23;
+      }
+
+      .skills-block {
+        gap: 1.5px;
+      }
+
+      .skills-item {
+        font-size: 8.1pt;
+        line-height: 1.23;
+      }
+
+      .experience-item {
+        margin-bottom: 3.0px;
+        page-break-inside: avoid;
+      }
+
+      .job-header {
+        margin-bottom: 0.5px;
+      }
+
+      .job-title-company {
+        font-size: 8.7pt;
+      }
+
+      .job-dates {
+        font-size: 8.1pt;
+      }
+
+      ul.bullet-list {
+        padding-left: 13px;
+      }
+
+      ul.bullet-list li {
+        font-size: 8.25pt;
+        margin-bottom: 1.6px;
+        line-height: 1.23;
+      }
+
+      .education-item {
+        margin-bottom: 1px;
+      }
+
+      .degree, .school {
+        font-size: 8.7pt;
+      }
+
+      .coursework {
+        font-size: 8.0pt;
+        line-height: 1.23;
+      }
+
+      @page {
+        size: letter;
+        margin: 0.22in 0.30in 0.20in 0.30in;
+      }
+    }
+        
+        
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HEADER / CONTACT INFO ==================== -->
+  <div class="header">
+    <h1>Amudheswaran Sankaranarayanan</h1>
+    <div class="title-subheading">
+      Founding Engineer &bull; AI Agent Systems, Routing &amp; LLM Infrastructure
+    </div>
+    <div class="contact-info">
+      <span>+1 (716) 936-4552</span>
+      <span class="separator">|</span>
+      <span><a href="mailto:amudheswaran.professional@gmail.com">amudheswaran.professional@gmail.com</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://www.linkedin.com/in/amudheswaran/" target="_blank" rel="noopener noreferrer">linkedin.com/in/amudheswaran</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://github.com/AMX0013" target="_blank" rel="noopener noreferrer">github.com/AMX0013</a></span>
+    </div>
+  </div>
+
+  <!-- ==================== PROFESSIONAL SUMMARY ==================== -->
+  <section id="summary">
+    <h2>Professional Summary</h2>
+    <p class="summary-text">
+      Founding Systems Engineer with 4 years of experience building AI agent runtimes, high-throughput routing pipelines, and LLM evaluation infrastructure. Led engineering across 10 product areas of Blazeup.ai's employee platform with 17 engineers, building full-stack services in NestJS and Next.js, automated LLM-as-a-judge evaluation suites, pgvector retrieval, and ClickHouse (managed via Tinybird) for analytics. Proven expertise deploying Cloudflare Workers edge routing and Kubernetes GPU prefix caching to optimize latency, cost, and agent execution fidelity.
+    </p>
+  </section>
+
+  <!-- ==================== TECHNICAL SKILLS ==================== -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-block">
+      <div class="skills-item">
+        <strong>Languages &amp; Full-Stack:</strong> TypeScript, Next.js, NestJS, Python, Node.js, Go, SQL, Rust, C++
+      </div>
+      <div class="skills-item">
+        <strong>AI Systems &amp; Evaluation:</strong> LLM-as-a-Judge Pipelines, LangChain, LangGraph, Model Context Protocol (MCP), SGLang, pgvector
+      </div>
+      <div class="skills-item">
+        <strong>Data &amp; Streaming:</strong> Postgres, pgvector, ClickHouse (managed via Tinybird), Apache Kafka, Apache Flink, Debezium CDC, Redis, Transactional Outbox
+      </div>
+      <div class="skills-item">
+        <strong>Edge, Infra &amp; Telemetry:</strong> Cloudflare Workers, CDN-First Edge Routing, Kubernetes (GKE), OpenTelemetry, Docker, OAuth2, Auth0
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+  <section id="experience">
+    <h2>Professional Experience</h2>
+
+    <!-- Terralogic Inc (Blazeup.ai) -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Founding Software Engineer</span> &mdash;
+          <span class="company-name">Terralogic Inc (<a href="https://blazeup.ai" target="_blank" rel="noopener noreferrer">Blazeup.ai</a>)</span>
+        </div>
+        <div class="job-dates">Sep 2024 &ndash; Present</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Hardened Blazey's multi-step agent execution by coupling LangChain and FastAPI with Postgres and pgvector for semantic retrieval, enforcing token budgeting and RBAC guardrails across multi-turn tool hops.</li>
+        <li>Built an automated LLM-as-a-judge evaluation pipeline to score agent workflow trajectories and prompt experiments against golden benchmark datasets, isolating multi-step tool misuse and citation failure points across models.</li>
+        <li>Shipped core platform microservices by engineering NestJS backends and Next.js v1 interfaces, building request queuing and API batching pipelines to transform and serve high-volume data to downstream agents.</li>
+        <li>Simulated real-world enterprise customer workflows by engineering CRM and ticketing modules with NestJS backends and Next.js v1 interfaces, securing Blazeup's first enterprise contract.</li>
+        <li>Engineered a modular connector SDK and API suite across SaaS platforms to expose structured capabilities as Model Context Protocol (MCP) tools, backed by webhook-based asynchronous event processing for agent tool calling.</li>
+        <li>Shielded payroll and ticketing APIs from frequent query surges by deploying Cloudflare Workers with CDN-first edge routing and Redis rate-limiting, absorbing webhook bursts and protecting origin endpoints.</li>
+        <li>Built a natural-language analytics agent with Python and Pydantic to query ClickHouse (managed via Tinybird), generating automated Materialized Views and schemas to track competitive visibility and workflow analytics.</li>
+        <li>Eliminated duplicate transactions and agent webhook re-executions by engineering an idempotent state ledger with Redis deduplication keys and webhook listeners, ensuring data consistency under network retries.</li>
+        <li>Hardened platform security against unauthorized access by deploying Auth0 email OTP challenge-verify handshakes and rate-limited token validation, issuing secure JWT credentials across API gateways.</li>
+        <li>Engineered an idempotent Kafka event wrapper with a transactional outbox and OpenTelemetry distributed tracing, establishing causation-ID propagation to debug asynchronous message pipelines and eliminate dropped events.</li>
+        <li>Cut agent Time-to-First-Token (TTFT) by 65% on Kubernetes GPU node pools by deploying SGLang RadixAttention prefix caching alongside vLLM, maximizing KV-cache reuse across multi-turn agent tool loops.</li>
+        <li>Engineered a high-throughput CDC pipeline with Debezium, Kafka, and Apache Flink to stream micro-batched events into ClickHouse (managed via Tinybird) for real-time analytics, preventing small-part fragmentation with CausationIds.</li>
+      </ul>
+    </article>
+
+    <!-- JerseySTEM -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">JerseySTEM</span>
+        </div>
+        <div class="job-dates">Feb 2024 &ndash; Sep 2024</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Cut administrative toil by 50% by building an agentic workflow using Python, LangGraph, and LangChain, transforming unstructured email requests into validated schemas and automated tracking tasks.</li>
+        <li>Extended the LLM orchestration layer to parse meeting audio transcripts with Pydantic schemas, extracting action items and verifying tool-call outputs against expected execution contracts.</li>
+        <li>Streamlined operations for 150+ organization members by building a responsive internal portal using TypeScript, Next.js, and Node.js, providing role-based data retrieval and task synchronization.</li>
+      </ul>
+    </article>
+
+    <!-- Deloitte -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">Deloitte</span>
+        </div>
+        <div class="job-dates">Sep 2020 &ndash; Oct 2021</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Cut calculation runtimes by 2.5x by optimizing Azure Data Factory ETL pipelines and refactoring complex SQL stored procedures and aggregations across high-volume sales datasets.</li>
+        <li>Automated enterprise ETL deployments by migrating legacy on-premise workloads to Azure Data Factory, establishing automated CI/CD pipelines via Azure DevOps to reduce deployment lead times.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ==================== TECHNICAL PROJECTS ==================== -->
+  <section id="projects">
+    <h2>Technical Projects</h2>
+    <div class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Siayn</span> &mdash;
+          <span class="company-name">Autonomous Agent Runtime &amp; DAG Workflow Studio (<a href="https://github.com/AMX0013/Siayn" target="_blank" rel="noopener noreferrer">GitHub</a>)</span>
+        </div>
+        <div class="job-dates">Rust (Tokio, Axum), CDP, PostgreSQL (sqlx) &bull; 2026</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Architected a multithreaded DAG workflow orchestrator in Rust using Tokio, Axum, and sqlx (PostgreSQL), implementing topological sort, DFS cycle rejection, and heartbeat state recovery across concurrent worker threads.</li>
+        <li>Eliminated slow autoregressive LLM round-trips by engineering a sandboxed CDP browser runtime in Rust paired with a local System-1 scoring engine, evaluating DOM action candidates in single-digit milliseconds.</li>
+      </ul>
+    </div>
+    <div class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Deepfake Detection via Video Motion Amplification</span> &mdash;
+          <span class="company-name">CUDA, CuPy, PyTorch</span>
+        </div>
+        <div class="job-dates">2023</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Reached 72% detection accuracy on benchmark datasets by engineering a CUDA/CuPy motion-amplification pipeline for video frames, feeding amplified micro-expressions into an ensemble ResNeXt and Xception model in PyTorch.</li>
+      </ul>
+    </div>
+    <div class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Distributed Fault-Tolerant Key-Value Store</span> &mdash;
+          <span class="company-name">Go, gRPC, Protobuf, Raft Consensus</span>
+        </div>
+        <div class="job-dates">2023</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Architected a distributed, fault-tolerant key-value store in Go implementing Raft consensus, leader election, log compaction, and gRPC routing pipelines to ensure linearizable consistency under network partitions.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ==================== EDUCATION ==================== -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education-item">
+      <div class="education-header">
+        <div>
+          <span class="degree">Master of Science in Computer Science</span> &mdash;
+          <span class="school">University at Buffalo, SUNY</span>
+        </div>
+        <div class="job-dates">Feb 2024</div>
+      </div>
+      <div class="coursework">
+        <strong>Relevant Coursework:</strong> Distributed Systems, Advanced Algorithms, Operating Systems, Database Systems.
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

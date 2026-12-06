@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amudheswaran Sankaranarayanan - Resume (Optimization Loops)</title>
+  <style>
+    /* ==========================================================================
+       ATS-Optimized & Print-Ready Stylesheet (1-Page Fit)
+       - Deterministic single-column layout for ATS parser accuracy
+       - Standard web-safe typography (Arial / Helvetica)
+       - Semantic HTML5 structure (Header, Section, Article)
+       - Native list bullets
+       ========================================================================== */
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+      font-size: 8.3pt;
+      line-height: 1.25;
+      color: #111827;
+      background-color: #ffffff;
+      padding: 16px 24px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header Section */
+    header {
+      border-bottom: 1.2px solid #111827;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 16pt;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #111827;
+      text-transform: uppercase;
+      margin-bottom: 1.5px;
+    }
+
+    .title-subheading {
+      font-size: 8.8pt;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 2.5px;
+    }
+
+    .contact-info {
+      font-size: 8.2pt;
+      color: #4b5563;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .contact-info span {
+      display: inline-block;
+    }
+
+    .separator {
+      color: #9ca3af;
+      user-select: none;
+    }
+
+    /* Section Structure */
+    section {
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      font-size: 9.3pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #111827;
+      border-bottom: 1px solid #9ca3af;
+      padding-bottom: 1px;
+      margin-bottom: 3px;
+    }
+
+    .summary-text {
+      font-size: 8.2pt;
+      color: #1f2937;
+      line-height: 1.26;
+      text-align: justify;
+    }
+
+    /* Skills Block */
+    .skills-block {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5px;
+    }
+
+    .skills-item {
+      font-size: 8.1pt;
+      color: #1f2937;
+      line-height: 1.23;
+    }
+
+    .skills-item strong {
+      color: #111827;
+    }
+
+    /* Experience Items */
+    .experience-item {
+      margin-bottom: 4px;
+      page-break-inside: avoid;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+    }
+
+    .job-title-company {
+      font-size: 8.8pt;
+      color: #111827;
+    }
+
+    .role-title {
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .company-name {
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .job-dates {
+      font-size: 8.2pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    /* Bullet Lists */
+    ul.bullet-list {
+      list-style-type: disc;
+      padding-left: 14px;
+      margin-top: 1px;
+    }
+
+    ul.bullet-list li {
+      margin-bottom: 1.6px;
+      line-height: 1.24;
+      color: #1f2937;
+      text-align: left;
+    }
+
+    ul.bullet-list li strong {
+      color: #111827;
+    }
+
+    /* Education */
+    .education-item {
+      margin-bottom: 1px;
+    }
+
+    .education-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .degree {
+      font-size: 8.6pt;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .school {
+      font-size: 8.6pt;
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .edu-dates {
+      font-size: 8.2pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    /* Print Optimization */
+    @media print {
+      body {
+        padding: 0;
+        max-width: 100%;
+        font-size: 8.1pt;
+        line-height: 1.22;
+      }
+
+      header {
+        margin-bottom: 3.5px;
+        padding-bottom: 2px;
+      }
+
+      h1 {
+        font-size: 15pt;
+      }
+
+      h2 {
+        font-size: 9pt;
+        margin-bottom: 2px;
+      }
+
+      section {
+        margin-bottom: 4px;
+      }
+
+      .experience-item {
+        margin-bottom: 3.5px;
+      }
+
+      ul.bullet-list li {
+        margin-bottom: 1.2px;
+        line-height: 1.21;
+      }
+
+      @page {
+        margin: 0.28in 0.35in;
+        size: letter;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HEADER / CONTACT INFO ==================== -->
+  <header>
+    <h1>Amudheswaran Sankaranarayanan</h1>
+    <div class="title-subheading">
+      Software Developer &bull; Agentic Optimization Loops &bull; ROCm/HIP Performance
+    </div>
+    <div class="contact-info">
+      <span>+1 (716) 936-4552</span>
+      <span class="separator">|</span>
+      <span><a href="mailto:amudheswaran.professional@gmail.com">amudheswaran.professional@gmail.com</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://www.linkedin.com/in/amudheswaran/" target="_blank" rel="noopener noreferrer">linkedin.com/in/amudheswaran</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://github.com/AMX0013" target="_blank" rel="noopener noreferrer">github.com/AMX0013</a></span>
+    </div>
+  </header>
+
+  <!-- ==================== PROFESSIONAL SUMMARY ==================== -->
+  <section id="summary">
+    <h2>Professional Summary</h2>
+    <p class="summary-text">
+      Software Developer with 4 years of experience architecting agentic harnesses, workflow tooling, and event-driven distributed systems. Built a generate, test, and feedback repair loop with a scripted candidate generator, a cached task DAG with retries, and an RL and evaluation lab. Brought up an LLM on an AMD Radeon RX 7900 XTX (gfx1100) under ROCm by porting upstream's RoPE cache_t change into a gfx1100 build of sgl_kernel. Specializes in OLTP to OLAP synchronization, resilient microservices, and high-throughput data pipelines.
+    </p>
+  </section>
+
+  <!-- ==================== TECHNICAL SKILLS ==================== -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-block">
+      <div class="skills-item">
+        <strong>Optimization Loops:</strong> generate, test, and feedback repair loop; staged validation; content-addressed caching; retries with exponential backoff; process-pool parallel execution
+      </div>
+      <div class="skills-item">
+        <strong>Benchmarks &amp; Profiling:</strong> warmup and repeats, median and IQR, bootstrap confidence intervals, torch.profiler, roofline analysis, CPU GEMM sweep
+      </div>
+      <div class="skills-item">
+        <strong>GPU &amp; ROCm:</strong> ROCm/HIP (gfx1100), HIP arch test, hipcc builds, SGLang serving, TTFT and decode measurement, WSL2, Docker Desktop
+      </div>
+      <div class="skills-item">
+        <strong>RL &amp; Evaluation:</strong> GRPO, shaped reward and reward hacking demonstration, Bradley-Terry reward modeling, DPO, pass@k, exact McNemar, Holm correction, power analysis
+      </div>
+      <div class="skills-item">
+        <strong>Languages &amp; Data:</strong> Python, PyTorch, HIP/C++ build, SQL, LangGraph, FastAPI, Apache Kafka, Flink, ClickHouse, MongoDB
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SELECTED PROJECTS ==================== -->
+  <section id="projects">
+    <h2>Selected Projects</h2>
+
+    <!-- ROCm / HIP bring-up (lead project) -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">ROCm/HIP Bring-Up on AMD RX 7900 XTX (gfx1100)</span> &mdash;
+          <span class="company-name">Personal project</span>
+        </div>
+        <div class="job-dates">Oct 2026 &ndash; Present</div>
+      </div>
+      <div style="font-size:8.1pt;color:#374151;margin-bottom:1px">
+        Self-hosted Qwen3-14B-AWQ (INT4, 9.51 GB) on SGLang behind an OpenAI-compatible API, on a 24 GB card under WSL2 and Docker Desktop.
+      </div>
+      <ul class="bullet-list">
+        <li><strong>Controlled arch test:</strong> a trivial HIP kernel, written for the test, built with hipcc for gfx1100 and for gfx1151. Only the gfx1100 build ran on the card; the gfx1151 build segfaulted, matching the image's gfx1151-only sgl_kernel.</li>
+        <li><strong>Built sgl_kernel for gfx1100</strong> by copying in upstream's pos_enc.cu, which carries the cache_t template change (PR #42494), and applying three gfx1100 edits to setup_rocm.py, one of them a local addition. Passed 9 of 9 RoPE correctness cases against a float32 reference.</li>
+        <li><strong>Fit the server to the desktop</strong> by capping mem-fraction-static at 0.60 after an earlier 21 GB model froze it, leaving 19,203 KV-cache tokens at load beside the 9.51 GB model, inside a container capped at 8 GB RAM and 8 CPUs.</li>
+        <li><strong>Benchmark harness:</strong> discarded warmup rounds, 5 repeats per prompt size, and a 95% percentile bootstrap CI of the median. Batch-1 decode baseline of 9.7 tok/s, median time to first token 0.24 s at 64 words and 0.41 s at 512 words, and 10 of 10 requests succeeded.</li>
+        <li><strong>Roofline analysis:</strong> 960 GB/s over 9.51 GB of weights gives a batch-1 ceiling of about 101 tok/s before KV reads and dequant. The 9.7 tok/s baseline is about 9.6% of that ceiling; CUDA-graph decode is the next experiment, not yet run.</li>
+        <li><strong>Hypothesis testing:</strong> three earlier explanations were refuted with controlled runs (the watchdog thread as crash site, fp32-cache misalignment, and a patch-set fix); each correction is logged in a table in the repo.</li>
+      </ul>
+    </article>
+
+    <!-- ML systems lab -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">ML Systems Lab</span> &mdash;
+          <span class="company-name">Personal project, built and verified locally</span>
+        </div>
+        <div class="job-dates">Oct 2026</div>
+      </div>
+      <div style="font-size:8.1pt;color:#374151;margin-bottom:1px">
+        Nine notebooks, all passing in one run with the live ROCm server up (2026-10-13).
+      </div>
+      <ul class="bullet-list">
+        <li><strong>Generate, test, feed back:</strong> a scripted candidate generator proposed fixes to a buggy median. Each candidate ran against unit tests in a 10 s timed subprocess, failing assertions became feedback, and the loop passed on iteration 4 of 4 after a timeout on iteration 3.</li>
+        <li><strong>Staged validation:</strong> a randomized comparison against statistics.median runs in a second subprocess only after the unit tests pass; each candidate is checked in two stages.</li>
+        <li><strong>Caching, retries and parallel execution:</strong> a content-addressed task DAG on a process pool of 4 with exponential-backoff retries and a single-slot gpu resource tag. A repeat run executed 0 tasks, and editing the library invalidated the cache.</li>
+        <li><strong>Failure accounting:</strong> a sharded evaluation with one injected worker crash logged worker_crash then ok for that shard in the run manifest, and the merged result matched the single-process run.</li>
+        <li><strong>Benchmark statistics and roofline:</strong> median and IQR over warmed-up repeats; a CPU fp32 GEMM sweep from 256 to 2048 placed on a roofline, at 467.7 GFLOP/s for size 2048 in the recorded run.</li>
+        <li><strong>Profiler traces:</strong> torch.profiler CPU traces of an MLP forward and backward pass, exported as chrome traces. Two fp16 failure modes were documented in hand-written RMSNorm and softmax: naive softmax overflows to NaN, and RMSNorm returns zeros because x*x exceeds the fp16 maximum of 65504.</li>
+        <li><strong>Reward hacking demonstration:</strong> shaped reward reached 0.68 to 0.74 exact match against 0.30 to 0.58 for binary reward across seeds. A proxy reward the policy could max out reached 0.996 while true fraction-correct stayed near 0.1.</li>
+        <li><strong>Reward modeling, DPO and evaluation statistics:</strong> a Bradley-Terry reward model reached 0.838 held-out pairwise accuracy against a 0.841 Bayes ceiling; the DPO gradient matched finite differences to about 1e-10; bootstrap CI coverage was 0.957 against a 0.95 nominal.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+  <section id="experience">
+    <h2>Professional Experience</h2>
+
+    <!-- Terralogic -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Developer</span> &mdash;
+          <span class="company-name">Terralogic Inc (<a href="http://blazeup.ai" target="_blank" rel="noopener noreferrer">Blazeup.ai</a>)</span>
+        </div>
+        <div class="job-dates">Sep 2024 &ndash; Present</div>
+      </div>
+      <ul class="bullet-list">
+        <li><strong>Event-driven CDC:</strong> deployed Debezium change capture over Kafka, with Apache Flink reshaping the stream, for sub-second replication from MongoDB to ClickHouse behind real-time analytics dashboards, with trace CausationIds.</li>
+        <li><strong>Reflection loops:</strong> token budgeting, hybrid reranking, and dynamic reflection loops cut runtime inference costs by 25% in the agentic harness, with multi-step execution accuracy also improving.</li>
+        <li><strong>Agentic harness:</strong> built Blazey in Python with LangGraph and FastAPI, an automated context builder, multi-tenant MongoDB vector memory, and integration with OpenRouter-hosted models.</li>
+        <li><strong>Text-to-dashboard agent (Python):</strong> converts user questions into ClickHouse SQL by using SQLAlchemy and Pydantic, and auto-provisions chart schemas and Materialized Views.</li>
+        <li><strong>Kafka reliability:</strong> a standardized idempotent Kafka wrapper for consumers and producers, with transactional outbox and receipt logs; an OpenTelemetry logger and GCP Cloud Monitor raise alerts on failed processing.</li>
+      </ul>
+      <p style="font-size:8pt;color:#b45309;margin-top:2px">[TODO: one cross-team collaboration example, ideally with AI researchers, applied engineers, or hardware experts (partner teams, team size, outcome). The source resume material has none, so none is claimed here.]</p>
+    </article>
+
+    <!-- JerseySTEM -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer (AI &amp; Automation)</span> &mdash;
+          <span class="company-name">JerseySTEM (Volunteer)</span>
+        </div>
+        <div class="job-dates">Feb 2024 &ndash; Sep 2024</div>
+      </div>
+      <ul class="bullet-list">
+        <li><strong>AI orchestration layer:</strong> designed a stateful Python orchestration layer with LangGraph, FastAPI, and Pydantic that automates volunteer onboarding and ticket triage.</li>
+        <li><strong>Operational efficiency:</strong> applied SRE principles to cut administrative toil by 50%, automating manual email processing and task assignment for the leadership team.</li>
+      </ul>
+    </article>
+
+    <!-- Deloitte -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">Deloitte</span>
+        </div>
+        <div class="job-dates">Sep 2020 &ndash; Oct 2021</div>
+      </div>
+      <ul class="bullet-list">
+        <li><strong>SQL calculation speed:</strong> accelerated Incentive Management System SQL calculations 2.5x by tuning Azure Data Factory pipelines and refactoring complex stored procedures and aggregations over high-volume datasets.</li>
+        <li><strong>Cloud migration:</strong> moved on-premise ETL workloads onto Azure Data Factory and implemented CI/CD pipelines in Azure DevOps, shortening deployment lead time for the migrated workloads.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ==================== EDUCATION ==================== -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education-item">
+      <div class="education-header">
+        <div>
+          <span class="degree">Master of Science in Computer Science</span> &mdash;
+          <span class="school">University at Buffalo, SUNY</span>
+        </div>
+        <div class="edu-dates">Graduated Feb 2024</div>
+      </div>
+      <div style="font-size:8.2pt;color:#374151;margin-top:1px">Coursework: reinforcement learning</div>
+    </div>
+  </section>
+
+</body>
+</html>

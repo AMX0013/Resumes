@@ -1,0 +1,810 @@
+[
+  {
+    "score": 60,
+    "job_id": "67180",
+    "title": "Data Engineer",
+    "location": "Sunnyvale",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "Apache Spark, ETL, Apache Airflow, Google Cloud Platform",
+    "uri": "https://www.ust.com/jobs/10000010024",
+    "matched_features": [
+      "Python",
+      "Java / Spring Boot",
+      "Apache Kafka",
+      "REST APIs",
+      "Azure Data Factory"
+    ]
+  },
+  {
+    "score": 55,
+    "job_id": "66964",
+    "title": "Application Engineer (Microsoft & Java Technologies)",
+    "location": "Atlanta",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": ".NET, Application Migration, Splunk, Apache Kafka, C#, JavaScript, React",
+    "uri": "https://www.ust.com/jobs/10000009544",
+    "matched_features": [
+      "Node.js / TypeScript / NestJS",
+      "Java / Spring Boot",
+      "Apache Kafka",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 40,
+    "job_id": "66882",
+    "title": "Senior Java Engineer",
+    "location": "Virginia",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "12+ years of hands-on experience",
+      "6+ years of hands-on experience"
+    ],
+    "skills": "Spring Boot, Microservices, Java, Distributed Systems",
+    "uri": "https://www.ust.com/jobs/10000009520",
+    "matched_features": [
+      "Java / Spring Boot",
+      "Apache Kafka",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 40,
+    "job_id": "66883",
+    "title": "Senior Java Engineer",
+    "location": "Bentonville",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "12+ years of hands-on experience",
+      "6+ years of hands-on experience"
+    ],
+    "skills": "Microservices, Spring Boot, Apache Kafka, Distributed Systems",
+    "uri": "https://www.ust.com/jobs/10000009519",
+    "matched_features": [
+      "Java / Spring Boot",
+      "Apache Kafka",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 70,
+    "job_id": "66937",
+    "title": "Software Solution Architect",
+    "location": "Irvine",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "8+ years of experience"
+    ],
+    "skills": "Agentic AI, AWS, MLOps, Python, LLMs, Prompt Engineering, Solutioning, CI/CD",
+    "uri": "https://www.ust.com/jobs/10000009631",
+    "matched_features": [
+      "Agentic AI / Multi-Agent",
+      "LLMs / GenAI",
+      "RAG",
+      "Python",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 110,
+    "job_id": "66667",
+    "title": "Forward Deployed Engineer (FDE)",
+    "location": "Seattle",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "At least 5 Years of"
+    ],
+    "skills": "Agentic AI, Python, Workflow Automation, Claude",
+    "uri": "https://www.ust.com/jobs/10000007926",
+    "matched_features": [
+      "LangChain",
+      "Agentic AI / Multi-Agent",
+      "Claude / Anthropic",
+      "LLMs / GenAI",
+      "Python",
+      "Java / Spring Boot",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 85,
+    "job_id": "66812",
+    "title": "Junior Full Stack Developer (Data CoE)",
+    "location": "Frisco",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "AI Coding Agents, AI Mentor Studio, AI FinOps",
+    "uri": "https://www.ust.com/jobs/10000009287",
+    "matched_features": [
+      "RAG",
+      "AI Coding Agents",
+      "Python",
+      "Node.js / TypeScript / NestJS",
+      "Java / Spring Boot",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 65,
+    "job_id": "66813",
+    "title": "Junior Full Stack Developer (Data CoE)",
+    "location": "Bellevue",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "AI Asset Inventory, AI FinOps, AI Governance",
+    "uri": "https://www.ust.com/jobs/10000009288",
+    "matched_features": [
+      "RAG",
+      "Python",
+      "Node.js / TypeScript / NestJS",
+      "Java / Spring Boot",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 85,
+    "job_id": "66811",
+    "title": "Junior Full Stack Developer (Data CoE)",
+    "location": "Atlanta",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "AI Coding Agents, AI FinOps, AI Governance",
+    "uri": "https://www.ust.com/jobs/10000009285",
+    "matched_features": [
+      "RAG",
+      "AI Coding Agents",
+      "Python",
+      "Node.js / TypeScript / NestJS",
+      "Java / Spring Boot",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 65,
+    "job_id": "65496",
+    "title": "Junior Full Stack Developer",
+    "location": "Frisco",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "Java, Microsoft Azure, Python",
+    "uri": "https://www.ust.com/jobs/10000006817",
+    "matched_features": [
+      "RAG",
+      "Python",
+      "Node.js / TypeScript / NestJS",
+      "Java / Spring Boot",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 65,
+    "job_id": "65658",
+    "title": "Junior Full Stack Developer (Data CoE)",
+    "location": "Bellevue",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "Data Engineering, Azure AI Search, Azure App Service",
+    "uri": "https://www.ust.com/jobs/10000007143",
+    "matched_features": [
+      "RAG",
+      "Python",
+      "Node.js / TypeScript / NestJS",
+      "Java / Spring Boot",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 40,
+    "job_id": "66859",
+    "title": "Senior Java Developer",
+    "location": "Chicago",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "Java, Spring Boot, Spring, AWS, Spring Security, OAuth 2.0, REST, Amazon EC2, Amazon S3, AWS Lambda, Hibernate",
+    "uri": "https://www.ust.com/jobs/10000009376",
+    "matched_features": [
+      "Java / Spring Boot",
+      "Apache Kafka",
+      "OAuth 2.0",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 40,
+    "job_id": "61907",
+    "title": "Java Backend Engineer",
+    "location": "Sunnyvale",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "3-4 years of hands-on experience"
+    ],
+    "skills": "Java, Design Patterns, Microservices, Apache Kafka, Object-Oriented Programming, Spring Boot, SQL, NoSQL, Microsoft Azure",
+    "uri": "https://www.ust.com/jobs/10000000323",
+    "matched_features": [
+      "Java / Spring Boot",
+      "Apache Kafka",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 70,
+    "job_id": "65911",
+    "title": "AI Developer",
+    "location": "Chicago",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "Agentic AI, AgentCore, Python, AWS, Multi-Agent Systems, LLMs, Databricks, API Development",
+    "uri": "https://www.ust.com/jobs/10000007597",
+    "matched_features": [
+      "Agentic AI / Multi-Agent",
+      "LLMs / GenAI",
+      "RAG",
+      "Python",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 85,
+    "job_id": "66406",
+    "title": "Full Stack Developer",
+    "location": "Chicago",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "React, REST, AWS, Python, Amazon ECS, AWS Secrets Manager, AWS Lambda, AWS IAM, Express.js, FastAPI, OAuth 2.0",
+    "uri": "https://www.ust.com/jobs/10000008541",
+    "matched_features": [
+      "FastAPI",
+      "Python",
+      "Node.js / TypeScript / NestJS",
+      "Java / Spring Boot",
+      "Microservices",
+      "OAuth 2.0",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 40,
+    "job_id": "66469",
+    "title": "Senior Java Developer",
+    "location": "Bentonville",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "7-10+ years of hands-on experience",
+      "7+ years of experience"
+    ],
+    "skills": "Spring Boot, Java, Microservices, SQL, Hibernate, Jenkins, Docker, CI/CD",
+    "uri": "https://www.ust.com/jobs/10000008699",
+    "matched_features": [
+      "Java / Spring Boot",
+      "Apache Kafka",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 150,
+    "job_id": "66015",
+    "title": "Generative AI Engineer",
+    "location": "Bentonville",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "6+ years of experience"
+    ],
+    "skills": "Agentic AI, Python, CI/CD, Generative AI, Issue Analysis, Agentic AI Testing, LLMs, SQL",
+    "uri": "https://www.ust.com/jobs/10000007890",
+    "matched_features": [
+      "MCP (Model Context Protocol)",
+      "LangGraph",
+      "LangChain",
+      "Agentic AI / Multi-Agent",
+      "LLMs / GenAI",
+      "Python",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 70,
+    "job_id": "62364",
+    "title": "Data Engineer",
+    "location": "Bentonville",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "6+ years of experience",
+      "6+ years of experience",
+      "4+ years of experience"
+    ],
+    "skills": "BigQuery, Apache Airflow, Apache Spark, Data Modeling, Apache Kafka, Data Validation, ETL, Google Cloud Platform, Google Cloud Storage, Java, SQL",
+    "uri": "https://www.ust.com/jobs/10000001232",
+    "matched_features": [
+      "RAG",
+      "Python",
+      "Java / Spring Boot",
+      "Apache Kafka",
+      "REST APIs",
+      "Azure Data Factory"
+    ]
+  },
+  {
+    "score": 45,
+    "job_id": "65912",
+    "title": "Machine Learning Engineer",
+    "location": "Chicago",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "Machine Learning Engineering, Python, Feature Store, PyTorch, Databricks, Healthcare Systems, MLOps, Scikit-learn",
+    "uri": "https://www.ust.com/jobs/10000007603",
+    "matched_features": [
+      "Agentic AI / Multi-Agent",
+      "Python",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 65,
+    "job_id": "65857",
+    "title": "Senior DataOps AWS Support Engineer",
+    "location": "San Antonio",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "5+ years of experience"
+    ],
+    "skills": "AWS, FastAPI, Apache Kafka, Databricks",
+    "uri": "https://www.ust.com/jobs/10000007477",
+    "matched_features": [
+      "FastAPI",
+      "RAG",
+      "Python",
+      "Apache Kafka",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 40,
+    "job_id": "61906",
+    "title": "Java Backend Engineer",
+    "location": "Sunnyvale",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "3-4 years of hands-on experience"
+    ],
+    "skills": "Apache Kafka, Microservices, Design Patterns, Object-Oriented Programming, Azure Cosmos DB, Microsoft Azure, NoSQL, Spring Boot, SQL",
+    "uri": "https://www.ust.com/jobs/10000000322",
+    "matched_features": [
+      "Java / Spring Boot",
+      "Apache Kafka",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 190,
+    "job_id": "65032",
+    "title": "AI Agent & MCP Integration Engineer",
+    "location": "Plano",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "Model Context Protocol, OData, REST, Agentic AI, SAP BTP, LangChain, LangGraph, OAuth 2.0, Generative AI, LLMs, JSON",
+    "uri": "https://www.ust.com/jobs/10000005805",
+    "matched_features": [
+      "MCP (Model Context Protocol)",
+      "LangGraph",
+      "LangChain",
+      "Agentic AI / Multi-Agent",
+      "Claude / Anthropic",
+      "LLMs / GenAI",
+      "Python",
+      "Node.js / TypeScript / NestJS",
+      "OAuth 2.0",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 40,
+    "job_id": "65501",
+    "title": "Core Java Developer",
+    "location": "Bentonville",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "Connexus, Spring Boot, Java, Retail Solutions, ETL, React, Hadoop, Production Support, CI/CD, SQL, Microservices",
+    "uri": "https://www.ust.com/jobs/10000006750",
+    "matched_features": [
+      "LLMs / GenAI",
+      "Java / Spring Boot",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 40,
+    "job_id": "63725",
+    "title": "Frontend React Engineer",
+    "location": "Bentonville",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "5- 8 years of experience"
+    ],
+    "skills": "JavaScript, Microservices, Node.js, React, Grafana, Microsoft Azure, Redux, REST",
+    "uri": "https://www.ust.com/jobs/10000003890",
+    "matched_features": [
+      "Node.js / TypeScript / NestJS",
+      "Java / Spring Boot",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 160,
+    "job_id": "64366",
+    "title": "Agentic AI / Multi-Agent Systems Engineer",
+    "location": "Oregon",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "Agentic AI, Linux Kernel, OpenVINO, LangChain, RAG, Kubernetes",
+    "uri": "https://www.ust.com/jobs/10000005046",
+    "matched_features": [
+      "MCP (Model Context Protocol)",
+      "LangGraph",
+      "LangChain",
+      "Agentic AI / Multi-Agent",
+      "LLMs / GenAI",
+      "RAG",
+      "Python",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 190,
+    "job_id": "65128",
+    "title": "ML Engineer I",
+    "location": "Bentonville",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "8-10 years of experience"
+    ],
+    "skills": "FastAPI, LangChain, LangGraph, Agentic AI",
+    "uri": "https://www.ust.com/jobs/10000006179",
+    "matched_features": [
+      "MCP (Model Context Protocol)",
+      "LangGraph",
+      "LangChain",
+      "Agentic AI / Multi-Agent",
+      "FastAPI",
+      "LLMs / GenAI",
+      "RAG",
+      "Python",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 45,
+    "job_id": "64752",
+    "title": "Lead Data Engineer",
+    "location": "Chicago",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "At least 2 years"
+    ],
+    "skills": "Databricks, Python, AWS, FHIR, Apache Airflow",
+    "uri": "https://www.ust.com/jobs/10000005258",
+    "matched_features": [
+      "LLMs / GenAI",
+      "RAG",
+      "Python",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 125,
+    "job_id": "63392",
+    "title": "AI Engineer",
+    "location": "Chicago",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "1-2 years of hands-on experience"
+    ],
+    "skills": "Agentic AI, Generative AI, Python, Amazon Bedrock",
+    "uri": "https://www.ust.com/jobs/10000003143",
+    "matched_features": [
+      "LangGraph",
+      "LangChain",
+      "Agentic AI / Multi-Agent",
+      "LLMs / GenAI",
+      "RAG",
+      "Python",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 55,
+    "job_id": "64011",
+    "title": "QA Engineer - Playwright Automation",
+    "location": "Bentonville",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "Playwright, Test Automation, Defect Tracking, End-to-End Testing, Postman, Database Testing, BigQuery, SQL",
+    "uri": "https://www.ust.com/jobs/10000004328",
+    "matched_features": [
+      "RAG",
+      "Node.js / TypeScript / NestJS",
+      "Java / Spring Boot",
+      "Apache Kafka",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 100,
+    "job_id": "63599",
+    "title": "AI/ML Engineer",
+    "location": "Aliso Viejo",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "Agentic AI, Generative AI, LLMs, NLP, Machine Learning, Prompt Engineering, Python, RAG, REST",
+    "uri": "https://www.ust.com/jobs/10000003355",
+    "matched_features": [
+      "Agentic AI / Multi-Agent",
+      "FastAPI",
+      "LLMs / GenAI",
+      "RAG",
+      "Python",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 45,
+    "job_id": "58018",
+    "title": "Principal AI Solutions Architect \u2013 Intelligent Automation",
+    "location": "CALIFORNIA",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "At least 10 years"
+    ],
+    "skills": "machine learning,genai,intelligent automation,ai/ml,",
+    "uri": "https://www.ust.com/jobs/6750248968",
+    "matched_features": [
+      "Agentic AI / Multi-Agent",
+      "LLMs / GenAI",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 40,
+    "job_id": "60619",
+    "title": "Java Backend Engineer",
+    "location": "SUNNYVALE",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "3-4 years of hands-on experience"
+    ],
+    "skills": "java,spring boot,kafka,sql,nosql,kubernetes,microservices architecture",
+    "uri": "https://www.ust.com/jobs/5036000514",
+    "matched_features": [
+      "Java / Spring Boot",
+      "Apache Kafka",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 40,
+    "job_id": "60618",
+    "title": "Java Backend Engineer",
+    "location": "SUNNYVALE",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "3-4 years of hands-on experience"
+    ],
+    "skills": "java,kubernetes,spring boot,kafka connect,sql,nosql,rest api,",
+    "uri": "https://www.ust.com/jobs/5938178010",
+    "matched_features": [
+      "Java / Spring Boot",
+      "Apache Kafka",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 65,
+    "job_id": "62701",
+    "title": "Junior Full Stack Developer (Data CoE)",
+    "location": "New Jersey",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "Java, Microsoft Azure, Python",
+    "uri": "https://www.ust.com/jobs/10000001971",
+    "matched_features": [
+      "RAG",
+      "Python",
+      "Node.js / TypeScript / NestJS",
+      "Java / Spring Boot",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 40,
+    "job_id": "63101",
+    "title": "Senior Java Engineer",
+    "location": "Bentonville",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "10+ years of hands-on experience",
+      "6+ years of experience"
+    ],
+    "skills": "Apache Kafka, Java, Microservices, Spring Boot, Apache Kafka, Java, Microservices, Docker",
+    "uri": "https://www.ust.com/jobs/10000002630",
+    "matched_features": [
+      "Java / Spring Boot",
+      "Apache Kafka",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 40,
+    "job_id": "63192",
+    "title": "Senior Camunda Java Engineer",
+    "location": "Bentonville",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "10+ years of hands-on experience",
+      "6+ years of hands-on experience"
+    ],
+    "skills": "Java, Camunda, Microservices, Apache Kafka",
+    "uri": "https://www.ust.com/jobs/10000002736",
+    "matched_features": [
+      "Java / Spring Boot",
+      "Apache Kafka",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 125,
+    "job_id": "63393",
+    "title": "Lead AI Developer",
+    "location": "Chicago",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [
+      "1-2 years of hands-on experience"
+    ],
+    "skills": "Agentic AI, Generative AI, Python, Amazon Bedrock",
+    "uri": "https://www.ust.com/jobs/10000003140",
+    "matched_features": [
+      "LangGraph",
+      "LangChain",
+      "Agentic AI / Multi-Agent",
+      "LLMs / GenAI",
+      "RAG",
+      "Python",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 160,
+    "job_id": "63405",
+    "title": "Machine Learning Engineer",
+    "location": "Oregon",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "Agentic AI, Python, Linux, MCP3, RAG, Kubernetes",
+    "uri": "https://www.ust.com/jobs/10000003317",
+    "matched_features": [
+      "MCP (Model Context Protocol)",
+      "LangGraph",
+      "LangChain",
+      "Agentic AI / Multi-Agent",
+      "LLMs / GenAI",
+      "RAG",
+      "Python",
+      "REST APIs"
+    ]
+  },
+  {
+    "score": 60,
+    "job_id": "63470",
+    "title": "MLOps Engineer",
+    "location": "Chicago",
+    "exprangeinyears": "",
+    "min_months": "",
+    "max_months": "",
+    "yoe_in_text": [],
+    "skills": "AWS Step Functions, Amazon SageMaker, MLOps, DevSecOps, AI Governance, Observability, Python",
+    "uri": "https://www.ust.com/jobs/10000003334",
+    "matched_features": [
+      "LLMs / GenAI",
+      "RAG",
+      "Python",
+      "Apache Kafka",
+      "REST APIs"
+    ]
+  }
+]

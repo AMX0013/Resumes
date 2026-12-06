@@ -42,23 +42,78 @@ def _request(method: str, path: str, timeout: float) -> object:
     return json.loads(body) if body else None
 
 
-def fetch_code(since: float, company: str = "", length: int = 8, alphanumeric: bool = True, timeout: float = 150) -> str | None:
-    """Wait for a code that arrived after `since` and matches the company, then claim it.
+NEXT_CODE = (
+    "query NextCode($company: String, $provider: String, $length: Int!, $alnum: Boolean!, $since: Int, $wait: Int) {"
+    " next_verification_code(company: $company, provider: $provider, length: $length, alnum: $alnum, since: $since, wait: $wait) { id } }"
+)
 
-    Returns the code, or None when none arrives within the wait. Raises OtpUnavailable when the service cannot be reached.
-    The code's value is returned to the caller and is never printed or recorded here.
+
+def _next_code_id(query: dict, timeout: float) -> int | None:
+    """The id of the next matching code, or None when none arrived in time.
+
+    Asks the GraphQL endpoint. A service built before the endpoint answers 404 or 405, and the wait then goes to the route it
+    replaced, so codes keep arriving under that service until it is restarted on this build. That route answers 404 when no
+    code arrived, which the caller reads as a timeout.
+    """
+    variables = {
+        "length": query["length"],
+        "alnum": query["alnum"],
+        "since": query["since"],
+        "wait": query["wait"],
+        "company": query.get("company"),
+        "provider": query.get("provider"),
+    }
+    body = json.dumps({"query": NEXT_CODE, "variables": variables}).encode("utf-8")
+    headers = outgoing_headers({"accept": "application/json", "content-type": "application/json"})
+    request = Request(BASE + "/api/v1/graphql", data=body, method="POST", headers=headers)
+    try:
+        with urlopen(request, timeout=timeout) as response:
+            reply = json.loads(response.read() or b"{}")
+    except HTTPError as error:
+        if error.code not in (404, 405):
+            raise
+        legacy = {**query, "alnum": str(query["alnum"]).lower()}
+        found = _request("GET", "/api/v1/verification-codes/next?" + urlencode(legacy), timeout=timeout)
+        return int(found["id"])
+    if reply.get("errors"):
+        raise OtpUnavailable(f"job-apply refused the code query: {reply['errors'][0].get('message', 'no message given')}")
+    found = (reply.get("data") or {}).get("next_verification_code")
+    return int(found["id"]) if found and found.get("id") is not None else None
+
+
+def fetch_code(
+    since: float,
+    company: str = "",
+    length: int = 8,
+    alphanumeric: bool = True,
+    timeout: float = 150,
+    provider: str = "",
+) -> str | None:
+    """Wait for a code that arrived after `since` for this company and provider, then claim it.
+
+    The service matches the code by its company key and provider, so two applications running at once cannot take each
+    other's codes. Returns the code, or None when none arrives within the wait. Raises OtpUnavailable when the service
+    cannot be reached. The code's value is returned to the caller and is never printed or recorded here.
     """
     wait = min(int(timeout), 120)
-    query = {"length": length, "alnum": str(alphanumeric).lower(), "since": int(since), "wait": wait}
+    query = {"length": length, "alnum": alphanumeric, "since": int(since), "wait": wait}
     if company:
         query["company"] = company
-    attributes = {"otp.company": company, "otp.length": length, "otp.alnum": alphanumeric, "otp.wait_seconds": wait}
+    if provider:
+        query["provider"] = provider
+    attributes = {
+        "otp.company": company,
+        "otp.provider": provider,
+        "otp.length": length,
+        "otp.alnum": alphanumeric,
+        "otp.wait_seconds": wait,
+    }
     with tracer().start_as_current_span("otp.fetch", attributes=attributes) as span:
         started = time.monotonic()
         outcome = "claimed"
         try:
             try:
-                found = _request("GET", "/api/v1/verification-codes/next?" + urlencode(query), timeout=timeout + 10)
+                found_id = _next_code_id(query, timeout=timeout + 10)
             except HTTPError as error:
                 if error.code == 404:
                     outcome = "timeout"
@@ -66,8 +121,11 @@ def fetch_code(since: float, company: str = "", length: int = 8, alphanumeric: b
                 raise OtpUnavailable(f"job-apply answered {error.code} while waiting for a code") from error
             except URLError as error:
                 raise OtpUnavailable(f"job-apply is not reachable at {BASE}: {error.reason}") from error
+            if found_id is None:
+                outcome = "timeout"
+                return None
             try:
-                claimed = _request("POST", f"/api/v1/verification-codes/{found['id']}/claim", timeout=30)
+                claimed = _request("POST", f"/api/v1/verification-codes/{found_id}/claim", timeout=30)
             except HTTPError as error:
                 if error.code == 409:
                     outcome = "claimed_elsewhere"

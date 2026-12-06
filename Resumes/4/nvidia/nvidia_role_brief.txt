@@ -1,0 +1,130 @@
+NVIDIA AGENTIC ENGINEERING (DEEP LEARNING FRAMEWORK GROUP): TRACEABILITY AUDIT (rebuilt from the base PDF)
+========================================================================================================
+
+SOURCE OF TRUTH: Resumes\4\base\AmudheswaranResume26.pdf (2 pages). Per instruction, no amd\ copy is used.
+BASE HTML CHECK: Resumes\4\base\AmudheswaranResume26.html matches the PDF text. All 21 bullets were found verbatim in the PDF text (pypdf extraction). The NVIDIA resume was built from the base HTML, so its base wording is identical to the PDF.
+POSTING: Resumes\4\nvidia\nvidia_role_posting.txt. All posting quotes below are copied exactly.
+RESUME: Resumes\4\nvidia\AmudheswaranResume26_NVIDIA.html and .pdf (2 pages).
+
+WHAT CHANGED
+- Base wording kept: all 21 bullets, all dates, the "3+ years" summary, the Stealth (Siayn) Founder role, the skills rows, and the "Relevant Coursework" line. Nothing removed. No base bullet is proposed for cutting, since the document fits in 2 pages.
+- Added inside existing sections:
+  - Technical Skills: one row, "GPU & Evaluation" (AMD RX 7900 XTX, ROCm/HIP).
+  - Professional Experience, Terralogic article: the cross-team TODO placeholder (kept).
+  - Professional Experience: two personal-project articles, "ROCm/HIP Bring-Up on AMD RX 7900 XTX (gfx1100)" (6 bullets) and "ML Systems Lab" (6 bullets).
+  - Education: "Coursework: reinforcement learning" (user statement; no course title or term given).
+- Lint: 1 issue, in a base bullet (Deloitte, bullet 2, 136 characters, below the 150 minimum). Its wording is kept as the user wrote it. All added bullets pass.
+
+UPDATE 2026-10-15
+- Two user-confirmed bullets added to the Terralogic (Blazeup.ai) role (rows above). Base bullets unchanged (21 of 21 verbatim).
+- Page count: 2.
+- Lint: 3 issues. Two are the new user bullets (121 and 138 characters); the third is the base Deloitte bullet 2 (136 characters). The earlier '1 issue' statement is superseded.
+- No cuts were needed; no base bullet was cut.
+
+PROJECT REWRITE (2026-10-15): the two project articles now carry the new headers and sublines. The six earlier project bullets and their audit rows were removed. Six new bullets are audited below. Project bullets pass the 150 to 330 range and the rotation check. Remaining lint issues are outside the projects: the two user bullets (121 and 138 characters) and base Deloitte bullet 2 (136 characters).
+
+UPDATE 2026-10-16 (restructure): projects moved from Professional Experience into a PROJECTS section after Professional Experience and before Education. None added to the Siayn role. Two course-project entries added from USER STATEMENTS (2026-10-16). Lint: 3 issues, all pre-existing (two user bullets, 121 and 138 characters; base Deloitte bullet 2, 136 characters). New project bullets are within 150 to 330.
+
+PDF PAGE AND BULLET NUMBERING
+Page 1: Stealth role (bullet 0), Terralogic bullets 1 to 15, JerseySTEM bullet 1.
+Page 2: JerseySTEM bullets 2 and 3, Deloitte bullets 1 and 2, Education.
+
+BASE CLAIMS FLAGGED: NO SOURCE IN OUR RECORDS (text left unchanged; please confirm)
+F1. "Cut model inference latency by 65% across agentic developer tooling by deploying prefix caching on GKE GPU node pools, reusing computed state for shared tool-schema prompts." PDF page 1, Terralogic bullet 11. Records: not in the canonical file (Resumes\Original_DoNotModify\OldAmudheswaranResume26Q4.html) and not in the lab or ROCm records. The 65% figure appears only in tailored drafts (Resumes\6\..., Resumes\7\...) and in artisan and formationbio stories, and there it is attributed to AWS EKS GPU node pools, not GKE. Please confirm the figure and the platform.
+F2. "Founder — Stealth (Siayn) Sep 2026 – Present". PDF page 1, role header. The Siayn repository's first commit is dated 2026-10-01 ("feat: initial commit for Siayn"). Our records contain no Sep 2026 start date. Please confirm the start date. The "Founder" title is not in the canonical file either.
+
+OTHER BASE CLAIMS WITH NO PRIMARY-RECORD SOURCE (kept unchanged; please confirm)
+- PDF p.1, Terralogic bullet 2: "Built an embedded System 1 classifier model in Blazey..." Not in the canonical file.
+- PDF p.1, Terralogic bullet 3: "Built the workflow engine..." Not in the canonical file.
+- PDF p.1, Terralogic bullet 1: "...with agent actions run under the requesting user's RBAC permissions." Not in the canonical file.
+- PDF p.1, Terralogic bullet 4: "...and demoed them in the sales demo that won the first enterprise customer." The canonical file says "Brought in first enterprise customer" (line 314) and does not mention a demo.
+- PDF p.1, Terralogic bullet 6: Redis-backed leaky bucket and per-tenant seat quotas. Appears only in resume drafts, scratch scripts and the skill file (broad search). No primary record.
+- PDF p.1, Terralogic bullets 8 and 9: payment gateway with a two-phase-commit simulation; MFA (TOTP) via Auth0. Appears only in resume drafts, scratch scripts and the skill file (broad search). Not in the canonical file; no primary record.
+- PDF p.1, Terralogic bullet 13: distributed Redis locks with optimistic version checks. Not in the canonical file.
+- PDF p.1, Terralogic bullet 14: in-app AuditTrail module supporting SOC2 evidence. Appears only in resume drafts, scratch scripts and the skill file (broad search). No primary record.
+- PDF p.2, JerseySTEM bullet 3: HR management suite across "150+ people". Not in the canonical file (the canonical JerseySTEM entry has two bullets, neither an HR suite).
+- PDF p.1, Stealth bullet 0: "sandboxed browser use and learning from user behavior." Not verified against the Siayn repository.
+
+SEARCH SCOPE NOTE (broad search, all Github folders): the AuditTrail, leaky-bucket and seat-quota phrases appear in resume drafts (career-ops, campfire, base, nvidia), scratch scripts and the skill file. One code match is a YC_Sim landing page, an unrelated project; it is not evidence of Terralogic work. The flags above stand.
+
+CONSISTENT WITH THE CANONICAL FILE (no flag)
+Terralogic title and dates; Blazey harness (LangGraph, FastAPI, reflection loops, token budgeting, MongoDB vector memory); connectors SDKs (ServiceNow, QuickBooks, Google Workspace, Salesforce, Zendesk, Outlook 365, Slack, Jira, Stripe); natural-language analytics agent (SQLAlchemy, Pydantic, ClickHouse, Materialized Views); idempotent Kafka wrapper; core SaaS backend with US payroll (CheckHQ); JerseySTEM SRE 50% and AI orchestration; Deloitte 2.5x and Azure Data Factory and Azure DevOps; Kubernetes (GKE) as "AKS/GKE" in the canonical skills; Debezium CDC (sub-second replication, canonical).
+
+CONTRADICTIONS AND DIFFERENCES (kept visible; text left unchanged)
+C1. Years: base summary "3+ years" (PDF p.1); canonical file, line 276, "4 years"; posting: "5+ years of experience." "3+" is not a direct contradiction of "4", so the base wording is kept. "5+" is not used anywhere on the resume.
+C2. Education: the base has no graduation date; the canonical file has "Graduated Feb 2024". Left as the base has it.
+
+TRACEABILITY AUDIT
+Resume location | Tailored bullet (short form) | Cited posting text | Rationale
+
+Professional Experience, Stealth (Siayn), PDF p.1 | Founder role; Rust agent harness with workflow builder and runtime (base wording) | "Track record of shipping complex projects with minimal direction, including raising challenges or syncing at the right moments" | Flag F2 (start date). Description not verified against the Siayn repository.
+Professional Experience, Terralogic, PDF p.1, bullet 1 | Built Blazey: multi-step agent harness on LangGraph and FastAPI; reflection loops; token budgeting; multi-tenant MongoDB vector memory; RBAC | "Multi-agent orchestration frameworks (e.g., LangChain, LangGraph) or LLM-based workflow automation" | LangGraph evidenced (canonical). Single harness, not multi-agent (gap 9). RBAC: flag C-list.
+Professional Experience, Terralogic, PDF p.1, bullet 2 | Embedded System 1 classifier model in Blazey | "Multi-agent orchestration frameworks (e.g., LangChain, LangGraph) or LLM-based workflow automation" | No primary-record source (flagged).
+Professional Experience, Terralogic, PDF p.1, bullet 3 | Workflow engine across internal and external connector APIs | "Multi-agent orchestration frameworks (e.g., LangChain, LangGraph) or LLM-based workflow automation" | No primary-record source (flagged).
+Professional Experience, Terralogic, PDF p.1, bullet 4 | In-house CRM and outreach; ticket modules; "demoed them in the sales demo that won the first enterprise customer" | "Experience building tools or systems shaped by direct partnership with internal customer or user teams" | Canonical line 314 supports the first enterprise customer. The demo wording is not in the canonical file (flagged).
+Professional Experience, Terralogic, PDF p.1, bullet 5 | Connector SDKs and APIs for ServiceNow and others; exposed as MCP tools; webhook-based async processing | "Track record of building internal tools or frameworks that force-multiply engineering teams" | Canonical file (connector SDKs). Evidenced.
+Professional Experience, Terralogic, PDF p.1, bullet 6 | Redis-backed leaky bucket rate limits; per-tenant seat quotas | No posting line applies. | No primary-record source (flagged).
+Professional Experience, Terralogic, PDF p.1, bullet 7 | Natural-language analytics agent: ClickHouse SQL; auto-provisioned schemas and Materialized Views | "Code generation systems or domain-specific languages (DSLs)" | Canonical file. Natural-language-to-SQL code generation, not DSL design (gap 5).
+Professional Experience, Terralogic, PDF p.1, bullet 8 | Payment gateway on Stripe; idempotency keys; two-phase-commit simulation | No posting line applies. | No primary-record source (flagged).
+Professional Experience, Terralogic, PDF p.1, bullet 9 | MFA (TOTP) via Auth0 challenge-verify handshakes | No posting line applies. | No primary-record source (flagged).
+Professional Experience, Terralogic, PDF p.1, bullet 10 | Idempotent Kafka wrapper; transactional outbox; receipt logs; OpenTelemetry; GCP Cloud Monitor | "Track record of building internal tools or frameworks that force-multiply engineering teams" | Canonical file. Evidenced.
+Professional Experience, Terralogic, PDF p.1, bullet 11 | "Cut model inference latency by 65%... on GKE GPU node pools" | "Hardware-aware performance optimization for deep learning workloads" | Flag F1. No source in our records. The posting line is a partial match at most.
+Professional Experience, Terralogic, PDF p.1, bullet 12 | Debezium, Kafka and Flink CDC; micro-batched ClickHouse inserts; trace CausationIds | "Track record of shipping complex projects with minimal direction, including raising challenges or syncing at the right moments" | Canonical file (CDC, sub-second replication). The micro-batch and "small-part fragmentation" wording is from the skill's story bank, not the canonical file; kept as the base wording.
+Professional Experience, Terralogic, PDF p.1, bullet 13 | Distributed Redis locks; optimistic version checks on financial records | No posting line applies. | No primary-record source in the canonical file (flagged).
+Professional Experience, Terralogic, PDF p.1, bullet 14 | In-app AuditTrail module (NestJS, MongoDB); SOC2 evidence | No posting line applies. | Tailored drafts only (flagged).
+Professional Experience, Terralogic, PDF p.1, bullet 15 | Core SaaS backend (NestJS, TypeScript, MongoDB, OAuth2); US payroll flows; CheckHQ; Kafka consumers | "Track record of shipping complex projects with minimal direction, including raising challenges or syncing at the right moments" | Canonical file (core SaaS backend, payroll, CheckHQ). Shipped production work. "Minimal direction" not documented (gap 12).
+Professional Experience, Terralogic, TODO line | Cross-team collaboration example | "Demonstrated ability to thrive in ambiguous, self-directed environments while remaining humble: communicating with clarity, actively listening, and finding ground truth" | No source evidence. Placeholder left. REMOVED 2026-10-15 at the user's request; the confirmed HR and client bullets cover the gap.
+Professional Experience, Terralogic (Blazeup.ai), user bullet A (added 2026-10-15) | "Partnered with HR to define and refine UX flows for the employee onboarding, offboarding, US payroll and expense modules." | "Experience building tools or systems shaped by direct partnership with internal customer or user teams" | USER STATEMENT, 2026-10-15. USER-CONFIRMED, NOT FILE-VERIFIED. Module list cross-checked to Resumes\6\baton\behavioral_stories.md, Feature 1 situation line (line 34: "...across US payroll, employee onboarding, offboarding, and expense workflows."). No metrics added. Lint: 121 characters, below the 150 minimum; wording kept as the user wrote it.
+Professional Experience, Terralogic (Blazeup.ai), user bullet B (added 2026-10-15) | "Worked with clients to bring their preferred platforms in as connectors, and built custom workflow operator nodes to match their routines." | "Experience building tools or systems shaped by direct partnership with internal customer or user teams" | USER STATEMENT, 2026-10-15. USER-CONFIRMED, NOT FILE-VERIFIED. Connector list cross-checked to the base PDF, page 1, Terralogic bullet 5 (ServiceNow, QuickBooks, Google Workspace, Salesforce, Zendesk, Outlook 365, Slack, Jira, Stripe). No metrics added. Lint: 138 characters, below the 150 minimum; wording kept as the user wrote it.
+Professional Experience, JerseySTEM, PDF p.1, bullet 1 | SRE principles; administrative toil cut by 50%; leadership-team automation | "Track record of building internal tools or frameworks that force-multiply engineering teams" | Canonical file. Automation for the leadership team, not engineering teams. Partial.
+Professional Experience, JerseySTEM, PDF p.2, bullet 2 | Stateful AI orchestration layer (LangGraph, FastAPI, Pydantic) for onboarding and ticket triage | "Multi-agent orchestration frameworks (e.g., LangChain, LangGraph) or LLM-based workflow automation" | Canonical file. LangGraph-based workflow automation evidenced.
+Professional Experience, JerseySTEM, PDF p.2, bullet 3 | HR management suite (TypeScript, Node.js); 150+ people | "Experience building tools or systems shaped by direct partnership with internal customer or user teams" | No primary-record source (flagged).
+Professional Experience, Deloitte, PDF p.2, bullet 1 | Incentive Management System SQL speed-up 2.5x; ADF pipelines; stored procedures | "Hardware-aware performance optimization for deep learning workloads" | Canonical file. Performance work on SQL and ETL, not deep learning or hardware. Weak match.
+Professional Experience, Deloitte, PDF p.2, bullet 2 | ETL to Azure Data Factory; CI/CD in Azure DevOps (base wording; 136 characters) | "We integrate these systems into git-native workflows and CI pipelines so agents can build, test, and iterate against real GPUs." | Canonical file. Azure DevOps CI/CD is documented. Not git-native agent CI and not GPU CI (gap 8). Lint: too short; kept.
+Technical Skills, added row (GPU & Evaluation) | ROCm/HIP on AMD RX 7900 XTX (gfx1100); hipcc builds; SGLang; roofline; torch.profiler (CPU); bootstrap CIs; pass@k; McNemar; Holm | "Working knowledge of GPUs or other highly data-parallel systems" | AMD only. Each item appears in a bullet below.
+PROJECTS section, ROCm/HIP GPU Serving, bullet 1 (moved from Professional Experience 2026-10-16; subline reordered) | Built a gfx1100 build of SGLang's sgl_kernel after a controlled HIP test showed the shipped gfx1151-only kernel segfaults on this RDNA3 card, then passed 9 of 9 RoPE correctness cases against an fp32 reference. | "Working knowledge of GPUs or other highly data-parallel systems" | Source: sglang-rocm\LEARNINGS.md (Root causes 1; Test evidence, 9/9 upstream-rope row) and sglang-rocm\probes\arch_test.sh. AMD hardware only; not CUDA; not NVIDIA.
+PROJECTS section, ROCm/HIP GPU Serving, bullet 2 (moved from Professional Experience 2026-10-16; subline reordered) | Benchmarked batch-1 decode at 9.7 tok/s (95% CI 9.67 to 9.73 at 64-word prompts) against a roofline ceiling of about 101 tok/s from 960 GB/s over 9.51 GB of weights; set graph-captured decode as the next experiment, not yet run. | "Hardware-aware performance optimization for deep learning workloads" | Source: ml-systems-lab\deep_dive_throughput\results\baseline.json (64-word summary: decode_tok_s_median 9.7288; decode_tok_s_ci95 [9.6719, 9.7302]; n_ok 5). Roofline: ml-systems-lab\01_inference_basics\inference_basics.ipynb (960 GB/s; 9.51 GB). Baseline, not an improvement. "graph-captured decode" is intentional and is not a CUDA claim.
+PROJECTS section, ROCm/HIP GPU Serving, bullet 3 (moved from Professional Experience 2026-10-16; subline reordered) | Capped mem-fraction-static at 0.60 after a 21 GB model froze the desktop, leaving about 9.6 GB of VRAM for display and 19,203 KV-cache tokens at load beside the 9.51 GB model. | "Demonstrated projects or work experience using and supporting AI systems" | Sources: sglang-rocm\LEARNINGS.md (Operations: 0.60 leaves about 9.6 GB; 21 GB model caused full system freezes) and sglang-rocm\README.md. 19,203 at load is from the bring-up run this session; LEARNINGS.md shows 22,252 from an earlier boot, not used.
+REMOVED 2026-10-16 (user instruction): Projects, ML Systems Lab, bullet 1 | Built a GRPO toy task with group-relative advantages and a KL penalty; shaped reward reached 0.68 to 0.74 exact match against 0.30 to 0.58 for binary reward across seeds, while a proxy reward climbed to 0.996 with true fraction-correct near 0.1. | "Demonstrated projects or work experience using and supporting AI systems" | Sources: ml-systems-lab\03_rl_grpo\grpo_toy.py (BETA = 0.01 KL coefficient; group-relative advantages) and grpo_toy.ipynb (text lines 609 to 617; output table lines 534 to 536). Toy task.
+REMOVED 2026-10-16 (user instruction): Projects, ML Systems Lab, bullet 2 | Built an evaluation statistics suite with unbiased pass@k exact to about 2e-16, bootstrap CI coverage of 0.9565 on simulated evals, exact McNemar tests, Holm correction, and paired-design power analysis. | "Experience building evaluation or testing harnesses, especially for ML systems or multi-agent workflows" | Sources: ml-systems-lab\06_eval_statistics\eval_stats.ipynb (lines 159 to 160: max diff 2.22e-16; lines 444 to 445: coverage_boot 0.9565; line 351: McNemar; line 625: Holm; line 828: power analysis).
+REMOVED 2026-10-16 (user instruction): Projects, ML Systems Lab, bullet 3 | Built a sharded evaluation runner with content-addressed caching and retries. An injected worker crash was retried, the merged result matched the single-process run, and a rerun executed zero tasks. | "Experience building evaluation or testing harnesses, especially for ML systems or multi-agent workflows" | Sources: ml-systems-lab\08_orchestration\orchestration.ipynb (line 404: "run 2: 0 tasks executed"; line 510: shard_3 worker_crash then ok; line 518: assert merged == ref). "git-native CI" is not claimed (gap 8).
+ROW 2026-10-16 | ML Systems Lab project block removed from the NVIDIA resume (header, subline and three bullets: GRPO, evaluation statistics, sharded evaluation) | Source: user instruction, 2026-10-16 (delete the ML Systems Lab experience for now) | Rows above for those three bullets are marked REMOVED, not deleted. ROCm/HIP project unchanged. Source files under ml-systems-lab\ are not changed.
+PROJECTS section, Deep Reinforcement Learning Algorithms, bullet 1 (added 2026-10-16) | "Recreated DQN, DDQN, Deep SARSA, PPO and A3C agents in PyTorch, benchmarking policies across Gym environments to study stability and sample efficiency." | "Demonstrated projects or work experience using and supporting AI systems" | USER STATEMENT, 2026-10-16 (course project, University at Buffalo CSE 574, Spring 2023). Wording as the user gave it. 151 characters, within the 150 to 330 range. Coursework-level.
+PROJECTS section, Deepfake Detection with Video Motion Amplification, bullet 1 (added 2026-10-16) | "Devised a CUDA/CuPy motion-amplification pipeline that amplified micro-expressions in video frames before the downstream classifiers; each classifier received frames with the motion already amplified." | "Working knowledge of GPUs or other highly data-parallel systems" | USER STATEMENT, 2026-10-16 (course project, Spring 2023). CUDA is coursework-level only. Length fix: the user's sentence was 133 characters, below the minimum, so a restating clause was added. The semicolon replaces a comma for pattern rotation. Now about 205 characters.
+PROJECTS section, Deepfake Detection with Video Motion Amplification, bullet 2 (added 2026-10-16) | "Built an ensemble ResNeXt and Xception model in PyTorch that reached 72% detection accuracy on benchmark deepfake datasets, with explainable cues for QA teams." | "Demonstrated projects or work experience using and supporting AI systems" | USER STATEMENT, 2026-10-16 (course project, Spring 2023). The 72% figure is USER-STATED, not file-verified. No dataset names or result file are in our records. Wording as the user gave it. 159 characters, within range.
+Education, added coursework line | Coursework: reinforcement learning | "MS in Computer Science, Engineering, or equivalent experience" | Coursework is from the user's statement; not in the canonical file. Not industry RL work.
+Education, base (PDF p.2) | MS Computer Science, University at Buffalo, SUNY; Relevant Coursework (base) | "MS in Computer Science, Engineering, or equivalent experience" | Degree evidenced. Base has no graduation date (C2).
+
+GAP LIST (requirements with no evidence, or partial evidence; NOT claimed on the resume)
+1. "5+ years of experience." Not claimed. Base summary says 3+ (C1); canonical says 4. Dates in the canonical file support about 3.8 years of listed employment (Deloitte about 1 year, JerseySTEM about 7 months, Terralogic about 2 years at Oct 2026). Calendar span from Sep 2020 is about 6 years, including the MS period (Oct 2021 to Feb 2024). Please confirm the figure.
+2. CUDA. Coursework-level only: the Deepfake Detection course project (USER STATEMENT, 2026-10-16) uses CUDA/CuPy. No production CUDA work is claimed. CUDA appears in no other bullet and not in the skills list.
+3. NVIDIA GPUs. Not claimed. Posting: "Familiarity with NVIDIA's latest GPUs comes with the territory, since the work targets the teams that support them." The GPU work is on AMD hardware.
+4. Compiler infrastructure, intermediate representations, or program transformation. Not claimed. Posting: "Compiler infrastructure, intermediate representations, or program transformation". The sgl_kernel build edits are not compiler work.
+5. Code generation systems or DSLs. Partial: NL-to-SQL in production (base, PDF p.1 bullet 7) and scripted candidate generation in the lab. No DSL design. No model-driven code generation run.
+6. Autonomous search or optimization over high-dimensional parameter spaces. Not claimed. Posting: "Autonomous search or optimization over high-dimensional parameter spaces." The repair loop is scripted and tries four hand-written candidates.
+7. Closed-loop validation on real hardware. Partial. Build-and-run checks on the AMD card exist (arch test; 9 of 9 RoPE). No agent-driven closed loop runs on a GPU.
+8. Git-native workflows and CI running on real GPUs. Not claimed. Posting: "We integrate these systems into git-native workflows and CI pipelines so agents can build, test, and iterate against real GPUs." Azure DevOps CI/CD (Deloitte) is documented; it is not git-native agent CI and not GPU CI.
+9. Multi-agent orchestration. Partial. Blazey is a single LangGraph harness. No multi-agent run is documented in our records.
+10. Hardware-aware optimization for deep learning workloads. Partial. Roofline analysis and an AMD decode baseline only. No optimization applied yet.
+11. Live-model optimization loop with minimal human intervention. Not claimed. The repair loop has run only with scripted candidates. The live tool-use run (3 of 3 tasks) is a different loop.
+12. Shipping with minimal direction; cross-org sharing of agentic methodology. Partial or not documented.
+13. Mentoring at scale. GAP (kept from earlier variants).
+14. Executive communication at scale. GAP (kept).
+15. Publications, technical blogs, open-source contributions. GAP (kept). The upstream PR was not opened (SelfHosting101\sglang-rocm\LEARNINGS.md, open question 4).
+16. LLM-as-judge; JAX and TensorFlow; live-model code generation. GAP (kept).
+
+CONSTRAINTS CHECK
+- No NVIDIA GPU, compiler, IR or DSL claims in the resume. CUDA appears only in the Deepfake course project (USER STATEMENT, 2026-10-16; coursework-level).
+- "5+" does not appear on the resume.
+- 9.7 tok/s is framed as a baseline ("a baseline at about 9.6% of the ceiling").
+- 19,203 KV-cache tokens at load.
+- RL coursework line present.
+- TODO placeholder present (cross-team collaboration example).
+- The GPU is labeled "AMD RX 7900 XTX (ROCm/HIP)" (also "AMD RX 7900 XTX (gfx1100)" in the project title).
+
+PAGE COUNT AND CUTS
+2 pages. No base bullet is cut. If the user later adds content, the candidate cuts for review would be the lowest-confidence base bullets (F1 and the flagged no-source bullets listed above). None are cut without approval.
+
+PLACEHOLDERS LEFT IN THE RESUME
+1. Cross-team collaboration example: REMOVED 2026-10-15 at the user's request (the amber TODO line in the Terralogic section). The confirmed HR and client bullets cover that gap.
+2. ROCm project end date "Present" (start Oct 2026 from SelfHosting101\sglang-rocm\CHANGELOG.md). Confirm.

@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amudheswaran Sankaranarayanan - Resume</title>
+  <style>
+    /* ==========================================================================
+       ATS-Optimized & Print-Ready Stylesheet (Strict 1-Page Layout)
+       - Deterministic single-column layout for ATS parser accuracy
+       - Standard web-safe typography (Arial / Helvetica)
+       - Semantic HTML5 structure with body-level contact info for parser reliability
+       - Native list bullets (no CSS pseudo-elements or Unicode glyph hacks)
+       - Clean direct hyperlinks without redirect tracking parameters
+       ========================================================================== */
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+      font-size: 8.7pt;
+      line-height: 1.30;
+      color: #111827;
+      background-color: #ffffff;
+      padding: 18px 26px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header Section */
+    .header {
+      border-bottom: 1.4px solid #111827;
+      padding-bottom: 4px;
+      margin-bottom: 6px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 16.5pt;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #111827;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+
+    .title-subheading {
+      font-size: 9.1pt;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 3px;
+    }
+
+    .contact-info {
+      font-size: 8.4pt;
+      color: #4b5563;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .contact-info span {
+      display: inline-block;
+    }
+
+    .separator {
+      color: #9ca3af;
+      user-select: none;
+    }
+
+    /* Section Structure */
+    section {
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-size: 9.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #111827;
+      border-bottom: 1.2px solid #9ca3af;
+      padding-bottom: 1.5px;
+      margin-bottom: 3.5px;
+    }
+
+    .summary-text {
+      font-size: 8.5pt;
+      color: #1f2937;
+      line-height: 1.29;
+      text-align: justify;
+    }
+
+    /* Skills Block */
+    .skills-block {
+      display: flex;
+      flex-direction: column;
+      gap: 2.2px;
+    }
+
+    .skills-item {
+      font-size: 8.3pt;
+      color: #1f2937;
+      line-height: 1.26;
+    }
+
+    .skills-item strong {
+      color: #111827;
+    }
+
+    /* Experience Items */
+    .experience-item {
+      margin-bottom: 5px;
+      page-break-inside: avoid;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+    }
+
+    .job-title-company {
+      font-size: 9.0pt;
+      color: #111827;
+    }
+
+    .role-title {
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .company-name {
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .job-dates {
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .role-summary {
+      font-size: 8.2pt;
+      font-style: italic;
+      color: #4b5563;
+      margin: 1px 0 2.5px 0;
+      line-height: 1.24;
+    }
+
+    /* Bullet Lists */
+    ul.bullet-list {
+      list-style-type: disc;
+      padding-left: 15px;
+      margin-top: 1px;
+    }
+
+    ul.bullet-list li {
+      font-size: 8.4pt;
+      margin-bottom: 2.35px;
+      line-height: 1.28;
+      color: #1f2937;
+      text-align: left;
+    }
+
+    /* Projects / Education */
+    .education-item {
+      margin-bottom: 1.5px;
+      page-break-inside: avoid;
+    }
+
+    .education-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .degree {
+      font-size: 8.9pt;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .school {
+      font-size: 8.9pt;
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .edu-dates {
+      font-size: 8.4pt;
+      font-weight: 600;
+      color: #374151;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .coursework {
+      margin-top: 1.5px;
+      font-size: 8.2pt;
+      color: #374151;
+      line-height: 1.23;
+    }
+
+    .coursework strong {
+      color: #111827;
+    }
+
+    /* Print Optimization (Strict 1-Page Layout) */
+    @media print {
+      body {
+        padding: 0;
+        max-width: 100%;
+        font-size: 8.55pt;
+        line-height: 1.29;
+      }
+
+      .header {
+        margin-bottom: 5.5px;
+        padding-bottom: 3px;
+      }
+
+      h1 {
+        font-size: 16.5pt;
+        margin-bottom: 2px;
+      }
+
+      .title-subheading {
+        font-size: 9.1pt;
+        margin-bottom: 2.5px;
+      }
+
+      .contact-info {
+        font-size: 8.35pt;
+        gap: 6.5px;
+      }
+
+      h2 {
+        font-size: 9.7pt;
+        margin-bottom: 3px;
+        padding-bottom: 1.2px;
+      }
+
+      section {
+        margin-bottom: 6px;
+      }
+
+      .summary-text {
+        font-size: 8.5pt;
+        line-height: 1.29;
+      }
+
+      .skills-block {
+        gap: 2.4px;
+      }
+
+      .skills-item {
+        font-size: 8.3pt;
+        line-height: 1.27;
+      }
+
+      .experience-item {
+        margin-bottom: 5.0px;
+        page-break-inside: avoid;
+      }
+
+      .job-header {
+        margin-bottom: 0.8px;
+      }
+
+      .job-title-company {
+        font-size: 9.0pt;
+      }
+
+      .job-dates {
+        font-size: 8.45pt;
+      }
+
+      .role-summary {
+        font-size: 8.2pt;
+        margin-bottom: 2.2px;
+        line-height: 1.25;
+      }
+
+      ul.bullet-list {
+        padding-left: 14px;
+      }
+
+      ul.bullet-list li {
+        font-size: 8.4pt;
+        margin-bottom: 2.35px;
+        line-height: 1.28;
+      }
+
+      .education-item {
+        margin-bottom: 1px;
+      }
+
+      .degree, .school {
+        font-size: 8.8pt;
+      }
+
+      .edu-dates {
+        font-size: 8.4pt;
+      }
+
+      .coursework {
+        font-size: 8.15pt;
+        line-height: 1.24;
+      }
+
+      @page {
+        size: letter;
+        margin: 0.28in 0.35in 0.25in 0.35in;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HEADER / CONTACT INFO ==================== -->
+  <div class="header">
+    <h1>Amudheswaran Sankaranarayanan</h1>
+    <div class="title-subheading">
+      Software Developer &bull; Distributed Systems, Full-Stack &amp; Agentic AI
+    </div>
+    <div class="contact-info">
+      <span>+1 (716) 936-4552</span>
+      <span class="separator">|</span>
+      <span><a href="mailto:amudheswaran.professional@gmail.com">amudheswaran.professional@gmail.com</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://www.linkedin.com/in/amudheswaran/" target="_blank" rel="noopener noreferrer">linkedin.com/in/amudheswaran</a></span>
+      <span class="separator">|</span>
+      <span><a href="https://github.com/AMX0013" target="_blank" rel="noopener noreferrer">github.com/AMX0013</a></span>
+    </div>
+  </div>
+
+  <!-- ==================== PROFESSIONAL SUMMARY ==================== -->
+  <section id="summary">
+    <h2>Professional Summary</h2>
+    <p class="summary-text">
+      Software Developer and Full-Stack AI Consultant with 4 years of hands-on experience designing complete AI, data, and web applications on Azure and cloud-native stacks. Proven record serving as day-to-day technical contact for enterprise clients (Deloitte/AT&amp;T, Cisco, Blazeup), partnering with distributed delivery teams across time zones, and mentoring team members. Specialized in production LLM harnesses, intuitive React Agent UIs, telemetry auto-triage agents, and scaling team AI-assisted engineering velocity.
+    </p>
+  </section>
+
+  <!-- ==================== TECHNICAL SKILLS ==================== -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-block">
+      <div class="skills-item">
+        <strong>Full-Stack &amp; Web Applications:</strong> React, Next.js, .NET Core, TypeScript, Node.js, Python (FastAPI), NestJS, SQL, Java (Spring Boot), REST APIs, Tailwind CSS
+      </div>
+      <div class="skills-item">
+        <strong>AI &amp; Azure Solutions:</strong> Azure OpenAI Service, LangGraph, LLM Orchestration, Model Evaluation &amp; Monitoring, RAG, MCP Connectors, Vector Memory, Semantic Guardrails
+      </div>
+      <div class="skills-item">
+        <strong>Cloud, Observability &amp; Data:</strong> Azure (Data Factory, DevOps, Azure SQL), Apache Kafka, Apache Flink, ClickHouse OLAP, MongoDB, OpenTelemetry, Redis, Docker, Kubernetes
+      </div>
+      <div class="skills-item">
+        <strong>Consulting &amp; Delivery:</strong> Client Technical Advisory, Distributed Team Delivery, Agile/Scrum, CI/CD Canaries, Code Quality &amp; PR Mentoring, AI-Assisted Workflows
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+  <section id="experience">
+    <h2>Professional Experience</h2>
+
+    <!-- Terralogic Inc (Blazeup.ai) -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Developer</span> &mdash;
+          <span class="company-name">Terralogic Inc</span>
+        </div>
+        <div class="job-dates">Sep 2024 &ndash; Present</div>
+      </div>
+      <p class="role-summary">
+        Directing full-stack AI and platform consulting workstreams across enterprise client engagements (Cisco, Singapore EdTech, and Blazeup.ai).
+      </p>
+      <ul class="bullet-list">
+        <li>Built an auto-triage workflow engine and React builder atop Cisco's observability platform, using MCP to pull trace context for root-cause analysis and trigger Slack triage alerts with automated GitHub code rollbacks.</li>
+        <li>Automated faculty workflows across finances, assets, and enrollment by overhauling legacy backend APIs in .NET Core, paired with a React frontend and LangGraph agent for student intake processing.</li>
+        <li>Built Blazey, the enterprise AI agent harness on Blazeup using LangGraph and Azure OpenAI Service, incorporating dynamic reflection loops and multi-tenant vector memory to cut LLM token costs by 25%.</li>
+        <li>Delivered intuitive React and Next.js analytics dashboards connected to ClickHouse OLAP and MongoDB, allowing enterprise client stakeholders self-service data visualization with sub-100ms query response times.</li>
+        <li>Cut enterprise customer acquisition cycles by designing bespoke CRM and ticketing modules for Blazeup, delivering live technical demos and executive client walkthroughs to close their first contract.</li>
+        <li>Mentored team members on schema versioning, API design, and React state management, establishing PR review standards that eliminated staging regressions across sprint cycles.</li>
+        <li>Built responsible AI evaluation and monitoring pipelines using golden query benchmarks and telemetry hooks, tracking tool-call accuracy and token latency to prevent production model hallucinations.</li>
+        <li>Built a modular connectors repository in TypeScript and NestJS for ServiceNow, Salesforce, and Jira to power automated workflows, allowing the Blazey agent runtime to execute them as MCP tools.</li>
+        <li>Cut boilerplate implementation time for microservice connectors by 40% through integrating Claude coding agents into daily development workflows across Git worktrees, accelerating team delivery.</li>
+        <li>Deployed a real-time CDC pipeline using Debezium, Kafka, and Apache Flink to stream transactional MongoDB events into ClickHouse, tuning dual-batch sink windows to eliminate table part fragmentation.</li>
+      </ul>
+    </article>
+
+    <!-- JerseySTEM -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">JerseySTEM</span>
+        </div>
+        <div class="job-dates">Feb 2024 &ndash; Sep 2024</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Cut administrative backlog by 50% for organizational leaders by building an automated AI ticket triage pipeline using Python, LangGraph, and FastAPI to parse inbound emails into structured Jira tasks.</li>
+        <li>Engineered a responsive volunteer management portal using TypeScript, React, and Node.js, connecting front-end shift schedules to backend databases to streamline operations for 150+ active members.</li>
+      </ul>
+    </article>
+
+    <!-- Deloitte -->
+    <article class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Software Engineer</span> &mdash;
+          <span class="company-name">Deloitte</span>
+        </div>
+        <div class="job-dates">Sep 2020 &ndash; Oct 2021</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Accelerated enterprise SQL calculation runtimes by 2.5x as day-to-day technical contact for AT&amp;T, translating sales compensation rules into optimized Azure Data Factory pipelines across 10M+ records.</li>
+        <li>Deployed automated CI/CD release pipelines via Azure DevOps to migrate legacy workloads onto Azure Data Factory, eliminating scheduled maintenance downtime across distributed enterprise deployments.</li>
+        <li>Prevented message drop-off across 50k+ sales events/min by delivering a Java microservice with Kafka and AWS SQS message queues in partnership with distributed delivery teams across global time zones.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ==================== TECHNICAL PROJECTS ==================== -->
+  <section id="projects">
+    <h2>Technical Projects</h2>
+    <div class="experience-item">
+      <div class="job-header">
+        <div class="job-title-company">
+          <span class="role-title">Siayn</span> &mdash;
+          <span class="company-name">Cloud-Native Agent Runtime &amp; Local Inference Engine (<a href="https://github.com/AMX0013/Siayn" target="_blank" rel="noopener noreferrer">GitHub</a>)</span>
+        </div>
+        <div class="job-dates">2026</div>
+      </div>
+      <ul class="bullet-list">
+        <li>Engineered a cloud-native agent runtime in Rust featuring DAG workflow orchestration, sandboxed browser automation via CDP, and local model inference to support offline, privacy-first tool execution.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ==================== EDUCATION ==================== -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education-item">
+      <div class="education-header">
+        <div>
+          <span class="degree">Master of Science in Computer Science</span> &mdash;
+          <span class="school">University at Buffalo, SUNY</span>
+        </div>
+        <div class="edu-dates">Feb 2024</div>
+      </div>
+      <div class="coursework">
+        <strong>Relevant Coursework:</strong> Distributed Systems, Advanced Algorithms, Operating Systems, Database Systems.
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

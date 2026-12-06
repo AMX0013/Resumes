@@ -44,9 +44,9 @@
     "hear_about_us": "LinkedIn"
   },
   "documents": {
-    "resume_pdf": "Resumes/6/base/AmudheswaranResume26.pdf",
-    "summary": "Senior Backend Engineer with 6 years of experience architecting distributed systems, high-concurrency microservices, and event-driven data pipelines in Java and Spring Boot. Skilled in MySQL/PostgreSQL schema optimization and RESTful API architecture.",
-    "cover_letter": "Dear Hiring Team,\n\nI am writing to express my strong enthusiasm for this backend engineering position. With 6 years of experience architecting resilient distributed systems, high-throughput microservices, and reliable data pipelines using Java, Spring Boot, and SQL/NoSQL databases, I have consistently delivered robust services handling mission-critical workloads.\n\nI look forward to the opportunity to discuss how my technical expertise aligns with your team's goals.\n\nSincerely,\nAmudheswaran Sankaranarayanan"
+    "resume_pdf": "Resumes/4/base/AmudheswaranResume26.pdf",
+    "summary": "Founding Software Engineer with 4 years of experience building secure backend services, high-throughput telemetry ingestion pipelines, and AI agent infrastructure. Shipped scalable microservices across 10 product areas at Blazeup.ai, developing inline System-1 guardrails to intercept prompt injections, Kafka/Flink event streaming into ClickHouse, and high-performance distributed systems in Go, Rust, and Python. Proven track record partnering directly with enterprise clients during live POC evaluations to design, test, and ship production-ready solutions.",
+    "cover_letter": "I am a founding software engineer with four years of experience building secure backend services, telemetry ingestion pipelines, and AI agent infrastructure. At Blazeup.ai I deployed a System-1 model as an inline guardrail that intercepts prompt injections in agent tool loops, and I built Debezium, Kafka and Flink pipelines that stream enterprise telemetry into ClickHouse. I work mainly in Go, Rust and Python, and I have worked directly with enterprise customers during proof-of-concept evaluations. I would welcome the chance to discuss how that experience applies to your team."
   },
   "skill_ratings": {
     "default_option_keyword": "Advanced",
